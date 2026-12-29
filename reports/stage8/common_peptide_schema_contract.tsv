@@ -1,0 +1,26 @@
+field	requirement	adapter_rule
+accession	required	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+study_family	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+sample_id	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+biological_replicate	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+technical_run	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+condition	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+contrast	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+peptide_sequence	required	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+modified_sequence	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+measurement_type	required	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+abundance	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+detected	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+q_value	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+source_protein	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+source_gene	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+transcript_id	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+hla_allele	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+hla_class	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+evidence_origin	required	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+source_file	required	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+source_row	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+search_engine	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+fasta_version	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+processing_version	required_when_available	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.
+evidence_status	required	Preserve original source columns and values. Do not promote predicted evidence to MS-observed.

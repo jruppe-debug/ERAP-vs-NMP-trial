@@ -1,0 +1,1073 @@
+accession	contrast	peptide_sequence	source_gene	PXD060572_protein_group_match	protein_groups	source_abundance_effect	condition_assignment	interpretation
+PXD054491	ERAP1_KO_vs_WT_DMSO	STSGGTAALGCLVK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALWDIETGQQTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LLDLDEELRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISEQTGKELLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVPQIEVTFDIDANGIVHVSAK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TVAGGAWTYNTTSAVTVK	RPL37A	gene_present_in_proteome_matrix	P61513		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEMLPGVLQQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AMSNLVPPVEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEYPDRIMNTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VADKVHLMY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EQEVSAAWQALLDACAGR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEIEDIRVL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FLDSTGSRLDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SELDLTYGNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELIAELQDCEGLIVR	PHGDH	gene_present_in_proteome_matrix	O43175		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TRIDLIQKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRQFSSRSGYR	KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRQFSSRSGYR	cRAP-KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HDIAFVEFDNEVQAGAAR	SNRPA	gene_present_in_proteome_matrix	P09012		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTGYNDPETGNII		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QTDIQGALSAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ANCIDSTASAEAVFASEVK	FBL	gene_present_in_proteome_matrix	P22087		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DELHIVEAEAMNYEGSPIK	NPM1	gene_present_in_proteome_matrix	P06748		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VVDFIDEGVNIGLEVK	SHMT2	gene_present_in_proteome_matrix	P34897		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEVDLSKDIQHW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KMYEEFLSKV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NEFIDASRLVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RPCFSALEVDETYVPK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SAWISKPPGV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SGYRSGGGFSSGSAG		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TSETPDYLLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NEVDPGDWQKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEVDVSDLGSRNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FLFVLLGPEAPHIDYTQLGR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TLIDLPGITKV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YSDITIFEKQEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVCEHLNLLEEDYFGLAIWDNATSK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QVLLSAAEAAEVILR	CCT2	gene_present_in_proteome_matrix	P78371		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSSCGGGGGSFGAGGGFGSR	KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSSCGGGGGSFGAGGGFGSR	cRAP-KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SATDAAIRVW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LELDPMAMTQKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AQYEEIAQR	KRT76	gene_present_in_proteome_matrix	Q01546		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SQVFSTAADGQTQVEIK	HSPA9	gene_present_in_proteome_matrix	P38646		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLNNQFASFIDK	KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLNNQFASFIDK	cRAP-KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NVTFHGVLLDAFFNESSADWR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NARLAADDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KSDLFFHDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TVLIMELINNVAK	ATP5F1B	gene_present_in_proteome_matrix	P06576		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEQDFISKFF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEAEAVREVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TSDVDLDKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IGWSLTTSGMLLGEEEFSYGYSLK	HNRNPU	gene_present_in_proteome_matrix	Q00839		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MLNGQEVRL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVKPPQNLW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSDKELAAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VVTGNMGSNDKVGDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SKGKIYPVGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELTLEGIRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASTSTTIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLAVYIDRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TNAENEFVTIK	KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TNAENEFVTIK	cRAP-KRT1	gene_present_in_proteome_matrix	P04264;cRAP-P04264		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AELELQKQL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RDVDPGEHYI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PHGFISY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VNLGGSKSISIS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VLVLLSGGVDSTVCTALLNR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AQNVGTTHDL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSEIDLEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NDRLASY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KSDVHLNFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DTGRPSTTVRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTEEFQPVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VYACEVTHQGLSSPVTK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QTDQMVFNAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSGGGGGGGLGSGGSI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGSFGAGGGFGSR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSSGLNSEKVA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NTEEEGLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIRSSYS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FESEILEAISQNSVVIIR	DHX9	gene_present_in_proteome_matrix	Q08211		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SISDVFRQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEVDPKVAL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLNDFIQKI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IVDEVNGLISMY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HLAILGAGLMGAGIAQVSVDK	HADHA	gene_present_in_proteome_matrix	P40939		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVPQIEVTFDIDANGILNVTATDK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LQIDNARLAADDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELDFQKNI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NFAMIGLGCGEGGEIIVTDMDTIEK	UBA1	gene_present_in_proteome_matrix	P22314		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GFGFVTYSCVEEVDAAMCAR	HNRNPA3	gene_present_in_proteome_matrix	P51991		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YNYHLDSSGSYVFENTVATVMALR	AARS1	gene_present_in_proteome_matrix	P49588		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSGGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IGAAIQEELGYNCQTGGVIAEILR	NOP56	gene_present_in_proteome_matrix	O00567		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QGLPTESLFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LGCEVLGVSVDSQFTHLAWINTPR	PRDX2	gene_present_in_proteome_matrix	P32119		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IDISAVVAYTIAVK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GDAGPAGPK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KTIEVFDPDANTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SILTIEDGIFEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STSESTAALGCLVK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVLVDLEPGTMDSVR	TUBB4A	gene_present_in_proteome_matrix	P04350		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DNIQGITKPAIR	H4C16	gene_present_in_proteome_matrix	P62805		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LGCTSALRL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HLQLAIR	H2AX	gene_present_in_proteome_matrix	P16104		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AACLPLK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LVTDKTL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TGDFQLHTNVNDGTEFGGSIYQK	VDAC2	gene_present_in_proteome_matrix	P45880		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KQTALVELVK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KQTALVELVK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NEIEDTFRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FQNALLVR	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FQNALLVR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	CCTESLVNR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TDEFQLHTNVNDGTEFGGSIYQK	VDAC1	gene_present_in_proteome_matrix	P21796		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TYETTLEK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TYETTLEK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AGFAGDDAPR	POTEI	gene_present_in_proteome_matrix	P0CG38		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SASPDATIRIW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VHTVMTLEQQDMVCYTAQTLVR	ILF2	gene_present_in_proteome_matrix	Q12905		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LYCDVCPKTCK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ESYSVYVYK	H2BC13	gene_present_in_proteome_matrix	Q99880		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSDSVGGFRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALAAVVTEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EGYYGYTGAFR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AGLQFPVGR	H2AX	gene_present_in_proteome_matrix	P16104		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VAAMPRPVSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KVPQVSTPTLVEVSR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASEFPGAQHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AILVDLEPGTMDSVR	TUBB3	gene_present_in_proteome_matrix	Q13509		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISKPPGVAL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TVTAMDVVYALK	H4C16	gene_present_in_proteome_matrix	P62805		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VGINYQPPTVVPGGDLAK	TUBA1C	gene_present_in_proteome_matrix	Q9BQE3		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VAPEEHPVLLTEAPLNPK	ACTB	gene_present_in_proteome_matrix	P60709		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SYELPDGQVITIGNER	ACTBL2	gene_present_in_proteome_matrix	Q562R1		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PTLVEVSR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YVELFLNSTAGASGGAYEHR	HNRNPH1	gene_present_in_proteome_matrix	P31943		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QTALVELVK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QTALVELVK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTDDGNKWLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TTDLFGRDLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEVPSGVIPNL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SVDPHGFISY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DYVSQFEGSALGK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HIIENIVAV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TDVYVNNEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELLGDGHSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELLDSYHN		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VPQVSTPTLVEVSR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VCEHLNLLEEDYFGLAIWDNATSK	EPB41	gene_present_in_proteome_matrix	P11171		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KLVAASQAALGL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LVAASQAALGL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NQVSLTCLVK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVMDDFAAFVEK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVMDDFAAFVEK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEIAIIPSKKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SHFEQWGTLTDCVVMR	HNRNPA1L2	gene_present_in_proteome_matrix	Q32P51		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HTDDPLTWDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IDENLGQTGK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISTPVIRTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MSSPLSKEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KAGQVVTIW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTWLVSWTENIQGSIK	TOP1	gene_present_in_proteome_matrix	P11387		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STDHIPILY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASTPVAREL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NTDSPLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AIVDKVPSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTEIDQDKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DAVTYTEHAK	H4C16	gene_present_in_proteome_matrix	P62805		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEALPKQSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AMGIMNSFVNDIFER	H2BC26	gene_present_in_proteome_matrix	Q8N257		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASDPYQVHV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASDRNIVLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NLAENISRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FGANAILGVSLAVCK	ENO1	gene_present_in_proteome_matrix	P06733		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GQIEVVPEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VSDPVGVLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PSSVAVIEA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIR	KRT9	gene_present_in_proteome_matrix	P35527;cRAP-P35527		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIR	cRAP-KRT9	gene_present_in_proteome_matrix	P35527;cRAP-P35527		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVFVDLEPTVIDEVR	TUBA1C	gene_present_in_proteome_matrix	Q9BQE3		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VFSNGADLSGVTEEAPLK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GTVITPDTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEIGGTEEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MIEPRTLQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	THINIVVIGHVDSGK	EEF1A2	gene_present_in_proteome_matrix	Q05639		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTEKDLLLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEPDFVAKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FIECYIAEQNMVSIAVGCATR	TKT	gene_present_in_proteome_matrix	P29401		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	THLAPYSDELR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AATPAVRTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SMADIPLGFGV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LLQDSVDFSLADAINTEFK	VIM	gene_present_in_proteome_matrix	P08670		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NSDPGLAVGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTDGALVVVDCVSGVCVQTETVLR	EEF2	gene_present_in_proteome_matrix	P13639		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NEFPEPIKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLLDPVPEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NSELGSETRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ETDLLDIRSEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALAAAGYDVEK	H1-1	gene_present_in_proteome_matrix	Q02539		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASDFITKMDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTEKVYADTGLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LFIGGLSFETTEESLR	HNRNPA2B1	gene_present_in_proteome_matrix	P22626		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	WGDAGAEYVVESTGVFTTMEK	GAPDH	gene_present_in_proteome_matrix	P04406		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KTIGGGDDSFNTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AETPDIKLF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ATEDPWKTNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AETSYVKVL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TLEEPKQASVTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ITVVGVGAVGMACAISILMK	LDHA	gene_present_in_proteome_matrix	P00338		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VEMYDPTRNEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YQSKYEEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ETDLSIPTSPTSKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVMLAVDAVIAELK	HSPD1	gene_present_in_proteome_matrix	P10809		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ITVVGVGQVGMACAISILGK	LDHB	gene_present_in_proteome_matrix	P07195		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSNPARYEF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLLDKIIGA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KVFDPVPVGV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSALEVDETYVPK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STELNHLGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LFIGGLSFETTDESLR	HNRNPA1L2	gene_present_in_proteome_matrix	Q32P51		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEIELFRVF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLDVGGPLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTEQYNEQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YLEDRPLSQLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LCYVALDFEQEMATAASSSSLEK	ACTB	gene_present_in_proteome_matrix	P60709		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEVQVDPRKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISVGLLSVAA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDFDGTRVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSDPASQLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSAPPRTAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GRYPEAQSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KPLVIIAEDVDGEALSTLVLNR	HSPD1	gene_present_in_proteome_matrix	P10809		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSAPTARVF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLDIPTVQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEAEIIRKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VFEVSLADLQNDEVAFR	RPS3A	gene_present_in_proteome_matrix	P61247		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SISDVIAQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELGFRPEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QLEDGRTLSDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IIDERTGDIY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GFGFVTFSSMAEVDAAMAAR	HNRNPA2B1	gene_present_in_proteome_matrix	P22626		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEVHDLERKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ILQDRNCYI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTDITKGVQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DEAPVLDVRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEVPIRLDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEVGPVVSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTILVDNNTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLYQGFNVSVQGIIIYR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEFIDSQRVW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NQFPGFKEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDQFSRNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSGGGSYGSGGGGGGHGSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SVTEIQEKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STDPSVLGKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSNDALKTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HTDVGLLEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLDIDGIYRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VFDEFKPLVEEPQNLIK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VFDEFKPLVEEPQNLIK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTDPSTLEQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TEFEDIKSGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QVTITGSAASISLAQYLINVR	PCBP2	gene_present_in_proteome_matrix	Q15366		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AIDEDVLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASETGFLTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AELNAEDQNRW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEIAQLARQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ITDLPDHLLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTIEDFNKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MGLPLIV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SESPIVVVL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEIEIMKKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TSVPDHVVW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HNDDEQYAWESSAGGSFTVR	HSP90AA1	gene_present_in_proteome_matrix	P07900		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTEEGPTLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LEAQAATGF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YANYYTREV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KIAPNTPQL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TENDIRVMF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLIDGVVEA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDPAGLRNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GIQSLIGV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YEMEVSQRL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTVGNNKTL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LEDREQLYS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AAGPPISEGKYF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TLWVDPYEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GPNGDFGIKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VEQGIDAKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDSYTDTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LVDSGAQVSVVHPNL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NLDIERPTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NELDAVQREY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTDNAVYHW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QEIYGGSDSRF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVINEEYKIW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AELTPHQTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KEYIPPLIW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MLENFRVEI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AAGPPISEGKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VSDYLRQSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RENYDIIKTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GILNPSQPGQSSSSSQT		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALWEDEGVRA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLDQPTQTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEIDSIHQL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSVDVTNTTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YSDPSTGEPATY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLYQGINQL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AENISRVLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRADLIKQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LLDVPTAAV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTDPVVADY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NTDFYQTSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AAADPKVAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SNSDVIRQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSDPDQLVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALDGRETDFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTADGKEVLEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEIFGTIGM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSDPGGGGLAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEIRIIPAKKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLIEKNIEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AAALRDLSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSDNIMVQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LSDIGSGIRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QLVDIIEKV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSLEVIRKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RELLPVKKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTELPDWSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YEVEIDGKTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TSDELQFGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VHTVEDYQAIVDAEWNILYDK	CCT7	gene_present_in_proteome_matrix	Q99832		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KLSEIVREF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VFQYRLVEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YVDDASWMRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLVAVITGGASGLGLATAER	HSD17B10	gene_present_in_proteome_matrix	Q99714		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTDGPGNYKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ITDKNSLAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	CAVLIVAAGVGEFEAGISK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PTDPKVVVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MEAPAAGLF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AASSIQRVL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YAIDNPLHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VVIGMDVAASEFFR	ENO1	gene_present_in_proteome_matrix	P06733		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEVDKVTGRF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEEPLAGRTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IVDPGYLGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVNPRDPPSW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TTEVHPELY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KATNVVRLL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RIIDVVYNA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ATYMKPEMW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NRYDGIYKV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LLDQGQLNKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LVQFSQAVSNQINSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KMDASLGNLFA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DPILYRPVAVALDTKGPE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KILDLETQL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELLTDNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GTDGGRYDVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HIDVGGHMY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YLDYDDTRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ELEDSTLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MEPSTAARAW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FRVPTANVS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISDLIRDSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEVEGHPVW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTETEPYHNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NVQAEEMVEFSSGLK	ATP5F1A	gene_present_in_proteome_matrix	P25705		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RENDIKSYF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSDRTITEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YVTGPGGVD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GTLSGHASW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VLDGKVAVV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FVYGEPREL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDVSTRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VMNPKPSSW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ETEKDFSRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YAVDAYFREA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVIGTLEEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YDCGEEILITVLSAMTEEAAVAIK	EIF5A	gene_present_in_proteome_matrix	P63241		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALDDMISTL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ADFLEQPVLGFVR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSMEDFVTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEIEGFRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HSDQQVFEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NVDPVQHTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MMDPNSTQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEQDLIREL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ETEKMIEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVPPPPQSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLGDAILSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLATDVQTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEPTVIKKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSDYLHPQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GTDGHVHLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LVSNGVLVV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEFVGVSHL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KEVDPASNTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NGGGIGSSNRI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RIVEPYVTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FAQDVGRMF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SIIGRLLEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEIGSRNFF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VLIDYQRNV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ADAVQDSEMVELVELEIR	TUFM	gene_present_in_proteome_matrix	P49411		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEVPIKVTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AELGGLLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STDPEALHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KAMTGVEQW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SAADGPRVF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DTDHYFLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVIDVGSEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GFGFVTYATVEEVDAAMNAR	HNRNPA1	gene_present_in_proteome_matrix	P09651		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SINPDEAVAYGAAVQAAILMGDK	HSPA1L	gene_present_in_proteome_matrix	P34931		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PGEIVVNE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEIDTRFSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EVDPIGHLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEWASGGVRSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LSERADWQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VEDPIAEGGR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YSEGYPGQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLSDHIVLL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KTLPDILTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ELDPMAMTQKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TATFSISVLQCLDIQVR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEYPSGINTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PSDPKQYRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DLDSRVLYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TMLARLASA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YVTTSTRTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LLIENVASL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRDIEVLEGMSLFAELSGNLVPVKK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VATTRDYYF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YLDDPDLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YSDKYGLGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EENPIVLEF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASTSTTIRSH		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DMGHLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FTDAGFEHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ILDQKINEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LADIYRELY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TEHYDIPKVSW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TVGNNKTL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YDNEFGYSNRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AAAIGIDLGTTYSCVGVFQHGK	HSPA1A	gene_present_in_proteome_matrix	P0DMV8;P0DMV9		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AAAIGIDLGTTYSCVGVFQHGK	HSPA1B	gene_present_in_proteome_matrix	P0DMV8;P0DMV9		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IVAPGTFEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TATFAISILQQIELDLK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LSDPGSGLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSGGGGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MIDPSGVSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AFVHWYVGEGMEEGEFSEAR	TUBA1C	gene_present_in_proteome_matrix	Q9BQE3		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVCMLSNTTAIAEAWAR	TUBA1A	gene_present_in_proteome_matrix	Q71U36		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AMDPVSVSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SEPDFVAKFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSGGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GPAVGIDLGTTYSCVGVFQHGK	HSPA8	gene_present_in_proteome_matrix	P11142		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TLIEDILGV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RGLSDLQVGF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SETDMVRQI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NLDQATRVAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EVDPASNTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEFPGGLTI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SAAWDRPPL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLDPNVQKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AFQERLNSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ADMGHLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AETEPIVKM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STSDVVRQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLSTEGIYRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SAYYISTFNFDHALVP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YSDSLVQKGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLYSGVTTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DESQVVTRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISDPGVQGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FVDDYTVRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NLDPAVHEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HLDTLTEHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KVADPVVTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTELHVISY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NSDVSLLNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVYGDVQRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	QEFGVPHQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEANGVWKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEWTPTLQHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALDPEISSGEGLR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AMIELVERL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TVYGEPRKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	INTPLTTTSGNLHGQP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AESGPGLAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEINNIIKI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AVDPGLLGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VMDSKIVQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTAAAAAGAASW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SMLEDVQRA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSWDGTLRLW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HSFLYQPDW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TALLDAAGVASLLTTAEVVVTEIPK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDKIDRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DENSVIKSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GAVRENYTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSASVNSRW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IADMGHLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FTDEEGYGRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLFDEPQLA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IATSQNRIY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ILTDITKGV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LSERYAELY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LFSEPRPTGM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KLDVGNAEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IFSQRSYSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEEGSARMW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEGSDVANAVLDGADCIMLSGETAK	PKM	gene_present_in_proteome_matrix	P14618		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGYVKLFPNSLDQTD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVFEVVATNGDTH		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NLDIIQQEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEFELLGKAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YLDPNQRDLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FTDPGQVAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALLAGSEYL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSLSTTNVF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GETSYIRVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YIDEQFERY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GTVYEDLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GVDVTGPHLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	DEFSEAIKAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VMAGDIYSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IMLEALERV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FTDPRTMGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SELDLISRL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IIIDSVPEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLLDYVVNI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RDVDPGEHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVFVEEQVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSSDGTIRLW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KYGPIRQI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	PQIISEGLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VVVGDLVEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YVDPQFLTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FLADDLGGL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	HLDLGILYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AEELFARKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	AGWWVGAAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ASGVAVSDGVIKVFN		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EAVGTGVR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ERYSEQH		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FRVDYILSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GAGGGFGSRS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLLEVQVEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTLEGIRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MAADGRLVF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLADYITAA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIRS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SSSGGGGGGGRF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YLEELSQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RNDFQLIGIQDGYLSLLQDSGEVR	EIF5A	gene_present_in_proteome_matrix	P63241		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTDRGVMSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GEDIYTAGKTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FLDASGAKLDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FLDPNNIPKA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	FSAGEPRVL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	NEVVAGIKEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LTDYDIRFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VSAEEALKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TDGVSLLLP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVLISTDVW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YWQNHPEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTDQFYVVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEASLLHQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GIDSSSPEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GTDELRLLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	MVYEDLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ISGMSPQLQYIMPS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	ALVVQVAEA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EEAVVLRGL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	EELPHIHAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GENPLQVLV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GENVIISHF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GGDNDLIERI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GLNEEIARV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSDDGVLAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	GSVSIFRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	IIVDPAREL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	KISNIIKQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	LSDIVIEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	REDGSFSFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RLASLQSEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RSLPENIQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTEEALQLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RTMEIESTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVSDINFTL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	RVVDIYSKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SASRSVPIPL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SESAVFHGF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SLDALLSQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	STSTILRSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	SVLGSLSSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	TEYPVQRNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VILPTVHEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	VTDAVALRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YLDEYIARM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YRTDMIQAL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054491	ERAP1_KO_vs_WT_DMSO	YTDQVIKRM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ALWDIETGQQTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AELYINEHDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AETDLSQGVARW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EETQVILREY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTEFEDIKSGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSEAHLQQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	APSGESRKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEFENQGSRPLF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DLSKDIQHW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	STSDVVRQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSDDGQKWTVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSEDRIGLADY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEFEEPRVIDLW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVLIKNGEI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GSDCTTIHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KTIGGGDDSFNTFF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LLDLDEELRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MEFDPNSNPPCY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEAPSGESRKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEEGPDVLRW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEIDMNDIKAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SELDLTYGNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDGAISLLTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TSETPDYLLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TTDLFGRDLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VEMYDPTRNEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEMDLFTKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ASDKETYELRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETDLSIPTSPTSKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YTDFDGTRVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TTDDWKDFLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SLDQPTQTV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEAEAVREVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTDDSPKYNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEEDQAAELRAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TLEEPKQASVTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GRYPEAQSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SNSDVIRQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SVDPDAECKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEQTGKELLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEAEQTLRF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ISDLIRDSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEDENGKIVGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEFIDSQRVW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDPYHSGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDPGALMY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ASEDSVLLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EVNPSLGKTPEEVTRTVNT		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	STDKAEYTFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEGLVNNKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GQIEVVPEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RSDPGGGGLAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FSETGGGEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVDSSVKKI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEDKENYKKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEINENNVREF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LQIDNARLAADDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	IQLLEDDAQRNF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEIMVAPDKDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NSELSCQLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VPQVSTPTLVEVSR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIR	KRT9	gene_present_in_proteome_matrix	P35527;cRAP-P35527		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIR	cRAP-KRT9	gene_present_in_proteome_matrix	P35527;cRAP-P35527		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NSEEMKEAYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEVDYKKKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEDSSVIHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEEAEIIRKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEVDGEYRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GILNPSQPGQSSSSSQ		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VVTGNMGSNDKVGDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELQQKVSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	STDKQMGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AILVDLEPGTMDSVR	TUBB3	gene_present_in_proteome_matrix	Q13509		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ALWEDEGVRA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVAELFQRL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EVNPSLGKTPEEVTRTVN		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FRQILKNPDDPDMVDV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	INDPFID		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RDVDPGEHYI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RLFEDMGLFEA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEIDMNDIKAFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEIENVHGF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VLTGYQVDKNKDDELTGF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETEEDKFLLLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TENDIYNFF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEIDGNKVTLDW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELTLEGIRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KTIEVFDPDANTW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TLDFHTNTLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FTHDQSLTIY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTEKVYADTGLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LTDDGNKWLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DSDLQLDRISVYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEYPDRIMNTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KMIEDLQNEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSDITIFEKQEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LSDSFSDLYSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ASDDGTVRIW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDFGDSGRLYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VLDVLSDYDASY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FSEIDLEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ASDFITKMDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GLIIGWSSSEKKDELMNKGLATD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AETGSSTDPEALHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SELKDFFQSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KTIGGGDDSFNTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SVDPHGFISY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LTELPDWSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ATEDPWKTNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EENQELVTRW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDSVGGFRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LTDPIQGTEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GETELREYF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTEEAANTMVNYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TTDFPGNYSGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EERIENIYS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEVDPGDWQKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RTEEGPTLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDTADFRDLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEAEVINQKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEDPEGSRITY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDHQTQLLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DSEQADIARMLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ALDGRETDFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEDEPIRVSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDNATLTHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QEIYGGSDSRF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NSYWVGEDSTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVPSGVIPNL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TEVDSRWQEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEAEKTFSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	HTDVGLLEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	APNTFKTLDSWRDE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LVDEWLDSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EALVEECNRAE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEIERKFDKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GVPSLEEVINP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETEREYFNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEQDLIREL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVLIPDQKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEIFGTIGM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GVFEVVATNGDTH		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RQGVDADINGL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QETSFTKEAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KSDSGKPYYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AELNAEDQNRW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELDFQKNIY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YTETEPYHNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	IIDERTGDIY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YTADGKEVLEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEYDRGVNTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEIAIIPSKKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEALGDNVKQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVNLNGSGKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEFETIERF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LSERADWQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ATDRWYDEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVDLSKDIQHW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ILLAELEQLK	VIM	gene_present_in_proteome_matrix	P08670		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RTDPVVADY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RSGGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEPDFVAKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	IEVDGGRDW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEFQTPITY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEDELFNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AESDIMKRQ		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEITGEIQQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VHDLERKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	STDPSVLGKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIRSSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KTIGGGDDSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEGYPGQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEIEDTFRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NELDAVQREY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEAGPDFEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTDSIRDEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DLDSRVLYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LSDPGSGLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NSELGSETRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MSEDKPQDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEYRGGNNW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	HTDDPLTWDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AETDFEKRDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MALDIEIATYR	VIM	gene_present_in_proteome_matrix	P08670		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KEGEFVAQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSDKYGLGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GTDNPLSGGDQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AVMDDFAAFVEK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AVMDDFAAFVEK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DLAGRDLTDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AQFLDHEIDG		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ESDSRQIFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVQVDPRKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TDNRTDIFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RDVDPGEHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FLDTDTICYR	ATPAF2	gene_present_in_proteome_matrix	Q8N5M1		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEFSEAIKAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NEFPEPIKL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEVDVSDLGSRNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEFELLGKAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEAEIIRKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VGGGMARASSGNGSEEAWGALR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELGFRPEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GTDGGRYDVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TYETTLEK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TYETTLEK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RSGGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTGEADVEFATHEEAVAAMSK	HNRNPF	gene_present_in_proteome_matrix	P52597		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VDSKGFDEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDVSHQEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDPASQLSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TSDELQFGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NSDPGLAVGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEAAVVLEA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEIDARNDSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AGFAGDDAPR	POTEI	gene_present_in_proteome_matrix	P0CG38		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SDESYRPL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVHDLERKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YLDDPDLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTSDYLRP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GLIDGVVEA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TSDNGKDGLAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDSPLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEASVDPSL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GCLTVVSRV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	STDPEALHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDFYQTSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	PGDSDIIRSMPEQTGEK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	HDPQFEPIVSLPEQEI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QLEDGRTLSDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTEIDQDKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TGYQVDKNKDDELTGF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TSDVDLDKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTDISLIRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	HSDPESDFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FQNALLVR	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FQNALLVR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVQCDGRSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KEVDPASNTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEAEPEPEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ADALGEEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TDVYVNNEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VSDPSSPQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDRTITEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LVTDKTL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDRNIDKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AGLQFPVGR	H2AX	gene_present_in_proteome_matrix	P16104		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEDVETSKKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SRSGGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEMYDIFGKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTDHYFLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LTEQYNEQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETEKMIEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QSDPTQSGMY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SISDVIAQV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETEKDFSRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RENDIKSYF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QTALVELVK	ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QTALVELVK	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEDQAAELRAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELDFQKNI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELLGDGHSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELLDSYHN		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEIEGFRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DGHAVSIEEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GILNPSQPGQSSSSSQT		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEVEQQRTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GENDRGVSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEIGSRNFF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KTDLDLDGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDPDQLVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TEFEDIKSGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEIGGTEEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSDPSTGEPATY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETDLLDIRSEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	HSDQQVFEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SGGGGGGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YIDEQFERY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDPHSQEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YEVEIDGKTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FTDEEGYGRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTEEEGLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EVDPASNTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEAPVLDVRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ELEDSTLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	REIESSPQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GIDSSSPEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LSELKDEYD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DESQVVTRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETDRGMSAEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVYAGSHQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NESEEVRQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SVDPTQTEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEPDFVVTDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSEGYPGQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YQSKYEEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GTDGQGGTFRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KVPQVSTPTLVEVSR	cRAP-ALB	gene_present_in_proteome_matrix	P02768;cRAP-P02768;cRAP-P02769		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETERIVTTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KEMTEIEKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EESDLSRQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KEIGDVENW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DIDTRSEFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DENSVIKSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEHEGPALYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GSDDGVLAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AEFEVHEVYAVDVLVSSGEGK	PA2G4	gene_present_in_proteome_matrix	Q9UQ80		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ALDPEISSGEGLR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ALDPEISSGEGLRYQ		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AVLKPVDPDGPENGPP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DHYFLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DLAGRDLTDYL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTNADKQLS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EENPIVLEF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EINQHTGD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ESIRKEVKGDLENA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETEEDKFLLL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EVNPSLGKTPEEVTRTVNTA		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FQAMNKELIEKGHGIRL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FRQILKNPDDPDMVD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FRVPTANVSV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGGGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGGGLGSGGSIR		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGGLGSGGSIRSS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	IDENLGQTGK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	IVTNWDDMEKIWHHTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KLGDEDN		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KPVDPDGPENGPP		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KVDIVAINDPFID		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LAGRDLTDY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LDTNADKQLS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LSGLDIM		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LTDLVDDNYFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MDHLDIDHNKKID		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MDHLDIDHNKKIDFTEF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MDHLDIDHNKKIDFTEFL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	PAVSEKDIQDLKFGVEQDVD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RLVDSKGFDEYMKELGVG		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEILSDPSDDTKGFFDPNTEENL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SMDNNRSLDLD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VDNALQSGNSQESVTEQDSK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YESTRKEN		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TAEISLADL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LDIDNTRMTLDDF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FAEHNDLQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ASDYFDQLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEMSWKDMF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TENDIRVMF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GGYVKLFPNSLDQTD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AIDEDVLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LLQDSVDFSLADAINTEFK	VIM	gene_present_in_proteome_matrix	P08670		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TEIDEKEYI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTEFPNFKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NSDVSLLNY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KTDLDLQQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	FEINQHTGD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SVTEIQEKW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEERLSIQNF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEVDFEERF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDNIMVQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SELGSETRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTGYNDPETGNII		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ESDINSVRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EVDPTSHSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MDHLDIDHNKKIDFTE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTDPSTLEQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETDHINQIGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	WGDAGAEYVVESTGVFTTMEK	GAPDH	gene_present_in_proteome_matrix	P04406		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RTDTGEITSY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEEEFLRTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YLDYDDTRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEDGTLRLW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTEYKIDED		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	PPAENSSAPEAEQGGAE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	AESPDELSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELLTDNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEARDLIQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEILSDPSDDTKG		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RQILKNPDDPDMVD		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VEVEGDNRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RTEEALQLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDVGHDEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEIESVKEL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RLDEDLAAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEGDITQKGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KLDVGNAEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTDEYVLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RVIDVGSEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SSDDSKLEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ETDNNIVVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KLDQDLNEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTEKELQALY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTNADKQLSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EETQTLVREY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	HEIAVNENF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KLGDEDNW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QERDPSKIKWGDAGAE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RLVDSKGFDEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	STDSETLRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YSDKYFDEHY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DPILYRPVAVALDTKGPE		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEASLLHQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	THINIVVIGHVDSGK	EEF1A2	gene_present_in_proteome_matrix	Q05639		not_yet_verified	Gene-level cross-dataset link only. No quantitative KO source effect inferred; sample condition mapping and assay compatibility remain unresolved.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEEGSARMW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KIYEGQVEV		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	QERDPSKIKWGDAGAEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YADGESFLGY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVEQGVKF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SETDMVRQI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GSSDGTIRLW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	SEDEIKKAY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DINTDGAVNF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	VTGYNDPETGNIIS		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEEKNFKAF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEVGDFIQRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	NTDDTIGDLK		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	LEPEELYQTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RSDPNSESLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	TEDIQTRQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DSDMQTLVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EVDPIGHLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ELDDTLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEDIYTAGKTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RETDLQELF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EESEAYKSL		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEFSHQVQEW		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DEIENVAKQF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DELEIKAYY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DSESSGVLY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	DTDGKCLEY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EDNPQTLLF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EEFAEGSKI		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EELDGLFRRY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	EMDSERLQY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	GEWASGGVRSF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	ISTPVIRTF		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	KASGTLREY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	MELDDTLKY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	REDGSFSFY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	RVFVEEQVY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.
+PXD054494	ERAP1_KO_vs_WT_DMSO	YTDSYTDTY		not_available			not_yet_verified	No source gene in the transferred sequence annotation.

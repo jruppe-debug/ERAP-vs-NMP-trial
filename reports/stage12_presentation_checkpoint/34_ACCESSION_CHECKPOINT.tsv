@@ -1,0 +1,35 @@
+accession	canonical_manifest_member	evidence_group	evidence_group_name	stage8_local_metadata_file_count	download_directory_exists	processed_directory_exists	stage7_differential_accession	next_action
+PXD027859	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD054417	yes	B	Immune activation and treatment response	1	yes	no	no	Review quantitative table, SDRF, sample design, and adapter
+PXD058775	yes	E	Contextual or exploratory datasets	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD060572	yes	A	Antigen-processing mechanism	3	yes	no	no	Review quantitative table, SDRF, sample design, and adapter
+PXD054097	yes	B	Immune activation and treatment response	0	yes	no	no	Review quantitative table, SDRF, sample design, and adapter
+PXD057177	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD061178	yes	D	Immune recognition and antigen validation	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD068488	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD068731	yes	B	Immune activation and treatment response	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD078553	yes	D	Immune recognition and antigen validation	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD079436	yes	D	Immune recognition and antigen validation	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD006939	yes	D	Immune recognition and antigen validation	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD054491	yes	A	Antigen-processing mechanism	1	yes	no	yes	Review quantitative table, SDRF, sample design, and adapter
+PXD054494	yes	A	Antigen-processing mechanism	1	yes	no	yes	Review quantitative table, SDRF, sample design, and adapter
+PXD054678	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD058267	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD061731	yes	B	Immune activation and treatment response	2	yes	no	no	Review quantitative table, SDRF, sample design, and adapter
+PXD062352	yes	E	Contextual or exploratory datasets	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD065200	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD066995	yes	C	Alternative antigen-presentation mechanisms	9	yes	yes	no	Review quantitative table, SDRF, sample design, and adapter
+PXD069094	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD069965	yes	A	Antigen-processing mechanism	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD070941	yes	C	Alternative antigen-presentation mechanisms	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD073207	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD079646	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD055207	yes	C	Alternative antigen-presentation mechanisms	1	yes	no	no	Review quantitative table, SDRF, sample design, and adapter
+PXD068540	yes	A	Antigen-processing mechanism	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD070607	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD009602	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD033935	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD060684	yes	B	Immune activation and treatment response	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD061196	yes	C	Alternative antigen-presentation mechanisms	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD066255	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs
+PXD068567	yes	UNASSIGNED	Needs evidence-group review	0	no	no	no	Retrieve metadata, SDRF, and published quantitative outputs

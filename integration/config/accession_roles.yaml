@@ -1,0 +1,26 @@
+# Initial triage hypotheses based on the repository's own cross-dataset runbook.
+# These are not final eligibility calls; verify publication, SDRF and sample overlap.
+primary_mechanism:
+  - PXD060572
+  - PXD054491
+  - PXD054494
+  - PXD061196
+  - PXD066995
+  - PXD056426
+  - PXD085470
+treatment_response:
+  - PXD054097
+  - PXD060684
+  - PXD061731
+  - PXD068731
+  - PXD054417
+contextual_or_exploratory:
+  - PXD055207
+  - PXD058775
+  - PXD069965
+  - PXD068540
+  - PXD070941
+  - PXD061178
+  - PXD078553
+  - PXD079436
+  - PXD006939

@@ -1,0 +1,5 @@
+accession	contrast	differential_rows	bridge_matched_rows	missing_bridge_rows	coverage_fraction	interpretation
+PXD054491	erap1_ko_vs_wt_dmso	614	0	614	0.0	Coverage is a file-join audit, not evidence that the protein effect is paired or causally explanatory.
+PXD054491	wt_erap1i_vs_wt_dmso	614	614	0	1.0	Coverage is a file-join audit, not evidence that the protein effect is paired or causally explanatory.
+PXD054494	erap1_ko_vs_wt_dmso	441	0	441	0.0	Coverage is a file-join audit, not evidence that the protein effect is paired or causally explanatory.
+PXD054494	wt_erap1i_vs_wt_dmso	441	441	0	1.0	Coverage is a file-join audit, not evidence that the protein effect is paired or causally explanatory.

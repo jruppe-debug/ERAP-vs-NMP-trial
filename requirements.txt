@@ -1,0 +1,4 @@
+requests>=2.31
+lifelines>=0.30
+pandas>=2.0
+statsmodels>=0.14

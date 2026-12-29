@@ -1,0 +1,3 @@
+accession	KO_differential_rows	rows_with_sequence_source_annotation	rows_without_sequence_source_annotation	annotation_coverage	scope
+PXD054491	614	85	529	0.13843648	Annotation transfer only; quantitative source effect remains unmeasured for KO in this bridge.
+PXD054494	441	18	423	0.040816327	Annotation transfer only; quantitative source effect remains unmeasured for KO in this bridge.

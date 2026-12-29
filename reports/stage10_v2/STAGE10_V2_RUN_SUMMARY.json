@@ -1,0 +1,70 @@
+{
+  "generated_utc": "2026-12-29T20:22:12.282265+00:00",
+  "repository": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec",
+  "project_scope": "original 34-accession phase-based project",
+  "phase": "6 \u2014 mechanism integration",
+  "mechanistic_modules": 6,
+  "NMD": {
+    "CV_-50": {
+      "status": "processed",
+      "conditions": [
+        "SMG1i",
+        "control"
+      ],
+      "contrasts": [
+        [
+          "control",
+          "SMG1i"
+        ]
+      ],
+      "peptide_rows": 10508,
+      "gene_rows": 4977,
+      "confirmed_pairs": 0,
+      "samples": 6
+    },
+    "CV_-65": {
+      "status": "processed",
+      "conditions": [
+        "SMG1i",
+        "control"
+      ],
+      "contrasts": [
+        [
+          "control",
+          "SMG1i"
+        ]
+      ],
+      "peptide_rows": 5001,
+      "gene_rows": 3100,
+      "confirmed_pairs": 0,
+      "samples": 6
+    }
+  },
+  "paired_design": {
+    "pairing_override_file": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\\reports\\stage10_v2\\pairing_overrides.tsv",
+    "any_confirmed_pairs": false,
+    "paired_tests_run": false,
+    "interpretation": "No confirmed pairs or insufficient complete pairs; paired p-values remain blank."
+  },
+  "counts": {
+    "NMD_peptide_test_rows": 15509,
+    "NMD_gene_test_rows": 8077,
+    "strict_ORA_rows": 12,
+    "proxy_ORA_rows": 10,
+    "GSEA_style_rows": 16,
+    "CV_Spearman_rows": 4,
+    "ERAP1_correlation_rows": 5
+  },
+  "limitations": [
+    "The source-proteome universe is not assumed from the HLA ligandome.",
+    "Strict NMD ORA remains untested until a matched source-proteome universe is supplied.",
+    "Proxy ORA is hypothesis-generating only.",
+    "GSEA-style ranking uses observed ligand-source genes, not whole-transcriptome expression.",
+    "Paired tests require manually confirmed pair IDs.",
+    "CV -50 and CV -65 are not independent publication-level replications.",
+    "ERAP1 companion-proteome correlations are unpaired and exploratory.",
+    "Separate studies cannot estimate a joint NMD x ERAP1 interaction.",
+    "NMD mechanism requires transcript/splicing/PTC evidence.",
+    "HLA restriction and T-cell recognition require independent validation."
+  ]
+}

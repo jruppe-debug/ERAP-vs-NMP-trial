@@ -1,0 +1,12 @@
+experiment	module	record_count	G1_detection_records	G2_intensity_records	G3_source_associated_records	G4_presentation_specific_records	median_effect_score
+PXD054491	tumor_stress_treatment_emergent_pathology	2	0	0	0	0	0
+PXD066995_CV_-50	antigen_processing_presentation	62	0	27	0	0	8.728203571
+PXD066995_CV_-50	immune_suppression_evasion	8	0	5	0	0	10.57721429
+PXD066995_CV_-50	interferon_inflammatory_signaling	70	4	41	0	0	13.7145625
+PXD066995_CV_-50	protein_modification_NMD_proteasome_autophagy	95	0	43	0	0	9.811321429
+PXD066995_CV_-50	tumor_stress_treatment_emergent_pathology	67	2	33	0	0	13.44303571
+PXD066995_CV_-65	antigen_processing_presentation	37	1	24	0	0	14.56853929
+PXD066995_CV_-65	immune_suppression_evasion	2	0	2	0	0	47.61904762
+PXD066995_CV_-65	interferon_inflammatory_signaling	28	1	14	0	0	21.17085774
+PXD066995_CV_-65	protein_modification_NMD_proteasome_autophagy	48	0	33	0	0	16.29321429
+PXD066995_CV_-65	tumor_stress_treatment_emergent_pathology	49	0	30	0	0	17.16925

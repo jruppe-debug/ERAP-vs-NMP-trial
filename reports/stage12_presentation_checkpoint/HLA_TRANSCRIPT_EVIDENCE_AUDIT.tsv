@@ -1,0 +1,3 @@
+experiment	sample_resolved_rows	hla_related_columns	rows_with_hla_annotation	transcript_related_columns	rows_with_transcript_annotation	source_gene_annotation_is_not_transcript_evidence
+PXD066995_CV_-50	0		0		0	yes
+PXD066995_CV_-65	0		0		0	yes

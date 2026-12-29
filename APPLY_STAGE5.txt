@@ -1,0 +1,11 @@
+Extract this ZIP into the existing nested repository root using PowerShell:
+
+$zip = Get-ChildItem "$HOME\Downloads" -Filter "AACR-Stage5-PXD066995-sample-resolved*.zip" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+Expand-Archive -LiteralPath $zip.FullName -DestinationPath . -Force
+
+Then run:
+python -m pytest -q integration\tests
+python integration\ingest\build_pxd066995_long.py
+python integration\analysis\summarize_pxd066995.py
+
+Review reports/integration/PXD066995_sample_join_audit.tsv before using any downstream effects.

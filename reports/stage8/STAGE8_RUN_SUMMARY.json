@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-12-29T19:23:02.323526+00:00",
+  "repository": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec",
+  "canonical_manifest_accession_count": 34,
+  "registry_row_count": 34,
+  "evidence_group_anchor_count": 22,
+  "anchor_ids_not_in_manifest": [
+    "PXD056426",
+    "PXD085470"
+  ],
+  "metadata_files_scanned": 20,
+  "accessions_with_local_metadata": 7,
+  "stage7_bridge_rows": 1055,
+  "stage7_differential_rows": 2110,
+  "stage7_bridge_coverage_groups": 4,
+  "nmd_related_local_files": 8,
+  "missing_local_targets": [
+    "PXD038691",
+    "PXD056426",
+    "PXD085470"
+  ],
+  "stage7_reconciliation_rows": 37,
+  "outputs_directory": "reports/stage8",
+  "limitations": [
+    "No raw instrument data processed.",
+    "No data downloaded.",
+    "No new differential statistics calculated.",
+    "No source-adjusted effects calculated from unpaired data.",
+    "Phase status reflects artifact presence, not full phase completion.",
+    "Cross-study comparisons remain exploratory."
+  ]
+}

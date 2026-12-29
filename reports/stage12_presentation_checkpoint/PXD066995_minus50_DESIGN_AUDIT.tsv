@@ -1,0 +1,7 @@
+experiment	sample_id	condition	mapping_status	pairing_status	confirmed_pairing	note
+PXD066995_CV_-50	H1048_ctrl_CV_-50_bio1	control	matched_exact	candidate_replicate_tag_only_not_confirmed	no	Pairing has not been confirmed from the original design.
+PXD066995_CV_-50	H1048_ctrl_CV_-50_bio2	control	matched_exact	candidate_replicate_tag_only_not_confirmed	no	Pairing has not been confirmed from the original design.
+PXD066995_CV_-50	H1048_ctrl_CV_-50_bio4	control	matched_exact	candidate_replicate_tag_only_not_confirmed	no	Pairing has not been confirmed from the original design.
+PXD066995_CV_-50	H1048_SMG1i_CV_-50_bio1	SMG1i	matched_exact	candidate_replicate_tag_only_not_confirmed	no	Pairing has not been confirmed from the original design.
+PXD066995_CV_-50	H1048_SMG1i_CV_-50_bio2	SMG1i	matched_exact	candidate_replicate_tag_only_not_confirmed	no	Pairing has not been confirmed from the original design.
+PXD066995_CV_-50	H1048_SMG1i_CV_-50_bio4	SMG1i	matched_exact	candidate_replicate_tag_only_not_confirmed	no	Pairing has not been confirmed from the original design.

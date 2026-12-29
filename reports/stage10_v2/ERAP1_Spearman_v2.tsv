@@ -1,0 +1,6 @@
+comparison	genes_with_both_effects	spearman_rho	spearman_p	status	interpretation	shared_peptide_count	directional_agreement_fraction
+PXD054491_peptide_vs_source_protein	0			fewer_than_3_complete_pairs	Exploratory gene-level association. Protein measurements are condition-level and are not paired to ligandome samples.		
+PXD054494_peptide_vs_source_protein	0			fewer_than_3_complete_pairs	Exploratory gene-level association. Protein measurements are condition-level and are not paired to ligandome samples.		
+PXD054491_vs_PXD054494_median_peptide_effect	0			fewer_than_3_complete_pairs	Related ERAP1 accessions; not independent publication-level replication. Source-protein measurements remain exploratory.		
+PXD054491_vs_PXD054494_median_source_protein_effect	7	1	0	computed	Related ERAP1 accessions; not independent publication-level replication. Source-protein measurements remain exploratory.		
+PXD054491_vs_PXD054494_shared_peptides	0			fewer_than_3_complete_pairs	Peptide-level concordance across related ERAP1 accessions; not independent publication-level replication.	0	

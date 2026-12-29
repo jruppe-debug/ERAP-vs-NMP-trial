@@ -1,0 +1,17 @@
+AACR workflow Stage 2 patch
+
+Extract this ZIP directly into the ROOT of your existing
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2 repository, preserving
+existing folders and files. It adds the file-review manifest builder,
+explicit-selection downloader, tests, a 34-accession wave plan, and the full
+end-to-end workflow outline. It does not replace or remove your local
+cache/integration_inventory folder.
+
+After extraction, activate the repository's existing .venv and run:
+
+  python -m pytest -q integration\tests
+  python integration\staging\build_review_manifests.py
+
+Read integration/staging/README_STAGE2.md before marking any file for download.
+All file rows default to selection=NO. The downloader only accepts rows
+explicitly marked YES and blocks RAW files by default.

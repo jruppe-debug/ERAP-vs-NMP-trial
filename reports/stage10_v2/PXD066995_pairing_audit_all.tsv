@@ -1,0 +1,5 @@
+experiment	effect_level	condition_A	condition_B	biological_sample_labels_A	biological_sample_labels_B	explicitly_confirmed_pairs	paired_detection_test_eligible	paired_intensity_test_eligible	pairing_source
+PXD066995_CV_-50	peptide	control	SMG1i	3	3	0	no	no	no confirmed pairs
+PXD066995_CV_-50	gene	control	SMG1i	3	3	0	no	no	no confirmed pairs
+PXD066995_CV_-65	peptide	control	SMG1i	3	3	0	no	no	no confirmed pairs
+PXD066995_CV_-65	gene	control	SMG1i	3	3	0	no	no	no confirmed pairs

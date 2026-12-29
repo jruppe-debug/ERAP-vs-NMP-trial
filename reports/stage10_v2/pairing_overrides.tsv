@@ -1,0 +1,13 @@
+experiment	sample_id	condition	candidate_pair_id	pair_id	pairing_confirmed	mapping_source	notes
+PXD066995_CV_-50	H1048_ctrl_CV_-50_bio1	control			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-50	H1048_ctrl_CV_-50_bio2	control			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-50	H1048_ctrl_CV_-50_bio4	control			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-50	H1048_SMG1i_CV_-50_bio1	SMG1i			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-50	H1048_SMG1i_CV_-50_bio2	SMG1i			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-50	H1048_SMG1i_CV_-50_bio4	SMG1i			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-65	H1048_ctrl_CV_-65_bio1	control			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-65	H1048_ctrl_CV_-65_bio2	control			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-65	H1048_ctrl_CV_-65_bio4	control			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-65	H1048_SMG1i_CV_-65_bio1	SMG1i			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-65	H1048_SMG1i_CV_-65_bio2	SMG1i			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.
+PXD066995_CV_-65	H1048_SMG1i_CV_-65_bio4	SMG1i			no		Confirm in original study design before entering pair_id and changing pairing_confirmed to yes.

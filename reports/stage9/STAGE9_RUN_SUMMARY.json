@@ -1,0 +1,68 @@
+{
+  "generated_utc": "2026-12-29T19:35:26.164693+00:00",
+  "repository": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec",
+  "project_scope": "canonical 34-accession, phase-based cross-accession project",
+  "evidence_groups": {
+    "A": "Antigen-processing mechanism",
+    "B": "Immune activation and treatment response",
+    "C": "Alternative antigen-presentation mechanisms",
+    "D": "Immune recognition and antigen validation",
+    "E": "Contextual or exploratory datasets"
+  },
+  "ERAP1": {
+    "stage7_bridge_rows": 1055,
+    "stage7_differential_rows": 2110,
+    "ko_rows": 1055,
+    "ko_rows_with_source_annotation": 103
+  },
+  "PXD060572": {
+    "status": "sample_condition_mapping_required",
+    "samples": 12,
+    "protein_groups": 9403,
+    "sample_abundance_rows": 72929,
+    "condition_effect_rows": 0,
+    "sample_map_path": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\\reports\\stage9\\PXD060572_sample_map.tsv"
+  },
+  "PXD066995": {
+    "CV_-50": {
+      "status": "processed",
+      "samples": 6,
+      "conditions": {
+        "SMG1i": 3,
+        "control": 3
+      },
+      "peptides": 10508,
+      "sample_peptide_observations": 61952,
+      "source_genes": 5761
+    },
+    "CV_-65": {
+      "status": "processed",
+      "samples": 6,
+      "conditions": {
+        "SMG1i": 3,
+        "control": 3
+      },
+      "peptides": 5001,
+      "sample_peptide_observations": 29373,
+      "source_genes": 3592
+    }
+  },
+  "KO_to_proteome_gene_link": {
+    "gene_link_rows": 1072,
+    "gene_links_found": 120
+  },
+  "outputs": "reports/stage9",
+  "limitations": [
+    "No raw instrument files processed.",
+    "No new files downloaded.",
+    "PXD060572 sample conditions are not guessed.",
+    "PXD060572 is not assumed to be sample-paired to the ligandome.",
+    "PXD066995 CV -50 and CV -65 remain separate.",
+    "No paired inference from candidate replicate tags.",
+    "No inferential p-values calculated for small exploratory groups.",
+    "Reference FASTA gene/protein annotation is not source abundance.",
+    "NMD causality requires transcript/splicing evidence.",
+    "Cross-study comparisons remain exploratory.",
+    "Researcher validation is required before AACR submission claims."
+  ]
+}

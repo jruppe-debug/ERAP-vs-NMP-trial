@@ -1,0 +1,8 @@
+﻿Environment snapshot: December 29, 2026
+Python executable: C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\.venv\Scripts\python.exe
+Python version: Python 3.11.9
+Active virtual environment: C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\.venv
+Dependency snapshot: requirements-current-session-2026-12-29.txt
+
+This records the active environment; it is not a guarantee that every
+package is required by the project.

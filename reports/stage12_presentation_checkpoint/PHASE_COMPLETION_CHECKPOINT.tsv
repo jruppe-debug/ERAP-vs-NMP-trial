@@ -1,0 +1,10 @@
+phase	name	status	evidence	remaining
+1	34-accession discovery and registry	registry established; accession metadata reconciliation ongoing	data/manifests/accession_manifest.tsv; reports/stage8/	Verify metadata, SDRF, and unresolved 34-vs-37 entries
+2	Dataset-specific file and design harmonization	partial; first-wave sample maps exist	reports/stage7/; reports/stage9/	Confirm biological n, technical nesting, conditions, HLA type, and pairing
+3	Published-output retrieval	partial	data/downloads/	Retrieve missing quantitative tables, SDRFs, HLA typing, and relevant RNA data
+4	Format-specific ingestion	prototype across several formats	data/processed/; reports/stage3/ through reports/stage9/	Complete tested adapters across priority accessions and document schemas
+5	Differential peptide analysis	initial ERAP1 and PXD066995 analyses completed	reports/stage7/; reports/stage9/; reports/stage10_v2/	Expand validated detection/intensity analyses to other compatible accessions
+6	Pathway and mechanistic integration	initial prototype completed; major evidence gaps remain	reports/stage10_v2/; reports/step4_stratification/	Matched source proteome, transcript/splicing, HLA, and candidate validation
+7	Cross-dataset replication	exploratory comparisons only	reports/stage10_v2/; reports/step4_stratification/	Compare compatible contrasts and independent studies; account for heterogeneity
+8	Combination-mechanism hypotheses	hypothesis generated; interaction not tested	joint NMD-ERAP1 shared-source-gene analysis	Same-model factorial experiment and independent replication
+9	AACR figures and poster outputs	researcher brief and draft evidence tables available	reports/stage9/; reports/stage10_v2/; reports/step4_stratification/	Finalize figures, workbook, methods, candidate evidence, and submission-ready claims

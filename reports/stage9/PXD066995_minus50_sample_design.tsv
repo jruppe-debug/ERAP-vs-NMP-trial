@@ -1,0 +1,7 @@
+cv	sample_id	condition	run_id	mapping_status	pairing_status	biological_n_unit	technical_runs_are_not_biological_replicates
+CV_-50	H1048_ctrl_CV_-50_bio1	control	OE2-20250226_002_DIA	matched_exact	candidate_replicate_tag_only_not_confirmed	sample_id	yes
+CV_-50	H1048_ctrl_CV_-50_bio2	control	OE2-20250226_006_DIA	matched_exact	candidate_replicate_tag_only_not_confirmed	sample_id	yes
+CV_-50	H1048_ctrl_CV_-50_bio4	control	OE2-20250226_014_DIA	matched_exact	candidate_replicate_tag_only_not_confirmed	sample_id	yes
+CV_-50	H1048_SMG1i_CV_-50_bio1	SMG1i	OE2-20250226_018_DIA	matched_exact	candidate_replicate_tag_only_not_confirmed	sample_id	yes
+CV_-50	H1048_SMG1i_CV_-50_bio2	SMG1i	OE2-20250226_022_DIA	matched_exact	candidate_replicate_tag_only_not_confirmed	sample_id	yes
+CV_-50	H1048_SMG1i_CV_-50_bio4	SMG1i	OE2-20250226_030_DIA	matched_exact	candidate_replicate_tag_only_not_confirmed	sample_id	yes

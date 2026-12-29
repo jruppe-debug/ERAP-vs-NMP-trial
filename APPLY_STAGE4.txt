@@ -1,0 +1,6 @@
+Extract this ZIP into the existing nested repository root, merging folders.
+Then run:
+  python -m pytest -q integration\tests
+  python integration\ingest\profile_diagnostics.py
+  python integration\ingest\build_adapter_blueprint.py
+Do not normalize tables until exact column mappings and sample maps are reviewed.

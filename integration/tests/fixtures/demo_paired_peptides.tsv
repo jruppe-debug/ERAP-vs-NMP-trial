@@ -1,0 +1,25 @@
+sample_id	pair_id	condition	peptide	source_gene	abundance	hla_class	organism
+0_control	PAIR0	control	SLYNTVATL	TAP1	100	I	Homo sapiens
+0_treated	PAIR0	treated	SLYNTVATL	TAP1	50	I	Homo sapiens
+0_treated	PAIR0	treated	NLVPMVATV	ERAP1	200	I	Homo sapiens
+1_control	PAIR1	control	SLYNTVATL	TAP1	101	I	Homo sapiens
+1_treated	PAIR1	treated	SLYNTVATL	TAP1	51	I	Homo sapiens
+1_treated	PAIR1	treated	NLVPMVATV	ERAP1	201	I	Homo sapiens
+2_control	PAIR2	control	SLYNTVATL	TAP1	102	I	Homo sapiens
+2_treated	PAIR2	treated	SLYNTVATL	TAP1	52	I	Homo sapiens
+2_treated	PAIR2	treated	NLVPMVATV	ERAP1	202	I	Homo sapiens
+3_control	PAIR3	control	SLYNTVATL	TAP1	103	I	Homo sapiens
+3_treated	PAIR3	treated	SLYNTVATL	TAP1	53	I	Homo sapiens
+3_treated	PAIR3	treated	NLVPMVATV	ERAP1	203	I	Homo sapiens
+4_control	PAIR4	control	SLYNTVATL	TAP1	104	I	Homo sapiens
+4_treated	PAIR4	treated	SLYNTVATL	TAP1	54	I	Homo sapiens
+4_treated	PAIR4	treated	NLVPMVATV	ERAP1	204	I	Homo sapiens
+5_control	PAIR5	control	SLYNTVATL	TAP1	105	I	Homo sapiens
+5_treated	PAIR5	treated	SLYNTVATL	TAP1	55	I	Homo sapiens
+5_treated	PAIR5	treated	NLVPMVATV	ERAP1	205	I	Homo sapiens
+6_control	PAIR6	control	SLYNTVATL	TAP1	106	I	Homo sapiens
+6_treated	PAIR6	treated	SLYNTVATL	TAP1	56	I	Homo sapiens
+6_treated	PAIR6	treated	NLVPMVATV	ERAP1	206	I	Homo sapiens
+7_control	PAIR7	control	SLYNTVATL	TAP1	107	I	Homo sapiens
+7_treated	PAIR7	treated	SLYNTVATL	TAP1	57	I	Homo sapiens
+7_treated	PAIR7	treated	NLVPMVATV	ERAP1	207	I	Homo sapiens

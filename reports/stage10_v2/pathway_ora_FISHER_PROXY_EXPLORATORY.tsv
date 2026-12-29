@@ -1,0 +1,11 @@
+module	selected_gene_count	universe_gene_count	module_genes_in_universe	overlap_count	overlap_genes	odds_ratio	fisher_p	experiment	contrast	background_type	test_status	fisher_q
+01_Antigen_processing_presentation	18	4977	27	0		0	1	PXD066995_CV_-50	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+02_Interferon_inflammatory_signaling	18	4977	26	0		0	1	PXD066995_CV_-50	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+04_Immune_suppression_evasion_exhaustion	18	4977	2	0		0	1	PXD066995_CV_-50	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+05_Protein_modification_NMD_proteasome_autophagy	18	4977	30	0		0	1	PXD066995_CV_-50	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+06_Tumor_stress_treatment_emergent_pathology	18	4977	21	1	RB1	14.52647059	0.07340677434	PXD066995_CV_-50	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	0.3670338717
+01_Antigen_processing_presentation	11	3100	23	0		0	1	PXD066995_CV_-65	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+02_Interferon_inflammatory_signaling	11	3100	19	0		0	1	PXD066995_CV_-65	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+04_Immune_suppression_evasion_exhaustion	11	3100	1	0		0	1	PXD066995_CV_-65	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+05_Protein_modification_NMD_proteasome_autophagy	11	3100	16	0		0	1	PXD066995_CV_-65	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1
+06_Tumor_stress_treatment_emergent_pathology	11	3100	18	0		0	1	PXD066995_CV_-65	SMG1i_vs_control	observed_ligand_source_gene_proxy	exploratory_proxy_only	1

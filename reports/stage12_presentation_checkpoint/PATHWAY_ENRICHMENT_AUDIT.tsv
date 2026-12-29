@@ -1,0 +1,4 @@
+analysis	rows	test_statuses	p_values_available	q_values_available	interpretation
+strict_source_proteome_ORA	12	NOT_TESTED_NO_MATCHED_SOURCE_PROTEOME_UNIVERSE	0	0	Check the background universe and pathway family before presenting enrichment as confirmatory.
+proxy_ORA	10	exploratory_proxy_only	10	10	Check the background universe and pathway family before presenting enrichment as confirmatory.
+GSEA_style	16		16	16	Check the background universe and pathway family before presenting enrichment as confirmatory.

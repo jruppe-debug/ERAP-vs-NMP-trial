@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-12-29T20:30:01.064962+00:00",
+  "repository": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec",
+  "project_scope": "original 34-accession, phase-based project",
+  "step": "4 \u2014 effect stratification and prioritization",
+  "input_effect_records": 25696,
+  "NMD_effect_records": 23586,
+  "ERAP1_effect_records": 2110,
+  "primary_stratum_counts": {
+    "G1_detection_driven": 540,
+    "G1_plus_G2_mixed_detection_and_intensity": 106,
+    "G2_conditional_intensity_driven": 11608,
+    "no_large_effect_under_prespecified_thresholds": 13442
+  },
+  "matched_source_protein_records": 0,
+  "shared_NMD_ERAP1_source_genes": 59,
+  "score_weights": {
+    "detection": 25.0,
+    "conditional_intensity": 25.0,
+    "statistical_support": 20.0,
+    "directional_replication": 20.0,
+    "matched_source_residual": 10.0
+  },
+  "thresholds": {
+    "detection_prevalence_delta": 0.5,
+    "conditional_intensity_abs_log2": 0.5,
+    "source_residual_abs_log2": 0.5
+  },
+  "limitations": [
+    "The score is a prioritization device, not a validated biological score.",
+    "Stage 7 source adjustments are unpaired and excluded from G3/G4.",
+    "PXD066995 source annotations are not source-protein abundance.",
+    "No paired sample tests are newly inferred by this stage.",
+    "CV -50 and CV -65 are within-accession settings, not independent studies.",
+    "Shared NMD-ERAP1 genes do not establish a joint perturbation interaction.",
+    "A matched source-proteome table is needed to populate G3/G4."
+  ],
+  "outputs": "C:\\Users\\jwrup\\Downloads\\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\\reports\\step4_stratification"
+}

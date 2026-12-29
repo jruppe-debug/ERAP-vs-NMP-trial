@@ -1,0 +1,17 @@
+experiment	effect_level	endpoint	input_rows	p_values_available	q_values_available	q_below_0_05	q_below_0_01	status	interpretation
+PXD066995_minus50	peptide	unpaired_detection	10508	10508	10508	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	peptide	unpaired_conditional_intensity	10508	10312	10312	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	peptide	paired_detection	10508	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	peptide	paired_conditional_intensity	10508	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	gene	unpaired_detection	4977	4977	4977	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	gene	unpaired_conditional_intensity	4977	4914	4914	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	gene	paired_detection	4977	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus50	gene	paired_conditional_intensity	4977	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	peptide	unpaired_detection	5001	5001	5001	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	peptide	unpaired_conditional_intensity	5001	4880	4880	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	peptide	paired_detection	5001	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	peptide	paired_conditional_intensity	5001	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	gene	unpaired_detection	3100	3100	3100	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	gene	unpaired_conditional_intensity	3100	3047	3047	0	0	available	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	gene	paired_detection	3100	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.
+PXD066995_minus65	gene	paired_conditional_intensity	3100	0	0	0	0	not_run_or_no_eligible_pairs	Statistical tests are exploratory until sample design, replicate units, and missingness are reviewed.

@@ -1,0 +1,35 @@
+accession	total_files	search_files	raw_files	raw_GB	sdrf_available	search_examples
+PXD006939	125	2	121	205.95	True	search.zip;Searchscxproteomics.zip
+PXD009602	1058	528	528	246.05	True	UPN_12_HLA-class_I_NMT_benign_Rep4.msf;UPN_11_HLA-class_II_CRC_malignant_Rep4.msf;UPN_11_HLA-class_I_NMT_benign_PA2_pre-adjustment.msf;UPN_18_HLA-class_II_CRC_malignant_Rep3.msf;UPN_8_HLA-class_II_NMT_benign_Rep5.msf
+PXD027859	49	12	24	18.49	True	D_Lopez_exp2_PEAKS_30_1A.xml;D_Lopez_exp2_PEAKS_32_2A.xml;D_Lopez_exp2_PEAKS_36_2B.xml;D_Lopez_exp2_PEAKS_7_4A.xml;D_Lopez_exp2_PEAKS_23_4C.xml
+PXD033935	264	48	167	83.66	True	170116_AM_ATRT17_Tue39L243_20__Rep123_CoProcessed_25cm90min3s_msms35.msf;160607_NT_ATRT1_W632_20__Rep123_CoProcessed_25cm90min3s_msms14.msf;160719_NT_ATRT14_Tue39L243_20__Rep1-5_CoProcessed_25cm90min3s_msms4.msf;160610_NT_ATRT11_W632_20__Rep123_CoProcessed_25cm90min3s_msms30.msf;160610_NT_ATRT9_Tue39L243_20__Rep123_CoProcessed_25cm90min3s_msms23.msf
+PXD054097	138	23	103	83.34	True	MaMel63a_Ctrl_T2.csv.gz.pep.annotated.csv.gz;MaMel63a_Ctrl_T1.csv.gz.pep.annotated.csv.gz;MaMel63a_VC2_T2.csv.gz.pep.annotated.csv.gz;MaMel63a_Trame_T2.csv.gz.pep.annotated.csv.gz;UKE-Mel105b_Ctrl_T2.csv.gz.pep.annotated.csv.gz
+PXD054417	94	1	36	12.13	True	Panc1_HLAp_Small_DIA_DIANN_main_Report.tsv
+PXD054491	21	2	18	3.39	True	spectronaut_Result_PartI.sne;Peptide_List_PartI.txt
+PXD054494	21	2	18	3.1	True	spectronaut_Result_PartII.sne;Peptide_List_PartII.txt
+PXD054678	62	1	60	109.24	True	MSquant.pdStudy
+PXD055207	29	1	23	32.29	True	HT29_Autophagy_IPP_Peptides.csv
+PXD057177	86	0	63	30.61	True	
+PXD058267	117	46	68	117.14	True	721-4_10-16-2021_Slot1-04_1743.d_20211025_Byonic.xlsx;174_2_10-21-2021_Slot1-14_1820.d_20211026_Byonic.xlsx;2711_3_peptide.tsv;721BQ-1_10-17-2021_Slot1-49_1756.d_20211026_Byonic.xlsx;721BQ-3_10-17-2021_Slot1-51_1758.d_20211026_Byonic.xlsx
+PXD058775	31	2	18	25.84	True	Niotis_et_al_2024_Proteins.xlsx;Niotis_et_al_2024_Peptides.xlsx
+PXD060572	77	3	36	30.58	True	Stratikos_30431_181224_report.unique_genes_matrix.tsv;Stratikos_30431_181224_report.pg_matrix.tsv;Stratikos_30431_181224_report.pr_matrix.tsv
+PXD060684	73	0	34	21.9	True	
+PXD061178	33	1	31	58.8	True	sdrf_backup.tsv
+PXD061196	184	0	61	34.97	True	
+PXD061731	120	6	24	22.13	True	db_library.tsv;db.proteins.csv;db.modifiedPeptide.csv;db.protein-peptides.csv;db.peptides.csv
+PXD062352	127	6	119	150.17	True	U937_Listeria_infection_psms.txt;U937_BCG_infection_psms.txt;U937_class_I_all_dilutions_psms.txt;JY_class_I_all_dilutions_psms.txt;HeLa_class_I_all_dilutions_psms.txt
+PXD065200	11	1	4	3.31	True	peptide.csv
+PXD066255	43	1	40	41.64	True	SEARCH_FILE_KESSLER_ET_AL_db_peptides.xlsx
+PXD066995	36	6	24	30.59	True	H1048_SMG1i_directDIA_CV_-50_no-rep3_Report_immunopeptidomics_v2_Pivot.xls;H1048_SMG1i_directDIA_CV_-50_no-rep3_Report_immunopeptidomics_fragments_v2_Normal.xls;results_optiPRM_hlPRM-spike-in.csv;H1048_SMG1i_directDIA_CV_-65_no-rep3_Report_immunopeptidomics_fragments_v2_Normal.xls;results_optiPRM_lPRM.csv
+PXD068488	237	124	112	74.56	True	191125_LM_Thymus_1_DR2a_20__Rep_3_Prep2_25cm90min3s_msms29.msf;180811_LM_Thymus_2_DR2b_20__Rep_1_25cm90min3s_msms29.msf;180918_LM_RRMS_6_EBV_B_cells_DR2a_20__Rep_1_25cm90min3s_msms15.msf;180918_LM_Thymus_3_DR2a_20__Rep_2_25cm90min3s_msms2.msf;HD_a_EBV_B_cells_DR2b_peptide.tsv
+PXD068540	29	4	24	20.75	True	P1443_210423.msf;P1501_040723.msf;P1593_081223.msf;P1640_020923_lfq.msf
+PXD068567	98	80	16	24.86	True	S09_de_novo_only_peptides.csv;S01_DB_search_psm.csv;S03_proteins.csv;S12_protein-peptides.csv;S10_de_novo_only_peptides.csv
+PXD068731	140	115	23	28.12	True	Sara_Feola_20230213_Human-SeriesB_B10_DB_search_psm.csv;Sara_Feola_20230213_Human-SeriesB_B07_DB_search_psm.csv;Sara_Feola_20230213_Human-SeriesB_B06_peptide.csv;Sara_Feola_20230213_Human-SeriesA_A12_de_novo_only_peptides.csv;Sara_Feola_20230213_Human-SeriesB_B06_DB_search_psm.csv
+PXD069094	28	1	25	39.65	True	Supplementary_tables.xlsx
+PXD069965	101	50	50	23.23	True	240723_MW_B16_WT_KBKO_Y3B22_17share_DDA4_400-650mz_msms24.msf;240723_MW_B16_CL1_KBKO_Y3B22_17share_DDA4_400-650mz_msms30.msf;230821_MW_MC38_WT_DB_Y3B22_17share_DDA_3_400-650mz_msms41.msf;230821_MW_MC38_CL3_KB_Y3B22_17share_DDA_3_400-650mz_msms35.msf;230821_MW_MC38_CL3_DB_Y3B22_17share_DDA_4_400-650mz_msms48.msf
+PXD070607	25	3	20	72.45	True	combined_peptide_SW620NSG.tsv;combined_peptide_MIAPACA2.tsv;24105_DIANN_proteins.xlsx
+PXD070941	22	10	8	4.14	True	psm_DIPG_vehicle_M142depl.tsv;psm_U87_treated.tsv;psm_U87_vehicle_M142depl.tsv;psm_DIPG_treated_M142depl.tsv;psm_U87_vehicle.tsv
+PXD073207	91	45	45	48.11	True	FDA01F_A2301_CasPhi_75_S4-A4_1_5206.pepXML;FDA01I_B4402_CasPhi_HLA1_125_S4-A1_1_5360.pepXML;FDA01_ExpJ_A1101_Cas12a_HLA1_10M_S4-A5_1_7695.pepXML;FDA01E_B0801_SaCas9_HLA1_66_S4-A6_1_4591.pepXML;FDA01_ExpJ_A0201_Cas12a_HLA1_10M_S4-A1_1_7683.pepXML
+PXD078553	12	1	10	49.62	True	Melanoma_plasma_Tissue_complete.xlsx
+PXD079436	54	0	49	42.77	True	
+PXD079646	49	21	27	8.1	True	2022_1114_JCA_1909_SA_25_Waters_20221107_01.msf;2022_1133_JCA_TS1912_75_Waters_20221115_01.msf;2022_1133_JCA_1908_FS_75_Waters_20221114_01.msf;2022_1114_JCA_1909_FS_NR1_Waters_20221104_01.msf;2022_1114_JCA_1907_FS_NR_Waters_20221020_01.msf

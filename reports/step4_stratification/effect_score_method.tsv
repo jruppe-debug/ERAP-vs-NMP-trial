@@ -1,0 +1,6 @@
+component	weight	calculation	availability_rule
+Detection magnitude	25	25 x min(abs(detection prevalence delta), 1)	A numeric sample-level detection delta or a categorical Stage 7 gained/lost status
+Conditional intensity magnitude	25	25 x min(abs(log2 intensity effect) / 2, 1)	Conditional effect measured among detected samples
+Statistical support	20	Bounded score from adjusted q; q >= 0.05 earns zero	An available adjusted q-value
+Directional replication	20	20 concordant; 10 neutral/zero; 0 discordant	Same peptide/gene and contrast found in the comparison dataset
+Matched source-protein residual	10	10 x min(abs(peptide log2 effect - source-protein log2 effect) / 2, 1)	Explicitly confirmed compatible source-proteome effect; unpaired companion data excluded

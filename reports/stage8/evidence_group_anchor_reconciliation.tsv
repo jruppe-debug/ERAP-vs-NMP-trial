@@ -1,0 +1,23 @@
+accession	in_canonical_manifest	evidence_group	local_metadata_file_count	interpretation
+PXD006939	yes	D	0	Canonical manifest member.
+PXD054097	yes	B	0	Canonical manifest member.
+PXD054417	yes	B	1	Canonical manifest member.
+PXD054491	yes	A	1	Canonical manifest member.
+PXD054494	yes	A	1	Canonical manifest member.
+PXD055207	yes	C	1	Canonical manifest member.
+PXD056426	no	A	0	Named evidence-group anchor not found in canonical manifest; investigate without silently adding it.
+PXD058775	yes	E	0	Canonical manifest member.
+PXD060572	yes	A	3	Canonical manifest member.
+PXD060684	yes	B	0	Canonical manifest member.
+PXD061178	yes	D	0	Canonical manifest member.
+PXD061196	yes	C	0	Canonical manifest member.
+PXD061731	yes	B	2	Canonical manifest member.
+PXD062352	yes	E	0	Canonical manifest member.
+PXD066995	yes	C	9	Canonical manifest member.
+PXD068540	yes	A	0	Canonical manifest member.
+PXD068731	yes	B	0	Canonical manifest member.
+PXD069965	yes	A	0	Canonical manifest member.
+PXD070941	yes	C	0	Canonical manifest member.
+PXD078553	yes	D	0	Canonical manifest member.
+PXD079436	yes	D	0	Canonical manifest member.
+PXD085470	no	A	0	Named evidence-group anchor not found in canonical manifest; investigate without silently adding it.

@@ -1,0 +1,13 @@
+sample_id	pair_id	condition	peptide	source_gene	abundance
+control_0		control	SLYNTVATL	TAP1	100
+control_1		control	SLYNTVATL	TAP1	101
+control_2		control	SLYNTVATL	TAP1	102
+control_3		control	SLYNTVATL	TAP1	103
+treated_0		treated	SLYNTVATL	TAP1	50
+treated_0		treated	NLVPMVATV	ERAP1	200
+treated_1		treated	SLYNTVATL	TAP1	51
+treated_1		treated	NLVPMVATV	ERAP1	201
+treated_2		treated	SLYNTVATL	TAP1	52
+treated_2		treated	NLVPMVATV	ERAP1	202
+treated_3		treated	SLYNTVATL	TAP1	53
+treated_3		treated	NLVPMVATV	ERAP1	203

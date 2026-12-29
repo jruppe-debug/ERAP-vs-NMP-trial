@@ -1,0 +1,8 @@
+Extract this ZIP into the nested repository root, merging folders.
+Then run:
+
+python -m pytest -q integration\tests
+python integration\staging\build_first_wave_shortlist.py
+
+Expected output: reports/integration/first_wave_file_shortlist.tsv
+No files are downloaded. All selection flags remain NO.

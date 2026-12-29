@@ -1,0 +1,32 @@
+figure_id	figure_title	panel	category	value	unit	interpretation
+F1	34-accession project coverage	A	canonical_manifest	34	accessions	Size of canonical registry, not number of completed analyses.
+F2	NMD peptide-level effect classes	CV_-50	G1_detection_driven	42	peptides	Sample-resolved descriptive classification; not a significance count.
+F2	NMD peptide-level effect classes	CV_-50	G2_conditional_intensity_driven	4961	peptides	Sample-resolved descriptive classification; not a significance count.
+F2	NMD peptide-level effect classes	CV_-50	G1_plus_G2_mixed	50	peptides	Sample-resolved descriptive classification; not a significance count.
+F2	NMD peptide-level effect classes	CV_-50	no_large_effect_at_thresholds	5455	peptides	Sample-resolved descriptive classification; not a significance count.
+F3	NMD observed peptide length distribution	CV_-50	7	207	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	8	619	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	9	7535	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	10	1378	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	11	552	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	12	142	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	13	42	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	14	18	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-50	15	15	peptides	Length distribution; HLA class/allotype not assigned here.
+F2	NMD peptide-level effect classes	CV_-65	G1_detection_driven	21	peptides	Sample-resolved descriptive classification; not a significance count.
+F2	NMD peptide-level effect classes	CV_-65	G2_conditional_intensity_driven	2705	peptides	Sample-resolved descriptive classification; not a significance count.
+F2	NMD peptide-level effect classes	CV_-65	G1_plus_G2_mixed	29	peptides	Sample-resolved descriptive classification; not a significance count.
+F2	NMD peptide-level effect classes	CV_-65	no_large_effect_at_thresholds	2246	peptides	Sample-resolved descriptive classification; not a significance count.
+F3	NMD observed peptide length distribution	CV_-65	7	89	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	8	369	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	9	3380	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	10	644	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	11	292	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	12	101	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	13	59	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	14	35	peptides	Length distribution; HLA class/allotype not assigned here.
+F3	NMD observed peptide length distribution	CV_-65	15	32	peptides	Length distribution; HLA class/allotype not assigned here.
+F4	NMD and ERAP1 shared source genes	A	any_gene_assignment	59	genes	Cross-study overlap; ambiguous gene assignments may contribute.
+F4	NMD and ERAP1 shared source genes	B	single_gene_NMD_assignment	44	genes	More conservative overlap restricted to single-gene NMD assignments.
+F5	Validation gaps	A	P1_gaps	5	items	High-priority validation requirements.
+F5	Validation gaps	B	P2_gaps	3	items	Next-tier validation requirements.

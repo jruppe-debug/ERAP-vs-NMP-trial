@@ -1,0 +1,181 @@
+# ERAP-vs-NMP: Project Handoff
+
+**Handoff date:** December 29, 2026  
+**Repository:** https://github.com/jruppe-debug/ERAP-vs-NMP-trial  
+**Current objective:** Build a reproducible, end-to-end, 34-accession immunopeptidomics integration and mechanistic analysis workflow, culminating in a defensible AACR abstract, figures, poster, and presentation.
+
+## 1. Scientific objective
+
+The project integrates immunopeptidomics and complementary proteomics, transcriptomics, chromatin, and immune-recognition evidence across a canonical 34-accession study registry.
+
+The goal is to distinguish four mechanisms of altered peptide presentation:
+
+1. **G1 — Detection/prevalence:** changes in the fraction of biological samples in which a peptide is detected.
+2. **G2 — Conditional intensity:** changes in peptide abundance among samples in which it is detected.
+3. **G3 — Source-protein-associated:** peptide changes that track changes in the corresponding source protein.
+4. **G4 — Presentation-specific:** peptide changes remaining after appropriately matched source-protein adjustment.
+
+Missing measurements must not be treated as zero. Technical acquisitions and fragment rows must not be counted as biological replicates. RNA predictions, gene annotations, binding predictions, and functional T-cell recognition are distinct evidence types.
+
+The 34-accession registry is the project scope. ERAP1 and NMD are mechanistic modules within the larger project, not replacements for the cross-accession objective.
+
+## 2. Evidence groups
+
+- **Antigen processing:** ERAP1, TAPBPR/TAPBPL, and related processing machinery.
+- **Immune activation and treatment:** BRAF/MEK, CDK4/6, interferon, AML treatment, and related perturbations.
+- **Alternative antigen presentation:** SUMO, SMG1/NMD inhibition, hypoxia/autophagy, and related mechanisms.
+- **Immune recognition and validation:** TCR, circulating HLA ligandomes, vaccine antigens, and HLA-I/II studies.
+- **Contextual/exploratory:** non-cancer, infection, mouse, raw-only, and insufficiently paired datasets.
+
+The canonical manifest at `data/manifests/accession_manifest.tsv` is intended to remain the source of truth. A 34-versus-37 accession discrepancy was identified and must remain explicitly documented until reconciled.
+
+## 3. Work completed and checkpoint evidence
+
+### Stage 7 — ERAP1 cross-accession integration
+
+Initial ERAP1 inhibitor and knockout contrasts were analyzed in PXD054491 and PXD054494.
+
+The inhibitor contrasts used two WT vehicle and two WT inhibitor biological samples per accession, with three technical acquisitions per biological sample. The KO contrast was analyzed separately.
+
+First-pass results:
+
+| Contrast | Peptides | Gained | Lost | Retained | BH q < 0.05 |
+|---|---:|---:|---:|---:|---:|
+| PXD054491 inhibitor | 614 | 22 | 133 | 417 | 0 |
+| PXD054494 inhibitor | 441 | 29 | 51 | 306 | 0 |
+| PXD054491 KO | 614 | 44 | 70 | 480 | 0 |
+| PXD054494 KO | 441 | 41 | 61 | 296 | 0 |
+
+No peptides passed the stated BH threshold. Gained/lost/retained are descriptive categories, not statistically significant discoveries.
+
+The exact-peptide overlap between the inhibitor contrasts was 171 peptides; 78 had the same direction. Directional concordance was weak. These accessions are within the same study family and do not establish independent publication-level replication.
+
+### Stage 8 — Project integration
+
+A project-level registry, phase-status tracking, peptide-change decomposition, and mechanistic priority queue were generated.
+
+The source-protein bridge was complete for the inhibitor contrast rows but absent for the KO quantitative contrasts. This distinction must be retained.
+
+### Stage 9 — Mechanistic integration
+
+PXD060572 whole-proteome data were profiled, but its sample-to-condition mapping was not verified. Do not infer condition labels or claim sample-matched ligandome/proteome adjustment.
+
+PXD066995 CV -50 and CV -65 sample-resolved peptide observations were generated. Sample pairing remained unconfirmed.
+
+### Stage 10 — NMD and ERAP1 integration
+
+The v2 script completed successfully. Paired tests were not run because no biological sample pairs had been verified.
+
+Strict pathway enrichment requires an experimentally measured, same-experiment source-protein universe. Proxy enrichment and ranked analyses are exploratory. CV -50 and CV -65 are within one accession, not independent publication-level replication.
+
+A joint NMD × ERAP1 interaction cannot be inferred from separate accessions. A same-model factorial experiment is required.
+
+### Stage 11 — Effect stratification
+
+The initial effect-classification output included:
+
+- G1 detection-driven: 540
+- G1 + G2 mixed: 106
+- G2 conditional-intensity-driven: 11,608
+- No large effect: 13,442
+
+These are heuristic effect classifications, not significance calls. The ERAP1 gained/lost categories were encoded as categorical ±1 values in the score pipeline; they are not measured prevalence deltas. G3/G4 are not yet adequately assessable.
+
+### Stage 12 — Research presentation checkpoint
+
+The Stage 12 checkpoint completed and produced:
+
+- 34-accession checkpoint and phase-completion audits
+- PXD066995 peptide-effect reconstructions for both CVs
+- 7,808 candidate validation queue rows
+- NMD–ERAP1 overlap audit
+- HLA transcript evidence audit
+- statistical test coverage and pathway enrichment audits
+- missing evidence and validation gaps
+- presentation figure data
+- initial researcher slide outline
+- research checkpoint and run summary
+
+The 7,808 records are a candidate review queue, not significant hits.
+
+This is an initial mechanistic integration checkpoint, not a completed 34-accession analysis or submission-ready AACR result.
+
+## 4. Highest-priority scientific work remaining
+
+1. Restore and verify the full 34-accession manifest and all original accession metadata.
+2. Complete the sample-condition map for PXD060572 protein groups 15476–15487 using authoritative study metadata.
+3. Determine whether PXD060572 can support a valid source-protein comparison with the ligandome data; do not assume sample matching.
+4. Verify PXD066995 biological sample design, treatment assignments, and pairing from original study documentation.
+5. Obtain a defensible measured source-protein background for strict pathway enrichment.
+6. Validate source-gene assignments, especially ambiguous multi-gene peptide mappings.
+7. Complete the IFN/treatment, TAPBPR/TAPBPL, SUMO, hypoxia/autophagy, and immune-recognition accession modules.
+8. Build common ingestion adapters and QC for all eligible accessions.
+9. Test independent replication only across genuinely independent studies with compatible assays and contrasts.
+10. Design or identify same-model factorial evidence to test NMD × ERAP1 interaction.
+11. Evaluate HLA typing, allele restriction, peptide length, normal-tissue expression, and immune-recognition evidence.
+12. Generate final reproducible figures, statistical tables, methods, abstract, poster, and presentation only after validation gates pass.
+
+## 5. Required end-to-end workflow
+
+The intended execution pipeline is:
+
+1. Accession discovery and reconciliation.
+2. File selection and sample-design harmonization.
+3. Published output and metadata retrieval.
+4. Format-specific ingestion into a common schema.
+5. Differential peptide-presentation analysis.
+6. Pathway and mechanistic integration.
+7. Cross-study validation.
+8. Combination-pathway hypothesis generation and evidence grading.
+9. AACR abstract, figures, tables, poster, and presentation generation.
+
+Every phase should have:
+- executable code and documented inputs;
+- explicit output locations;
+- validation and QC reports;
+- status tracking by accession;
+- reproducible logs;
+- clear failure states and missing-evidence labels.
+
+The final runner must not silently treat unavailable evidence as negative evidence or manufacture sample mappings.
+
+## 6. Repository recovery and provenance
+
+The original working directory was reset to commit `e14ad46` and cleaned with `git clean -fd`. Files tracked by that commit survived; untracked files were deleted. Original ZIP packages in the Downloads directory are recovery sources and should be preserved.
+
+The recovery process must:
+- export the surviving committed checkpoint;
+- preserve all original ZIP packages;
+- inventory archive contents before extraction;
+- restore the latest full-project package and subsequent stage overlays;
+- reconcile duplicate versions rather than blindly overwriting newer files;
+- retain generated reports, execution logs, scripts, manifests, and documentation;
+- record missing files and unrecovered artifacts explicitly.
+
+Do not commit large raw instrument files, private patient-level data, credentials, tokens, or unnecessary environment caches. Keep source datasets traceable by accession and download manifest. Include lightweight processed outputs and reproducibility metadata where appropriate.
+
+## 7. Conversation references
+
+These conversations contain project history, prior implementation decisions, execution troubleshooting, and future requirements:
+
+- https://chatgpt.com/share/6b341d9c-339c-83e9-b69d-e9e227d43963
+- https://chatgpt.com/share/6b335283-235c-83e9-b5b5-fc8be6bda3f3
+- https://chatgpt.com/c/6b33e071-1834-83e9-854a-df98bf9ca9f8
+
+These links are provenance references, not embedded transcript exports. If complete conversation transcripts are required for archival, export or copy them separately into a clearly labeled `docs/chat_history/` directory. Do not represent these links as full chat-log files.
+
+## 8. Completion criteria
+
+The project is complete only when:
+
+- all 34 registry entries have explicit evidence and execution status;
+- eligible datasets have reproducible ingestion and QC;
+- sample designs and biological replicate structures are verified;
+- peptide detection and conditional intensity are analyzed separately;
+- source-protein adjustment is performed only where matched measurements justify it;
+- pathway analyses use defensible backgrounds;
+- cross-study replication and combination hypotheses are appropriately qualified;
+- all statistical and mechanistic limitations are documented;
+- a single documented workflow can regenerate the final tables, figures, abstract, and poster from the available inputs.
+
+**Current status:** Initial Stage 12 research checkpoint. The 34-accession end-to-end workflow and final AACR deliverables remain in progress.

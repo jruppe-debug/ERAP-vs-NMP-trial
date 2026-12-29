@@ -1,0 +1,10 @@
+input	path	exists	rows	columns
+canonical accession manifest	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\data\manifests\accession_manifest.tsv	yes	34	30
+Stage 7 ERAP1 differential	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage7\ERAP1_all_accession_differential_elution.tsv	yes	2110	19
+Stage 7 ERAP1 source bridge	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage7\ERAP1_peptide_source_proteome_link.tsv	yes	1055	25
+Stage 8 registry	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage8\master_accession_registry.tsv	yes	34	7
+Stage 9 NMD CV -50 observations	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage9\PXD066995_minus50_sample_peptide_observations.tsv	yes	61952	16
+Stage 9 NMD CV -65 observations	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage9\PXD066995_minus65_sample_peptide_observations.tsv	yes	29373	16
+Stage 10 v2 CV -50 tests	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage10_v2\PXD066995_minus50_peptide_tests.tsv	yes	10508	34
+Stage 10 v2 CV -65 tests	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\stage10_v2\PXD066995_minus65_peptide_tests.tsv	yes	5001	34
+Stage 11 effect stratification	C:\Users\jwrup\Downloads\ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2\ERAP1-workflow-erap-pathway-screen-tapbp-prespec\reports\step4_stratification\effect_stratification_all.tsv	yes	25696	47
