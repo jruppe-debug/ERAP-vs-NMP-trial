@@ -2,31 +2,26 @@
 
 Derived from the working tree and git history by `tools/status_ledger.py`. Every value here is measured, not asserted. Regenerate before trusting it; where this disagrees with `docs/EXECUTION_LOG.md`, this file is correct.
 
-Generated: 2026-12-30T01:03:50Z
+Generated: 2026-12-30T01:08:12Z
 
 ## Git
 
-- branch: `handoff-2026-12-29` at `97f8093d` — C-1: repository preservation snapshot and overwrite audit
-- upstream: **none configured** — nothing on this branch exists on GitHub. `git push -u origin handoff-2026-12-29` publishes it.
+- branch: `handoff-2026-12-29` at `01fc7d80` — C0+: dependency-doctor agent and checkpoint skill
+- upstream `origin/handoff-2026-12-29`: pushed: no, 1 commit(s) unpushed
 - `main` at `434b67bd`, `origin/main` at `434b67bd`: unchanged, as required
-- working tree: 9 uncommitted entr(y/ies)
-  - `M  docs/EXECUTION_LOG.md`
-  - `M  integration/requirements.txt`
-  - `A  runtime/BASELINE_2026-12-29.json`
-  - `A  runtime/record_baseline.py`
-  - `?? .claude/`
-  - `?? integration/tests/test_guard_destructive.py`
-  - `?? pyproject.toml`
-  - `?? requirements.lock.txt`
-  - `?? tools/`
+- working tree: 4 uncommitted entr(y/ies)
+  - `M reports/BUILD_STATUS.md`
+  - ` M reports/BUILD_STATUS.tsv`
+  - `?? recovery/ARCHIVE_INVENTORY.tsv`
+  - `?? recovery/inventory_archives.py`
 
 ## Checkpoints
 
 | Checkpoint | Status | Commit | Artifacts present |
 | --- | --- | --- | --- |
 | C-1 | COMPLETE | `97f8093` | 4/4 |
-| C0 | UNCOMMITTED | `—` | 3/3 |
-| C1 | NOT_STARTED | `—` | 0/6 |
+| C0 | COMPLETE | `01fc7d8` | 3/3 |
+| C1 | IN_PROGRESS | `—` | 1/6 |
 | C2 | NOT_STARTED | `—` | 0/4 |
 | C3 | NOT_STARTED | `—` | 0/3 |
 | C4 | NOT_STARTED | `—` | 0/2 |
@@ -39,7 +34,6 @@ Generated: 2026-12-30T01:03:50Z
 
 ### Declared but absent
 
-- `recovery/ARCHIVE_INVENTORY.tsv` (C1)
 - `recovery/RESTORE_CONFLICTS.tsv` (C1)
 - `recovery/UNRECOVERED.md` (C1)
 - `integration/stage7/run_stage7_integration.py` (C1)
@@ -80,7 +74,7 @@ All 6 protected files present and unmodified against HEAD.
 
 - state: PASSING
 - collected: 84, failing: 0
-- last run: 2026-12-30T01:02:58Z
+- last run: 2026-12-30T01:04:38Z
 
 ## Report directories
 
