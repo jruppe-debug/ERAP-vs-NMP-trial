@@ -1,0 +1,731 @@
+{
+  "34_vs_37_accession_reconciliation.tsv": {
+    "original_rows": 37,
+    "candidate_rows": 37,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 37,
+    "columns_compared_exact": [
+      "accession",
+      "title",
+      "verdict",
+      "local_data_status",
+      "_merge",
+      "stage7_status"
+    ],
+    "columns_compared_numeric": [
+      "n_files",
+      "sdrf_rows",
+      "files_seen",
+      "downloaded_files_seen"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "accession_buildout_ledger.tsv": {
+    "original_rows": 37,
+    "candidate_rows": 37,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 37,
+    "columns_compared_exact": [
+      "accession",
+      "title",
+      "verdict",
+      "stage7_status",
+      "inventory_scanned",
+      "files_downloaded",
+      "sample_design_resolved",
+      "peptide_matrix_ingested",
+      "differential_elution_complete",
+      "source_expression_joined",
+      "mechanism_annotated",
+      "cross_accession_validated",
+      "combination_hypothesis_linked",
+      "thesis_figure_ready",
+      "blocker_or_next_action"
+    ],
+    "columns_compared_numeric": [],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "ERAP1_all_accession_differential_elution.tsv": {
+    "original_rows": 2110,
+    "candidate_rows": 2110,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 2110,
+    "columns_compared_exact": [
+      "accession",
+      "contrast",
+      "peptide_sequence",
+      "status"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control",
+      "n_bio_treatment",
+      "control_detected_n",
+      "treatment_detected_n",
+      "control_detection_fraction",
+      "treatment_detection_fraction",
+      "detection_delta",
+      "log2fc_run_median_centered",
+      "log2fc_raw_detected_only",
+      "exact_permutation_p_intensity",
+      "fisher_p_detection",
+      "control_floor_fraction",
+      "treatment_floor_fraction",
+      "intensity_q_bh",
+      "detection_q_bh"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "ERAP1_all_sample_qc.tsv": {
+    "original_rows": 12,
+    "candidate_rows": 12,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 12,
+    "columns_compared_exact": [
+      "accession",
+      "bio_sample",
+      "group"
+    ],
+    "columns_compared_numeric": [
+      "peptides_any",
+      "median_log2_norm",
+      "mean_floor_fraction",
+      "mean_tech_detection_fraction"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "ERAP1_cross_accession_peptide_direction.tsv": {
+    "original_rows": 171,
+    "candidate_rows": 171,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 171,
+    "columns_compared_exact": [
+      "accession_491",
+      "contrast_491",
+      "peptide_sequence",
+      "status_491",
+      "accession_494",
+      "contrast_494",
+      "status_494",
+      "direction_concordant"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control_491",
+      "n_bio_treatment_491",
+      "control_detected_n_491",
+      "treatment_detected_n_491",
+      "control_detection_fraction_491",
+      "treatment_detection_fraction_491",
+      "detection_delta_491",
+      "log2fc_run_median_centered_491",
+      "log2fc_raw_detected_only_491",
+      "exact_permutation_p_intensity_491",
+      "fisher_p_detection_491",
+      "control_floor_fraction_491",
+      "treatment_floor_fraction_491",
+      "intensity_q_bh_491",
+      "detection_q_bh_491",
+      "n_bio_control_494",
+      "n_bio_treatment_494",
+      "control_detected_n_494",
+      "treatment_detected_n_494",
+      "control_detection_fraction_494",
+      "treatment_detection_fraction_494",
+      "detection_delta_494",
+      "log2fc_run_median_centered_494",
+      "log2fc_raw_detected_only_494",
+      "exact_permutation_p_intensity_494",
+      "fisher_p_detection_494",
+      "control_floor_fraction_494",
+      "treatment_floor_fraction_494",
+      "intensity_q_bh_494",
+      "detection_q_bh_494"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "ERAP1_peptide_source_proteome_link.tsv": {
+    "original_rows": 1055,
+    "candidate_rows": 1055,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 1055,
+    "columns_compared_exact": [
+      "accession",
+      "contrast",
+      "peptide_sequence",
+      "status",
+      "source_gene",
+      "source_adjustment_status"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control",
+      "n_bio_treatment",
+      "control_detected_n",
+      "treatment_detected_n",
+      "control_detection_fraction",
+      "treatment_detection_fraction",
+      "detection_delta",
+      "log2fc_run_median_centered",
+      "log2fc_raw_detected_only",
+      "exact_permutation_p_intensity",
+      "fisher_p_detection",
+      "control_floor_fraction",
+      "treatment_floor_fraction",
+      "intensity_q_bh",
+      "detection_q_bh",
+      "proteome_n_control",
+      "proteome_n_inhibitor",
+      "proteome_log2fc_inhibitor_vs_wt",
+      "source_adjusted_log2fc_exploratory"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054491_ERAP1_KO_vs_WT_DMSO_differential.tsv": {
+    "original_rows": 614,
+    "candidate_rows": 614,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 614,
+    "columns_compared_exact": [
+      "accession",
+      "contrast",
+      "peptide_sequence",
+      "status"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control",
+      "n_bio_treatment",
+      "control_detected_n",
+      "treatment_detected_n",
+      "control_detection_fraction",
+      "treatment_detection_fraction",
+      "detection_delta",
+      "log2fc_run_median_centered",
+      "log2fc_raw_detected_only",
+      "exact_permutation_p_intensity",
+      "fisher_p_detection",
+      "control_floor_fraction",
+      "treatment_floor_fraction",
+      "intensity_q_bh",
+      "detection_q_bh"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054491_peptide_biological_sample_matrix.tsv": {
+    "original_rows": 3684,
+    "candidate_rows": 3684,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 3684,
+    "columns_compared_exact": [
+      "accession",
+      "peptide_sequence",
+      "bio_sample",
+      "group",
+      "detected"
+    ],
+    "columns_compared_numeric": [
+      "bio_rep",
+      "tech_n",
+      "tech_detected_n",
+      "detection_fraction",
+      "log2_norm",
+      "log2_raw",
+      "floor_fraction",
+      "quantity_median"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054491_sample_design_resolved.tsv": {
+    "original_rows": 18,
+    "candidate_rows": 18,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 18,
+    "columns_compared_exact": [
+      "accession",
+      "source name",
+      "bio_sample",
+      "comment[data file]",
+      "raw_stem",
+      "group",
+      "treatment_text",
+      "genetic"
+    ],
+    "columns_compared_numeric": [
+      "sample_id",
+      "bio_rep",
+      "tech_rep"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054491_sample_qc.tsv": {
+    "original_rows": 6,
+    "candidate_rows": 6,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 6,
+    "columns_compared_exact": [
+      "accession",
+      "bio_sample",
+      "group"
+    ],
+    "columns_compared_numeric": [
+      "peptides_any",
+      "median_log2_norm",
+      "mean_floor_fraction",
+      "mean_tech_detection_fraction"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054491_WT_ERAP1i_vs_WT_DMSO_differential.tsv": {
+    "original_rows": 614,
+    "candidate_rows": 614,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 614,
+    "columns_compared_exact": [
+      "accession",
+      "contrast",
+      "peptide_sequence",
+      "status"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control",
+      "n_bio_treatment",
+      "control_detected_n",
+      "treatment_detected_n",
+      "control_detection_fraction",
+      "treatment_detection_fraction",
+      "detection_delta",
+      "log2fc_run_median_centered",
+      "log2fc_raw_detected_only",
+      "exact_permutation_p_intensity",
+      "fisher_p_detection",
+      "control_floor_fraction",
+      "treatment_floor_fraction",
+      "intensity_q_bh",
+      "detection_q_bh"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054494_ERAP1_KO_vs_WT_DMSO_differential.tsv": {
+    "original_rows": 441,
+    "candidate_rows": 441,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 441,
+    "columns_compared_exact": [
+      "accession",
+      "contrast",
+      "peptide_sequence",
+      "status"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control",
+      "n_bio_treatment",
+      "control_detected_n",
+      "treatment_detected_n",
+      "control_detection_fraction",
+      "treatment_detection_fraction",
+      "detection_delta",
+      "log2fc_run_median_centered",
+      "log2fc_raw_detected_only",
+      "exact_permutation_p_intensity",
+      "fisher_p_detection",
+      "control_floor_fraction",
+      "treatment_floor_fraction",
+      "intensity_q_bh",
+      "detection_q_bh"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054494_peptide_biological_sample_matrix.tsv": {
+    "original_rows": 2646,
+    "candidate_rows": 2646,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 2646,
+    "columns_compared_exact": [
+      "accession",
+      "peptide_sequence",
+      "bio_sample",
+      "group",
+      "detected"
+    ],
+    "columns_compared_numeric": [
+      "bio_rep",
+      "tech_n",
+      "tech_detected_n",
+      "detection_fraction",
+      "log2_norm",
+      "log2_raw",
+      "floor_fraction",
+      "quantity_median"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054494_sample_design_resolved.tsv": {
+    "original_rows": 18,
+    "candidate_rows": 18,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 18,
+    "columns_compared_exact": [
+      "accession",
+      "source name",
+      "bio_sample",
+      "comment[data file]",
+      "raw_stem",
+      "group",
+      "treatment_text",
+      "genetic"
+    ],
+    "columns_compared_numeric": [
+      "sample_id",
+      "bio_rep",
+      "tech_rep"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054494_sample_qc.tsv": {
+    "original_rows": 6,
+    "candidate_rows": 6,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "accession"
+    ],
+    "key_mode": "position",
+    "key_not_unique": true,
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 6,
+    "columns_compared_exact": [
+      "accession",
+      "bio_sample",
+      "group"
+    ],
+    "columns_compared_numeric": [
+      "peptides_any",
+      "median_log2_norm",
+      "mean_floor_fraction",
+      "mean_tech_detection_fraction"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD054494_WT_ERAP1i_vs_WT_DMSO_differential.tsv": {
+    "original_rows": 441,
+    "candidate_rows": 441,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 441,
+    "columns_compared_exact": [
+      "accession",
+      "contrast",
+      "peptide_sequence",
+      "status"
+    ],
+    "columns_compared_numeric": [
+      "n_bio_control",
+      "n_bio_treatment",
+      "control_detected_n",
+      "treatment_detected_n",
+      "control_detection_fraction",
+      "treatment_detection_fraction",
+      "detection_delta",
+      "log2fc_run_median_centered",
+      "log2fc_raw_detected_only",
+      "exact_permutation_p_intensity",
+      "fisher_p_detection",
+      "control_floor_fraction",
+      "treatment_floor_fraction",
+      "intensity_q_bh",
+      "detection_q_bh"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD060572_gene_source_proteome_effects.tsv": {
+    "original_rows": 6540,
+    "candidate_rows": 6540,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [],
+    "key_mode": "position",
+    "rows_only_in_original": 0,
+    "rows_only_in_candidate": 0,
+    "rows_compared": 6540,
+    "columns_compared_exact": [
+      "source_gene"
+    ],
+    "columns_compared_numeric": [
+      "proteome_n_control",
+      "proteome_n_inhibitor",
+      "proteome_log2fc_inhibitor_vs_wt"
+    ],
+    "mismatched_columns": {},
+    "agrees": true
+  },
+  "PXD060572_peptide_to_source_gene_map.tsv": {
+    "original_rows": 119996,
+    "candidate_rows": 119996,
+    "columns_only_in_original": [],
+    "columns_only_in_candidate": [],
+    "key": [
+      "peptide_sequence",
+      "accession",
+      "contrast"
+    ],
+    "key_used": [
+      "peptide_sequence"
+    ],
+    "key_mode": "key",
+    "rows_only_in_original": [],
+    "rows_only_in_candidate": [],
+    "n_rows_only_in_original": 0,
+    "n_rows_only_in_candidate": 0,
+    "rows_compared": 119996,
+    "columns_compared_exact": [
+      "Protein.Group",
+      "Protein.Names",
+      "source_gene",
+      "peptide_sequence"
+    ],
+    "columns_compared_numeric": [],
+    "mismatched_columns": {},
+    "agrees": true
+  }
+}

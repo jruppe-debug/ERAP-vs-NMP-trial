@@ -2,26 +2,36 @@
 
 Derived from the working tree and git history by `tools/status_ledger.py`. Every value here is measured, not asserted. Regenerate before trusting it; where this disagrees with `docs/EXECUTION_LOG.md`, this file is correct.
 
-Generated: 2026-12-30T01:08:12Z
+Generated: 2026-12-30T01:16:36Z
 
 ## Git
 
-- branch: `handoff-2026-12-29` at `01fc7d80` — C0+: dependency-doctor agent and checkpoint skill
-- upstream `origin/handoff-2026-12-29`: pushed: no, 1 commit(s) unpushed
+- branch: `handoff-2026-12-29` at `4f317ab9` — C0+: regenerate derived build status
+- upstream `origin/handoff-2026-12-29`: pushed: yes
 - `main` at `434b67bd`, `origin/main` at `434b67bd`: unchanged, as required
-- working tree: 4 uncommitted entr(y/ies)
-  - `M reports/BUILD_STATUS.md`
-  - ` M reports/BUILD_STATUS.tsv`
+- working tree: 14 uncommitted entr(y/ies)
+  - `M docs/EXECUTION_LOG.md`
+  - `?? integration/stage7/`
+  - `?? integration/tests/test_compare_tables.py`
+  - `?? integration/tests/test_stage7_restoration.py`
+  - `?? jobs/run_full_aacr_buildout.ps1`
+  - `?? jobs/run_stage7_integration.ps1`
   - `?? recovery/ARCHIVE_INVENTORY.tsv`
+  - `?? recovery/RESTORE_CONFLICTS.tsv`
+  - `?? recovery/UNRECOVERED.md`
   - `?? recovery/inventory_archives.py`
+  - `?? recovery/overlay_docs/`
+  - `?? recovery/restore_overlays.py`
+  - `?? reports/stage7/`
+  - `?? tools/compare_tables.py`
 
 ## Checkpoints
 
 | Checkpoint | Status | Commit | Artifacts present |
 | --- | --- | --- | --- |
 | C-1 | COMPLETE | `97f8093` | 4/4 |
-| C0 | COMPLETE | `01fc7d8` | 3/3 |
-| C1 | IN_PROGRESS | `—` | 1/6 |
+| C0 | COMPLETE | `4f317ab` | 3/3 |
+| C1 | UNCOMMITTED | `—` | 6/6 |
 | C2 | NOT_STARTED | `—` | 0/4 |
 | C3 | NOT_STARTED | `—` | 0/3 |
 | C4 | NOT_STARTED | `—` | 0/2 |
@@ -34,11 +44,6 @@ Generated: 2026-12-30T01:08:12Z
 
 ### Declared but absent
 
-- `recovery/RESTORE_CONFLICTS.tsv` (C1)
-- `recovery/UNRECOVERED.md` (C1)
-- `integration/stage7/run_stage7_integration.py` (C1)
-- `reports/stage7/ERAP1_all_accession_differential_elution.tsv` (C1)
-- `reports/stage7/ERAP1_peptide_source_proteome_link.tsv` (C1)
 - `integration/registry/reconcile_registry.py` (C2)
 - `data/manifests/CANONICAL_REGISTRY.tsv` (C2)
 - `data/manifests/fetch_log.tsv` (C2)
@@ -73,8 +78,8 @@ All 6 protected files present and unmodified against HEAD.
 ## Tests
 
 - state: PASSING
-- collected: 84, failing: 0
-- last run: 2026-12-30T01:04:38Z
+- collected: 108, failing: 0
+- last run: 2026-12-30T01:16:27Z
 
 ## Report directories
 
@@ -84,6 +89,7 @@ All 6 protected files present and unmodified against HEAD.
 | `reports/paired_screen` | 1 | 23,649 |
 | `reports/stage10_v2` | 22 | 18,541,297 |
 | `reports/stage12_presentation_checkpoint` | 20 | 11,845,489 |
+| `reports/stage7` | 22 | 6,846,405 |
 | `reports/stage8` | 12 | 913,696 |
 | `reports/stage9` | 18 | 43,654,995 |
 | `reports/step4_stratification` | 10 | 19,078,222 |

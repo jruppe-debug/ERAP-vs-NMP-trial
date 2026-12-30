@@ -1,0 +1,19 @@
+accession	source name	sample_id	bio_sample	bio_rep	tech_rep	comment[data file]	raw_stem	group	treatment_text	genetic
+PXD054491	A375-WT-15467	15467	A375-WT-15467	1	1	15467_1.raw	15467_1	WT_DMSO	dimethyl sulfoxide	not applicable
+PXD054491	A375-WT-15467	15467	A375-WT-15467	1	2	15467_2.raw	15467_2	WT_DMSO	dimethyl sulfoxide	not applicable
+PXD054491	A375-WT-15467	15467	A375-WT-15467	1	3	15467_3.raw	15467_3	WT_DMSO	dimethyl sulfoxide	not applicable
+PXD054491	A375-WT-15468	15468	A375-WT-15468	2	1	15468_1.raw	15468_1	WT_DMSO	dimethyl sulfoxide	not applicable
+PXD054491	A375-WT-15468	15468	A375-WT-15468	2	2	15468_2.raw	15468_2	WT_DMSO	dimethyl sulfoxide	not applicable
+PXD054491	A375-WT-15468	15468	A375-WT-15468	2	3	15468_3.raw	15468_3	WT_DMSO	dimethyl sulfoxide	not applicable
+PXD054491	A375-INH-15470	15470	A375-INH-15470	1	1	15470_1.raw	15470_1	WT_INHIBITOR	ERAP1 allosteric inhibitor compound 3	not applicable
+PXD054491	A375-INH-15470	15470	A375-INH-15470	1	2	15470_2.raw	15470_2	WT_INHIBITOR	ERAP1 allosteric inhibitor compound 3	not applicable
+PXD054491	A375-INH-15470	15470	A375-INH-15470	1	3	15470_3.raw	15470_3	WT_INHIBITOR	ERAP1 allosteric inhibitor compound 3	not applicable
+PXD054491	A375-INH-15471	15471	A375-INH-15471	2	1	15471_1.raw	15471_1	WT_INHIBITOR	ERAP1 allosteric inhibitor compound 3	not applicable
+PXD054491	A375-INH-15471	15471	A375-INH-15471	2	2	15471_2.raw	15471_2	WT_INHIBITOR	ERAP1 allosteric inhibitor compound 3	not applicable
+PXD054491	A375-INH-15471	15471	A375-INH-15471	2	3	15471_3.raw	15471_3	WT_INHIBITOR	ERAP1 allosteric inhibitor compound 3	not applicable
+PXD054491	A375-KO1G5-15473	15473	A375-KO1G5-15473	1	1	15473_1.raw	15473_1	KO_DMSO	dimethyl sulfoxide	gene knock out
+PXD054491	A375-KO1G5-15473	15473	A375-KO1G5-15473	1	2	15473_2.raw	15473_2	KO_DMSO	dimethyl sulfoxide	gene knock out
+PXD054491	A375-KO1G5-15473	15473	A375-KO1G5-15473	1	3	15473_3.raw	15473_3	KO_DMSO	dimethyl sulfoxide	gene knock out
+PXD054491	A375-KO1G5-15475	15475	A375-KO1G5-15475	2	1	15475_1.raw	15475_1	KO_DMSO	dimethyl sulfoxide	gene knock out
+PXD054491	A375-KO1G5-15475	15475	A375-KO1G5-15475	2	2	15475_2.raw	15475_2	KO_DMSO	dimethyl sulfoxide	gene knock out
+PXD054491	A375-KO1G5-15475	15475	A375-KO1G5-15475	2	3	15475_3.raw	15475_3	KO_DMSO	dimethyl sulfoxide	gene knock out

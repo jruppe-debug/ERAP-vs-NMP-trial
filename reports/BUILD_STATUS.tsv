@@ -2,16 +2,16 @@ checkpoint	checkpoint_status	commit	artifact	present	bytes	modified_utc
 C-1	COMPLETE	97f8093	recovery/preserve_snapshot.py	yes	8778	2026-12-30T00:52:36Z
 C-1	COMPLETE	97f8093	recovery/PRESERVATION_SNAPSHOT_2026-12-29.json	yes	62669	2026-12-30T00:52:52Z
 C-1	COMPLETE	97f8093	recovery/OVERWRITE_AUDIT.tsv	yes	59139	2026-12-30T00:52:52Z
-C-1	COMPLETE	97f8093	docs/EXECUTION_LOG.md	yes	6772	2026-12-30T01:05:39Z
-C0	COMPLETE	01fc7d8	runtime/BASELINE_2026-12-29.json	yes	12101	2026-12-30T01:01:52Z
-C0	COMPLETE	01fc7d8	pyproject.toml	yes	2470	2026-12-30T00:58:32Z
-C0	COMPLETE	01fc7d8	requirements.lock.txt	yes	1286	2026-12-30T00:58:45Z
-C1	IN_PROGRESS		recovery/ARCHIVE_INVENTORY.tsv	yes	127454	2026-12-30T01:08:07Z
-C1	IN_PROGRESS		recovery/RESTORE_CONFLICTS.tsv	no	0	
-C1	IN_PROGRESS		recovery/UNRECOVERED.md	no	0	
-C1	IN_PROGRESS		integration/stage7/run_stage7_integration.py	no	0	
-C1	IN_PROGRESS		reports/stage7/ERAP1_all_accession_differential_elution.tsv	no	0	
-C1	IN_PROGRESS		reports/stage7/ERAP1_peptide_source_proteome_link.tsv	no	0	
+C-1	COMPLETE	97f8093	docs/EXECUTION_LOG.md	yes	12137	2026-12-30T01:16:35Z
+C0	COMPLETE	4f317ab	runtime/BASELINE_2026-12-29.json	yes	12101	2026-12-30T01:01:52Z
+C0	COMPLETE	4f317ab	pyproject.toml	yes	2470	2026-12-30T00:58:32Z
+C0	COMPLETE	4f317ab	requirements.lock.txt	yes	1286	2026-12-30T00:58:45Z
+C1	UNCOMMITTED		recovery/ARCHIVE_INVENTORY.tsv	yes	127454	2026-12-30T01:08:07Z
+C1	UNCOMMITTED		recovery/RESTORE_CONFLICTS.tsv	yes	79	2026-12-30T01:09:03Z
+C1	UNCOMMITTED		recovery/UNRECOVERED.md	yes	2663	2026-12-30T01:15:27Z
+C1	UNCOMMITTED		integration/stage7/run_stage7_integration.py	yes	16352	2026-12-30T01:09:04Z
+C1	UNCOMMITTED		reports/stage7/ERAP1_all_accession_differential_elution.tsv	yes	329637	2026-12-30T01:09:04Z
+C1	UNCOMMITTED		reports/stage7/ERAP1_peptide_source_proteome_link.tsv	yes	260570	2026-12-30T01:09:04Z
 C2	NOT_STARTED		integration/registry/reconcile_registry.py	no	0	
 C2	NOT_STARTED		data/manifests/CANONICAL_REGISTRY.tsv	no	0	
 C2	NOT_STARTED		data/manifests/fetch_log.tsv	no	0	

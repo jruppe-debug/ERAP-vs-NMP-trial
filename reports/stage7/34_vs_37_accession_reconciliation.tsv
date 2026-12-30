@@ -1,0 +1,38 @@
+accession	title	verdict	n_files	sdrf_rows	files_seen	downloaded_files_seen	local_data_status	_merge	stage7_status
+PXD006939	High-throughput MS-based immunopeptidomics	PAIRED:treatment_arm	125	71	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD009602	Mapping the HLA ligandome of Colorectal Cancer Reveals an Imprint of Malignant Cell Transformation	paired_tissue_only	1058	528	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD027859	B27 inmunopeptidome in vaccinica infected cells	PAIRED:timepoint+treatment_arm	49	12	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD033935	Natural and cryptic peptides dominate the immunopeptidome of atypical teratoid rhabdoid tumors.	paired_tissue_only	264	167	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD038691					4	0	inventory_only_or_reference_only	right_only	inventory_registered
+PXD054097	SILAC-based quantification reveals modulation of the immunopeptidome in BRAF and MEK inhibitor-treated and res	PAIRED:treatment_arm	138	104	51	31	downloaded_tabular_candidate	both	downloaded_or_local_files
+PXD054417	Deep Exploration of the Immunopeptidome of a Pancreatic Cancer Cell Line Panc1: Implications for Clinical Immu	PAIRED:timepoint+treatment_arm	94	18	18	1	downloaded_quant_candidate	both	downloaded_or_local_files
+PXD054491	ERAP1 as a regulator of the immunopeptidome, proteome and cellular homeostasis of cancer cells. A375 Immunopep	PAIRED:treatment_arm	21	18	21	1	downloaded_quant_candidate	both	stage7_sample_resolved_differential_screened
+PXD054494	ERAP1 as a regulator of the immunopeptidome, proteome and cellular homeostasis of cancer cells. Immunopeptdome	PAIRED:treatment_arm	21	18	21	1	downloaded_quant_candidate	both	stage7_sample_resolved_differential_screened
+PXD054678	A platform for mapping reactive cysteines within the immunopeptidome	PAIRED:treatment_arm	62	16	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD055207	Determining the effect of hypoxia and autophagy on the immunopeptidome and the proteome	PAIRED:treatment_arm	29	23	19	1	downloaded_quant_candidate	both	downloaded_or_local_files
+PXD056426					5	0	inventory_only_or_reference_only	right_only	inventory_registered
+PXD057177	Naturally presented benzypenicillin-modified HLA-A*02:01 ligands	PAIRED:timepoint+treatment_arm (raw_only)	86	5	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD058267	MHC peptides isolated by MAE from consanguineous donors	PAIRED:treatment_arm	117	8	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD058775	DNA Damage in Macrophages Drives Immune Autoreactivity via Nuclear Antigen Presentation	PAIRED:timepoint+treatment_arm	31	18	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD060572	ERAP1 activity modulates the immunopeptidome but also affects the proteome, metabolism and stress responses in	PAIRED:timepoint+treatment_arm	77	36	25	4	downloaded_quant_candidate	both	downloaded_or_local_files
+PXD060684	Abemaciclib differentially reshapes the immunopeptidome of breast cancer subtypes	PAIRED:treatment_arm (raw_only)	73	36	11	0	inventory_only_or_reference_only	both	inventory_registered
+PXD061178	TCR targeting of KRAS G12V/C neoantigens is enhanced by lymphodepleting chemotherapy	PAIRED:treatment_arm	33	31	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD061196	Aberrant SUMOylation restricts the targetable cancer immunopeptidome	PAIRED:treatment_arm (raw_only)	184	61	12	0	inventory_only_or_reference_only	both	inventory_registered
+PXD061731	H3K27M Mutation Reshapes the Antigenic Landscape in Diffuse Midline Glioma	PAIRED:treatment_arm	120	24	21	3	downloaded_quant_candidate	both	downloaded_or_local_files
+PXD062352	Higher-throughput and sensitive immunopeptidomics profiling	PAIRED:treatment_arm	127	119	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD065200	Naturally presented benzypenicillin-modified HLA-A*02:01 ligands	PAIRED:treatment_arm	11	4	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD066255	Tumor-associated peptides can be detected from the plasma-derived soluble immunopeptidome in human hepatocellu	paired_tissue_only	43	40	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD066995	A therapeutically tractable dependency on nonsense-mediated decay for cellular homeostasis and immune control 	PAIRED:treatment_arm	36	8	39	6	downloaded_quant_candidate	both	stage5_sample_resolved_exploratory_detection_and_abundance
+PXD068488	 Autoreactive T Cells Recognize Unique MBP Peptides Naturally Presented by EBV-Infected B Cells and Multiple S	PAIRED:treatment_arm	237	88	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD068540	Mouse TAPBPR functions as an MHC-I peptide exchange catalyst	PAIRED:treatment_arm	29	24	13	0	inventory_only_or_reference_only	both	inventory_registered
+PXD068567	Immunopeptidome of Renal Cell Carcinoma (RCC) and Bladder Cancer (BC) Patient-Derived Tumor Organoids (PDTOs)	paired_tissue_only	98	16	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD068731	Immunopeptidomics of Acute Myeloid Leukemia (AML) Blast cells after Therapy-Induced Senescence (TIS) with Cyta	PAIRED:treatment_arm	140	23	17	0	inventory_only_or_reference_only	both	inventory_registered
+PXD069094	Immunopeptidomic analyses - HLA Export by Melanoma Cells Decoys Cytotoxic T Cells to Promote Immune Evasion	PAIRED:treatment_arm	28	13	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD069965	Mouse TAPBPR functions as an MHC-I peptide exchange catalyst	PAIRED:treatment_arm	101	50	13	0	inventory_only_or_reference_only	both	inventory_registered
+PXD070607	Lymphodepleting chemotherapy potentiates neoantigen-directed T-cell therapy by enhancing antigen presentation	PAIRED:treatment_arm	25	20	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD070941	Identification of Molecularly Targeted Therapy-Induced Immunopeptidome in Diffuse Midline Glioma (DMG)	PAIRED:treatment_arm	22	8	11	0	inventory_only_or_reference_only	both	inventory_registered
+PXD073207	HLA class I MAPPs Assay in 10 mono-allelic cell lines transfected with SaCas9, AsCas12a and CasΦ	PAIRED:timepoint	91	45	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD078553	Circulating HLA Ligandomes Reflect Tumour Antigen Landscapes in Melanoma	PAIRED:timepoint	12	10	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD079436	Discovery of tumor-associated MHC-I peptides in MC38 cells and validation of mRNA vaccine-mediated presentatio	PAIRED:timepoint+treatment_arm (raw_only)	54	49	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD079646	HLA class I-naturally presented synovial tissue peptides are recognized by CD8+ T lymphocytes from rheumatoid 	PAIRED:treatment_arm	49	27	10	0	inventory_only_or_reference_only	both	inventory_registered
+PXD085470					8	0	inventory_only_or_reference_only	right_only	inventory_registered

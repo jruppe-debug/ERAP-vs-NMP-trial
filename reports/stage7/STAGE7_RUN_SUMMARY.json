@@ -1,0 +1,15 @@
+{
+  "manifest_accessions": 34,
+  "stage6_registry_accessions": 37,
+  "accession_union": 37,
+  "erap_accessions_analyzed": [
+    "PXD054491",
+    "PXD054494"
+  ],
+  "biological_replicates_per_wt_arm_per_accession": 2,
+  "technical_acquisitions_per_biological_sample": 3,
+  "primary_quantity_rule": "exact 1 treated as floor-like; intensity computed only for >1; NaN remains missing",
+  "normalization": "per-technical-run median centering on log2 quantities >1; sensitivity/raw effects also exported",
+  "inference": "exact sample-level permutation and Fisher detection tests; n is biological samples; exploratory small n",
+  "source_proteome": "PXD060572 whole-proteome condition-level cross-accession adjustment; not paired to PXD054491/494 biological samples"
+}

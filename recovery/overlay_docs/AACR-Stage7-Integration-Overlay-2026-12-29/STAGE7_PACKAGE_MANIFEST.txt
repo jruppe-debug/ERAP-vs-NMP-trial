@@ -1,0 +1,6 @@
+AACR Stage 7 Integration Buildout
+Build date: 2026-12-29
+Source inputs: AACR_Differential_Screen_Inputs.zip (Library file recovered from prior conversation)
+Existing project baseline: ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip
+Mode: additive overlay; does not replace existing Stage 2-6 or PXD085470 work
+Executed here: ERAP1 differential elution for PXD054491 and PXD054494; PXD060572 condition-level whole-proteome context; 34-vs-37 registry reconciliation

@@ -1,0 +1,16 @@
+field	required	definition
+accession	yes	PRIDE accession or dataset identifier
+study_family	yes	Paper-level family; multiple accessions can share one family
+biological_sample_id	yes	Independent biological unit; not a raw file or injection
+raw_file	yes	Exact acquisition file name
+technical_replicate	yes	Nested technical acquisition index
+peptide_sequence	yes	Unmodified stripped peptide sequence
+modified_sequence	no	Modified peptide sequence as reported
+measurement_type	yes	DIA, DDA, SWATH, pSILAC, PRM, etc.
+raw_quantity	yes	Original quantity exactly as supplied
+normalized_quantity	no	Normalized value with normalization method recorded
+condition	yes	Exact sample condition from SDRF / sample map
+source_gene	no	Reference-proteome mapping; preserve ambiguity
+source_protein	no	Reference-proteome protein ID(s)
+source_file	yes	Input filename
+source_row	yes	Original row identifier or row number
