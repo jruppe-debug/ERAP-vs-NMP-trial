@@ -6,3 +6,5 @@ pyarrow>=12
 PyYAML>=6
 pytest>=7
 matplotlib>=3.7
+openpyxl>=3.1
+lxml>=4.9

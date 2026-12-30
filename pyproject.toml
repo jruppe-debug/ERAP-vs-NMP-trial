@@ -1,0 +1,78 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erap-vs-nmp-trial"
+version = "0.1.0"
+description = "Cross-accession immunopeptidomics integration: antigen processing perturbation and treatment-emergent HLA peptide repertoire change."
+requires-python = ">=3.11,<3.13"
+
+# Union of requirements.txt and integration/requirements.txt. Those two files are
+# preserved unchanged as the historical record of what each part of the project
+# declared; this list is the single resolved set an environment is built from.
+# Exact pins for a byte-reproducible environment live in requirements.lock.txt.
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "statsmodels>=0.14",
+    "pyarrow>=12",
+    "PyYAML>=6",
+    "matplotlib>=3.7",
+    "openpyxl>=3.1",
+    "lxml>=4.9",
+    "requests>=2.31",
+    "lifelines>=0.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "ruff>=0.9",
+    "py-spy>=0.4",
+    "pyinstrument>=5",
+]
+
+[tool.setuptools]
+# Analysis code is run as scripts and as `python -m integration.*`, not installed
+# as a distribution. Declaring no packages keeps an accidental `pip install .`
+# from shadowing the working tree.
+packages = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [
+    ".venv",
+    "data",
+    "cache",
+    "recovery/source_zips",
+    "reports",
+]
+
+[tool.ruff.lint]
+# Deliberately conservative. This repository contains historical analysis code
+# that must not be reformatted or "cleaned up" as a side effect of linting:
+# a cosmetic edit to a stage script invalidates its reproduction check.
+# E/F catch real defects (undefined names, unused imports, syntax-level errors);
+# I keeps import order stable so diffs stay reviewable.
+select = ["E", "F", "I"]
+ignore = [
+    "E501",  # line length is enforced by the formatter, not the linter
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Stage scripts are historical artifacts under reproduction test; report problems
+# but never let a lint rule motivate editing them.
+"jobs/*.py" = ["E", "F", "I"]
+"integration/stage7/*.py" = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["integration/tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "slow: test runs a full stage on real inputs (minutes, not seconds)",
+    "reproduction: test compares regenerated output against a preserved historical artifact",
+    "equivalence: test asserts an optimization changed no answer",
+]

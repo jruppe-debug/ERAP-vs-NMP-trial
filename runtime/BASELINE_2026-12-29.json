@@ -1,0 +1,302 @@
+{
+  "checkpoint": "C-0",
+  "generated": "2026-12-29T20:01:42-05:00",
+  "git_head": "97f8093d67a36fe25d9af91fcd4f26ca2ec6e5dd",
+  "interpreter": {
+    "version": "3.11.9",
+    "full_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable_is_venv": true,
+    "implementation": "CPython"
+  },
+  "platform": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.26300",
+    "machine": "AMD64"
+  },
+  "pip_freeze": [
+    "autograd==1.9.1",
+    "autograd-gamma==0.5.0",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "colorama==0.4.6",
+    "contourpy==1.3.3",
+    "cycler==0.12.1",
+    "et_xmlfile==2.0.0",
+    "fonttools==4.69.1",
+    "formulaic==1.2.2",
+    "idna==3.22",
+    "iniconfig==2.3.1",
+    "interface_meta==2.0.1",
+    "kiwisolver==1.5.1",
+    "lifelines==0.30.3",
+    "lxml==6.2.1",
+    "matplotlib==3.11.2",
+    "narwhals==2.31.0",
+    "numpy==2.4.6",
+    "openpyxl==3.1.5",
+    "packaging==26.4",
+    "pandas==2.3.3",
+    "patsy==1.0.3",
+    "pillow==13.0.0",
+    "pluggy==1.7.0",
+    "py-spy==0.4.4",
+    "pyarrow==27.0.0",
+    "Pygments==2.21.1",
+    "pyinstrument==5.1.4",
+    "pyparsing==3.3.4",
+    "pytest==9.2.0",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "PyYAML==6.0.5",
+    "requests==2.34.2",
+    "scipy==1.17.1",
+    "statsmodels==0.15.0",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6",
+    "urllib3==2.8.1",
+    "wrapt==2.5.2"
+  ],
+  "input_trees": {
+    "data/downloads": {
+      "present": true,
+      "file_count": 17,
+      "total_bytes": 114161939,
+      "files": {
+        "data/downloads/PXD054097/sample_info.xlsx": {
+          "bytes": 11749,
+          "sha256": "3a8450be28af58c9ca1cc8966932c1690a0d4812ae32ea275f451280c5c22687"
+        },
+        "data/downloads/PXD054417/Panc1_HLAp_Small_DIA_DIANN_main_Report.tsv": {
+          "bytes": 50474466,
+          "sha256": "406b0a023f1a8f321afb5f0857efee5c7d43586acdedd722f531a9fc77903ef7"
+        },
+        "data/downloads/PXD054491/Peptide_List_PartI.txt": {
+          "bytes": 109337,
+          "sha256": "ff6e38bbef4ede13238d043072eecc8d290c57da729e03b611a857bf6a4b7abe"
+        },
+        "data/downloads/PXD054494/Peptide_List_PartII.txt": {
+          "bytes": 77594,
+          "sha256": "03ff88b7add6a5aa4ded75faa0ab7f59de954d09a41aad9952c1cb11237b0b38"
+        },
+        "data/downloads/PXD055207/HT29_Autophagy_IPP_Peptides.csv": {
+          "bytes": 3488194,
+          "sha256": "23524e88983e45a483af109573e06e66fb4a3aa541ce313d93177324ecd98557"
+        },
+        "data/downloads/PXD060572/KEY_30431.xlsx": {
+          "bytes": 9509,
+          "sha256": "f7af0b011b00cd374ceb603f50a075202f9715f5a91a0c25faedd0fda8b6c2c9"
+        },
+        "data/downloads/PXD060572/Stratikos_30431_181224_report.pg_matrix.tsv": {
+          "bytes": 2905918,
+          "sha256": "c2d886c602931decd0539cae451c480ebe6ca0463b5354f387cc28f7f3bd7d6c"
+        },
+        "data/downloads/PXD060572/Stratikos_30431_181224_report.pr_matrix.tsv": {
+          "bytes": 40750510,
+          "sha256": "a2c4466db31e5980abe7eed8c571e74e329ddc2150014e5b24d4a2855fdfb059"
+        },
+        "data/downloads/PXD060572/Stratikos_30431_181224_report.unique_genes_matrix.tsv": {
+          "bytes": 2368775,
+          "sha256": "1b16f3925dae81e56a891856823a94858f663966a50c4ad19a14418d784a7843"
+        },
+        "data/downloads/PXD061731/db.modifiedPeptide.csv": {
+          "bytes": 392665,
+          "sha256": "7061b2cd01f29ad16c612a21cf55ed47234e9538b7f39c9925ccb6640bda6499"
+        },
+        "data/downloads/PXD061731/db.protein-peptides.csv": {
+          "bytes": 3513433,
+          "sha256": "49a103e19db8a425d0a7df3aaa8b4872f85b31725b172d1e438357e82b6420ba"
+        },
+        "data/downloads/PXD061731/MS_sample_submission_form_v1.xlsx": {
+          "bytes": 57479,
+          "sha256": "9d6237fb2f420f00978f0353c314526adceb5c9ea2a1917e943d18c83d82d058"
+        },
+        "data/downloads/PXD066995/file_sample_matching.csv": {
+          "bytes": 1132,
+          "sha256": "656cca622410b2589a0f931b53e7c546340ce285051fb34365d0bec79c624d81"
+        },
+        "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-50_no-rep3_ConditionSetup.tsv": {
+          "bytes": 737,
+          "sha256": "1df2b647903759794d4edb684327dc2582100cb80d39269263dea28e13cbe31d"
+        },
+        "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-50_no-rep3_Report_immunopeptidomics_v2_Pivot.xls": {
+          "bytes": 6880059,
+          "sha256": "82fb399d536a475c382083e118558c1da6458516958cbb4dc92c6c892a5e29ad"
+        },
+        "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-65_no-rep3_ConditionSetup.tsv": {
+          "bytes": 737,
+          "sha256": "3d8c545152019d1f7bcdc84aa707b3d455735fd394efdaaf4d1facadfe0b3e74"
+        },
+        "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-65_no-rep3_Report_immunopeptidomics_v2_Pivot.xls": {
+          "bytes": 3119645,
+          "sha256": "779f3ed8b5fbf768fa59ca2333c8fd33afcdb1dc2d89d1c1d130f89e632bf341"
+        }
+      }
+    },
+    "cache": {
+      "present": true,
+      "file_count": 16,
+      "total_bytes": 47176001,
+      "files": {
+        "cache/geo/GSE324153/GSE324153_ReadsPerGene_TAZ_CTRL_allsamples.txt.gz": {
+          "bytes": 728390,
+          "sha256": "09f05b35be66f2eb0536e50ec1706229225565f539099f5ce7b94977c2ee5186"
+        },
+        "cache/pxd056426_tbl/peptides.tsv": {
+          "bytes": 5125958,
+          "sha256": "da8ab164a22389948383ce71a5256c36856bb809a638050789c58bf04d69fe0f"
+        },
+        "cache/pxd061731_peaks/db.peptides.csv": {
+          "bytes": 3323966,
+          "sha256": "21834aebf0810b8e3da3dc10cccd4caaf127003f9f2503e4d0cc4576a9e2820d"
+        },
+        "cache/pxd061731_peaks/db.proteins.csv": {
+          "bytes": 1058375,
+          "sha256": "be5c188b226226c37a474700ee4287e92b3db881c8a7c64e65fc3e0c082f18f6"
+        },
+        "cache/pxd061731_peaks/db.psms.csv": {
+          "bytes": 13090414,
+          "sha256": "a581c93e86a833a42388d32f9062131675fbb65a29bc0da2f5dcaa3ca92f45b1"
+        },
+        "cache/pxd061731_peaks/peptide_gene_map.tsv": {
+          "bytes": 414341,
+          "sha256": "076fbf2f95b2526134abff07a40c6fc2d32b6a314ee8b59d36966599432404a5"
+        },
+        "cache/pxd085470/mhcflurry.tsv": {
+          "bytes": 9440079,
+          "sha256": "d5915407d7ec353b68f64cda2f0eac0a8a2a64e68c4133873387aeaa004c7a7e"
+        },
+        "cache/pxd085470/netmhcpan_in/len08.pep": {
+          "bytes": 18126,
+          "sha256": "e7edb3076a48f53b3721644a3d3334cf66ac9d9ab3bbc7a3e2e3c2b820a95345"
+        },
+        "cache/pxd085470/netmhcpan_in/len09.pep": {
+          "bytes": 158070,
+          "sha256": "62e2c8238b09a2c79049546bba5b18393dff5bda57d8c1f3370cb03f58374489"
+        },
+        "cache/pxd085470/netmhcpan_in/len10.pep": {
+          "bytes": 64526,
+          "sha256": "822dc4722687011edce87d0edabf4ae665802f3d1a56d6ac06f68dcf8dfe8b7e"
+        },
+        "cache/pxd085470/netmhcpan_in/len11.pep": {
+          "bytes": 48780,
+          "sha256": "8153bbafccf2a3a924977ab155d4ccd9092bd2105cdab96ee9a66f5bafdc732a"
+        },
+        "cache/pxd085470/netmhcpan_in/len12.pep": {
+          "bytes": 20241,
+          "sha256": "d399bbde2096a8d3b197bede7542c5ecdd2040819e757ffe2c42f709aedb0361"
+        },
+        "cache/pxd085470/netmhcpan_in/len13.pep": {
+          "bytes": 12068,
+          "sha256": "978d7226c2817f2cce48c004e0126cb13fa476802b4e8e66b1f9751508426b23"
+        },
+        "cache/pxd085470/netmhcpan_in/len14.pep": {
+          "bytes": 5745,
+          "sha256": "791f41bede7964dfca13ddc21156b259faf27fbc93a51168d908097bdb4a5c02"
+        },
+        "cache/pxd085470/peptide_meta.tsv": {
+          "bytes": 2598802,
+          "sha256": "ac754bf4ca0a94d06ab3ff320b46ccb8ef53e22f9664641a9a01be4e91f26edc"
+        },
+        "cache/pxd085470/peptide_obs.tsv": {
+          "bytes": 11068120,
+          "sha256": "1a49b01d66b27f35e041caf33ea261068c81c69265b9b6058b0c351c10858b61"
+        }
+      }
+    },
+    "recovery/source_zips": {
+      "present": true,
+      "file_count": 12,
+      "total_bytes": 74516335,
+      "files": {
+        "recovery/source_zips/AACR-Stage2-search-selection-tools.zip": {
+          "bytes": 16883,
+          "sha256": "1a2bba6f5f8aa2c461b9524ed22e512dd83f03b307adc0bdc9def8340ba401f6"
+        },
+        "recovery/source_zips/AACR-Stage2.1-curated-first-wave.zip": {
+          "bytes": 9359,
+          "sha256": "1c936f559409b2e625329968fb8b6812a3a730d3c2488c064ee8ca2cef1955bb"
+        },
+        "recovery/source_zips/AACR-Stage3-curated-download-ingestion.zip": {
+          "bytes": 12669,
+          "sha256": "0f40efde1d3252d1695249372ff07ce2efa95b7b26a6310ff9173f0da7d7b45d"
+        },
+        "recovery/source_zips/AACR-Stage4-adapter-schema-ingestion.zip": {
+          "bytes": 12347,
+          "sha256": "ca7f1ddea3d76baa9ca3a95e34a423b6587df0b6460ab4c76735018fc45d4c79"
+        },
+        "recovery/source_zips/AACR-Stage4.1-PXD066995-Pivot-Parser.zip": {
+          "bytes": 7233,
+          "sha256": "360dea1c4eae87fb4402acf497c22053baedbf5418522a36e4f937a38bd31efe"
+        },
+        "recovery/source_zips/AACR-Stage5-PXD066995-sample-resolved.zip": {
+          "bytes": 39781,
+          "sha256": "9c7346089ac0edfe93bb6cb78157b4a83b2442e0edb9d9aea2e5f9f3dcdd3f47"
+        },
+        "recovery/source_zips/AACR-Stage6-34-accession-screen.zip": {
+          "bytes": 11296,
+          "sha256": "01baaaa1a5e499c44842c9e4e531c8c2dc29970db073cb8c66d86ee555792711"
+        },
+        "recovery/source_zips/AACR-Stage7-Integration-Overlay-2026-12-29.zip": {
+          "bytes": 2582486,
+          "sha256": "1d538d59dd01d3b3b958fb336662c733cc8b561a866e1aa138d672b11bd679cc"
+        },
+        "recovery/source_zips/AACR_Differential_Screen_Inputs.zip": {
+          "bytes": 33467466,
+          "sha256": "09e3e2ead233a216465644bfe4a00d6aeda2b3b47b67845d9a870d135f68ee32"
+        },
+        "recovery/source_zips/ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip": {
+          "bytes": 12844860,
+          "sha256": "0e057b56db521338d6c42114d9e947fce3eeaee76e3ca42bf74145fdafcd5fb7"
+        },
+        "recovery/source_zips/ERAP1-AACR-cross-accession-workflow-2027.zip": {
+          "bytes": 12785071,
+          "sha256": "19668ce21a4491cfe83b53facb4bade137e22ac2a82672c26622ff504cea3b47"
+        },
+        "recovery/source_zips/ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip": {
+          "bytes": 12726884,
+          "sha256": "54cd06ef456e1d22bd8987ef4ff0b19f9005e21fd0ece1b40fc43cc2e810c140"
+        }
+      }
+    },
+    "data/manifests": {
+      "present": true,
+      "file_count": 2,
+      "total_bytes": 48144,
+      "files": {
+        "data/manifests/accession_manifest.tsv": {
+          "bytes": 23649,
+          "sha256": "99880a64081215711ded3e3f3093dc66b80aaa043544eddaae812af35211677e"
+        },
+        "data/manifests/accession_review.tsv": {
+          "bytes": 24495,
+          "sha256": "0a3a5b1707a633b63fba8bfed08e87144ba6d1b26a4d683225a3b29d8aa6e8d6"
+        }
+      }
+    }
+  },
+  "pytest_pre_change": {
+    "command": "python -m pytest -q",
+    "summary_line": "1 failed, 37 passed in 12.72s",
+    "failed_tests": [
+      "integration/tests/test_directdia_pivot_parser.py::test_detect_html_file"
+    ],
+    "cause": "ImportError: Missing optional dependency 'lxml'; lxml was absent from integration/requirements.txt",
+    "classification": "fixed in C-0"
+  },
+  "pytest": {
+    "command": "python -m pytest -q --no-header --junitxml=<tmp>",
+    "returncode": 0,
+    "counts": {
+      "tests": 38,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 38
+    },
+    "failed_tests": [],
+    "stdout_tail": [
+      "......................................                                   [100%]"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+checkpoint	checkpoint_status	commit	artifact	present	bytes	modified_utc
+C-1	COMPLETE	97f8093	recovery/preserve_snapshot.py	yes	8778	2026-12-30T00:52:36Z
+C-1	COMPLETE	97f8093	recovery/PRESERVATION_SNAPSHOT_2026-12-29.json	yes	62669	2026-12-30T00:52:52Z
+C-1	COMPLETE	97f8093	recovery/OVERWRITE_AUDIT.tsv	yes	59139	2026-12-30T00:52:52Z
+C-1	COMPLETE	97f8093	docs/EXECUTION_LOG.md	yes	4442	2026-12-30T01:02:14Z
+C0	UNCOMMITTED		runtime/BASELINE_2026-12-29.json	yes	12101	2026-12-30T01:01:52Z
+C0	UNCOMMITTED		pyproject.toml	yes	2470	2026-12-30T00:58:32Z
+C0	UNCOMMITTED		requirements.lock.txt	yes	1286	2026-12-30T00:58:45Z
+C1	NOT_STARTED		recovery/ARCHIVE_INVENTORY.tsv	no	0	
+C1	NOT_STARTED		recovery/RESTORE_CONFLICTS.tsv	no	0	
+C1	NOT_STARTED		recovery/UNRECOVERED.md	no	0	
+C1	NOT_STARTED		integration/stage7/run_stage7_integration.py	no	0	
+C1	NOT_STARTED		reports/stage7/ERAP1_all_accession_differential_elution.tsv	no	0	
+C1	NOT_STARTED		reports/stage7/ERAP1_peptide_source_proteome_link.tsv	no	0	
+C2	NOT_STARTED		integration/registry/reconcile_registry.py	no	0	
+C2	NOT_STARTED		data/manifests/CANONICAL_REGISTRY.tsv	no	0	
+C2	NOT_STARTED		data/manifests/fetch_log.tsv	no	0	
+C2	NOT_STARTED		integration/tests/test_registry_reconciliation.py	no	0	
+C3	NOT_STARTED		integration/pipeline.py	no	0	
+C3	NOT_STARTED		reports/PHASE_STATUS.tsv	no	0	
+C3	NOT_STARTED		integration/tests/test_pipeline_gates.py	no	0	
+C4	NOT_STARTED		jobs/stage8_project_integration.py	no	0	
+C4	NOT_STARTED		reports/stage8/IRREPRODUCIBLE_COLUMNS.md	no	0	
+C5	NOT_STARTED		integration/adapters/pxd060572_adapter.py	no	0	
+C5	NOT_STARTED		integration/adapters/pxd061731_adapter.py	no	0	
+C5	NOT_STARTED		integration/adapters/pxd054097_adapter.py	no	0	
+C5	NOT_STARTED		integration/qc/qc_gates.py	no	0	
+C6	NOT_STARTED		tools/profile_stage.py	no	0	
+C6	NOT_STARTED		reports/perf/PERF_REPORT.md	no	0	
+C6	NOT_STARTED		integration/tests/test_perf_equivalence.py	no	0	
+C7	NOT_STARTED		reports/stage9/SOURCE_PROTEIN_DECISION.md	no	0	
+C7	NOT_STARTED		reports/prespec_tapbp	no	0	
+C8	NOT_STARTED		docs/THESIS_FRAME.md	no	0	
+C8	NOT_STARTED		reports/PHASE_COMPLETION_SUMMARY.md	no	0	
