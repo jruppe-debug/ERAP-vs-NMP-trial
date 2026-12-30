@@ -2,37 +2,42 @@
 
 Derived from the working tree and git history by `tools/status_ledger.py`. Every value here is measured, not asserted. Regenerate before trusting it; where this disagrees with `docs/EXECUTION_LOG.md`, this file is correct.
 
-Generated: 2026-12-30T01:16:36Z
+Generated: 2026-12-30T01:34:15Z
 
 ## Git
 
-- branch: `handoff-2026-12-29` at `4f317ab9` — C0+: regenerate derived build status
+- branch: `handoff-2026-12-29` at `a08c6bad` — C1: restore Stage 7 from the recovery overlay and prove it reproduces
 - upstream `origin/handoff-2026-12-29`: pushed: yes
 - `main` at `434b67bd`, `origin/main` at `434b67bd`: unchanged, as required
-- working tree: 14 uncommitted entr(y/ies)
-  - `M docs/EXECUTION_LOG.md`
-  - `?? integration/stage7/`
-  - `?? integration/tests/test_compare_tables.py`
-  - `?? integration/tests/test_stage7_restoration.py`
-  - `?? jobs/run_full_aacr_buildout.ps1`
-  - `?? jobs/run_stage7_integration.ps1`
-  - `?? recovery/ARCHIVE_INVENTORY.tsv`
-  - `?? recovery/RESTORE_CONFLICTS.tsv`
-  - `?? recovery/UNRECOVERED.md`
-  - `?? recovery/inventory_archives.py`
-  - `?? recovery/overlay_docs/`
-  - `?? recovery/restore_overlays.py`
-  - `?? reports/stage7/`
-  - `?? tools/compare_tables.py`
+- working tree: 19 uncommitted entr(y/ies)
+  - `M  .gitignore`
+  - `A  data/manifests/CANONICAL_REGISTRY.tsv`
+  - `A  data/manifests/REGISTRY_AUDIT.tsv`
+  - `M  docs/EXECUTION_LOG.md`
+  - `A  docs/chat_history/README.md`
+  - `A  integration/registry/reconcile_registry.py`
+  - `A  integration/tests/test_registry_reconciliation.py`
+  - `M  pyproject.toml`
+  - `M  recovery/OVERWRITE_AUDIT.tsv`
+  - `M  recovery/PRESERVATION_SNAPSHOT_2026-12-29.json`
+  - `M  recovery/UNRECOVERED.md`
+  - `A  recovery/overlay_docs/AACR-Stage4.1-PXD066995-Pivot-Parser/README_STAGE4_1.md`
+  - `M  recovery/preserve_snapshot.py`
+  - `M  reports/BUILD_STATUS.md`
+  - `M  reports/BUILD_STATUS.tsv`
+  - `A  reports/integration/PXD066995_pivot_parse_audit.tsv`
+  - `M  requirements.lock.txt`
+  - `M  tools/status_ledger.py`
+  - `A  uv.lock`
 
 ## Checkpoints
 
 | Checkpoint | Status | Commit | Artifacts present |
 | --- | --- | --- | --- |
 | C-1 | COMPLETE | `97f8093` | 4/4 |
-| C0 | COMPLETE | `4f317ab` | 3/3 |
-| C1 | UNCOMMITTED | `—` | 6/6 |
-| C2 | NOT_STARTED | `—` | 0/4 |
+| C0 | COMPLETE | `4f317ab` | 4/4 |
+| C1 | COMPLETE | `a08c6ba` | 6/6 |
+| C2 | IN_PROGRESS | `—` | 3/4 |
 | C3 | NOT_STARTED | `—` | 0/3 |
 | C4 | NOT_STARTED | `—` | 0/2 |
 | C5 | NOT_STARTED | `—` | 0/4 |
@@ -44,10 +49,7 @@ Generated: 2026-12-30T01:16:36Z
 
 ### Declared but absent
 
-- `integration/registry/reconcile_registry.py` (C2)
-- `data/manifests/CANONICAL_REGISTRY.tsv` (C2)
 - `data/manifests/fetch_log.tsv` (C2)
-- `integration/tests/test_registry_reconciliation.py` (C2)
 - `integration/pipeline.py` (C3)
 - `reports/PHASE_STATUS.tsv` (C3)
 - `integration/tests/test_pipeline_gates.py` (C3)
@@ -72,20 +74,20 @@ All 6 protected files present and unmodified against HEAD.
 ## Environment
 
 - interpreter running this check: 3.11.9 (`C:\Users\jwrup\Downloads\ERAP-vs-NMP-trial\.venv\Scripts\python.exe`)
-- lockfile: DRIFTED
-  - extra (2): pip, setuptools
+- lockfile: MATCHES_LOCKFILE
 
 ## Tests
 
-- state: PASSING
-- collected: 108, failing: 0
-- last run: 2026-12-30T01:16:27Z
+- state: FAILING
+- collected: 127, failing: 1
+- last run: 2026-12-30T01:33:05Z
+  - `integration/tests/test_registry_reconciliation.py::test_an_accession_can_be_eligible_with_no_local_quantitative_table`
 
 ## Report directories
 
 | Directory | Files | Bytes |
 | --- | ---: | ---: |
-| `reports/integration` | 12 | 2,136,269 |
+| `reports/integration` | 13 | 2,139,909 |
 | `reports/paired_screen` | 1 | 23,649 |
 | `reports/stage10_v2` | 22 | 18,541,297 |
 | `reports/stage12_presentation_checkpoint` | 20 | 11,845,489 |

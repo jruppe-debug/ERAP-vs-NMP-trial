@@ -1,0 +1,305 @@
+timestamp	accession	field	from	to	derivation
+2026-12-30T01:22:06Z	PXD006939	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD006939	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD006939	evidence_group		D	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD006939	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD006939	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD006939	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD006939	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD006939	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD006939	see module docstring
+2026-12-30T01:22:06Z	PXD009602	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD009602	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD009602	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD009602	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD009602	design_completeness		tissue_paired_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD009602	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD009602	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD009602	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD009602	see module docstring
+2026-12-30T01:22:06Z	PXD027859	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD027859	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD027859	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD027859	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD027859	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD027859	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD027859	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD027859	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD027859	see module docstring
+2026-12-30T01:22:06Z	PXD033935	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD033935	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD033935	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD033935	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD033935	design_completeness		tissue_paired_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD033935	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD033935	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD033935	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD033935	see module docstring
+2026-12-30T01:22:06Z	PXD038691	membership		discovery_only	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD038691	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD038691	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD038691	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD038691	design_completeness		unresolved	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD038691	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD038691	evidence_sufficiency		insufficient	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD038691	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD038691	see module docstring
+2026-12-30T01:22:06Z	PXD054097	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD054097	role		treatment_response	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD054097	evidence_group		B	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD054097	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD054097	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD054097	execution_status		PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD054097	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD054097	blocking_reason		Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:22:06Z	PXD054417	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD054417	role		treatment_response	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD054417	evidence_group		B	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD054417	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD054417	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD054417	execution_status		PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD054417	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD054417	blocking_reason		Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:22:06Z	PXD054491	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD054491	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD054491	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD054491	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD054491	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD054491	execution_status		COMPLETE	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD054491	evidence_sufficiency		sufficient_for_primary	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD054491	blocking_reason			see module docstring
+2026-12-30T01:22:06Z	PXD054494	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD054494	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD054494	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD054494	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD054494	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD054494	execution_status		COMPLETE	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD054494	evidence_sufficiency		sufficient_for_primary	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD054494	blocking_reason			see module docstring
+2026-12-30T01:22:06Z	PXD054678	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD054678	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD054678	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD054678	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD054678	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD054678	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD054678	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD054678	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD054678	see module docstring
+2026-12-30T01:22:06Z	PXD055207	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD055207	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD055207	evidence_group		C	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD055207	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD055207	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD055207	execution_status		PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD055207	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD055207	blocking_reason		Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:22:06Z	PXD056426	membership		discovery_only	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD056426	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD056426	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD056426	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD056426	design_completeness		unresolved	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD056426	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD056426	evidence_sufficiency		sufficient_for_exploratory	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD056426	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD056426	see module docstring
+2026-12-30T01:22:06Z	PXD057177	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD057177	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD057177	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD057177	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD057177	design_completeness		paired_documented_raw_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD057177	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD057177	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD057177	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD057177	see module docstring
+2026-12-30T01:22:06Z	PXD058267	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD058267	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD058267	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD058267	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD058267	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD058267	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD058267	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD058267	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD058267	see module docstring
+2026-12-30T01:22:06Z	PXD058775	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD058775	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD058775	evidence_group		E	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD058775	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD058775	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD058775	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD058775	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD058775	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD058775	see module docstring
+2026-12-30T01:22:06Z	PXD060572	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD060572	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD060572	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD060572	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD060572	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD060572	execution_status		PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD060572	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD060572	blocking_reason		Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:22:06Z	PXD060684	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD060684	role		treatment_response	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD060684	evidence_group		B	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD060684	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD060684	design_completeness		paired_documented_raw_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD060684	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD060684	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD060684	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD060684	see module docstring
+2026-12-30T01:22:06Z	PXD061178	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD061178	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD061178	evidence_group		D	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD061178	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD061178	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD061178	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD061178	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD061178	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD061178	see module docstring
+2026-12-30T01:22:06Z	PXD061196	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD061196	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD061196	evidence_group		C	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD061196	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD061196	design_completeness		paired_documented_raw_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD061196	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD061196	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD061196	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD061196	see module docstring
+2026-12-30T01:22:06Z	PXD061731	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD061731	role		treatment_response	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD061731	evidence_group		B	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD061731	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD061731	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD061731	execution_status		PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD061731	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD061731	blocking_reason		Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:22:06Z	PXD062352	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD062352	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD062352	evidence_group		E	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD062352	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD062352	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD062352	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD062352	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD062352	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD062352	see module docstring
+2026-12-30T01:22:06Z	PXD065200	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD065200	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD065200	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD065200	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD065200	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD065200	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD065200	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD065200	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD065200	see module docstring
+2026-12-30T01:22:06Z	PXD066255	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD066255	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD066255	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD066255	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD066255	design_completeness		tissue_paired_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD066255	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD066255	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD066255	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD066255	see module docstring
+2026-12-30T01:22:06Z	PXD066995	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD066995	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD066995	evidence_group		C	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD066995	data_availability		quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD066995	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD066995	execution_status		PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD066995	evidence_sufficiency		sufficient_for_exploratory	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD066995	blocking_reason		Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:22:06Z	PXD068488	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD068488	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD068488	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD068488	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD068488	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD068488	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD068488	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD068488	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD068488	see module docstring
+2026-12-30T01:22:06Z	PXD068540	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD068540	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD068540	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD068540	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD068540	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD068540	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD068540	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD068540	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD068540	see module docstring
+2026-12-30T01:22:06Z	PXD068567	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD068567	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD068567	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD068567	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD068567	design_completeness		tissue_paired_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD068567	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD068567	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD068567	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD068567	see module docstring
+2026-12-30T01:22:06Z	PXD068731	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD068731	role		treatment_response	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD068731	evidence_group		B	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD068731	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD068731	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD068731	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD068731	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD068731	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD068731	see module docstring
+2026-12-30T01:22:06Z	PXD069094	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD069094	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD069094	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD069094	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD069094	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD069094	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD069094	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD069094	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD069094	see module docstring
+2026-12-30T01:22:06Z	PXD069965	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD069965	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD069965	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD069965	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD069965	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD069965	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD069965	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD069965	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD069965	see module docstring
+2026-12-30T01:22:06Z	PXD070607	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD070607	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD070607	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD070607	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD070607	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD070607	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD070607	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD070607	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD070607	see module docstring
+2026-12-30T01:22:06Z	PXD070941	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD070941	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD070941	evidence_group		C	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD070941	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD070941	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD070941	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD070941	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD070941	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD070941	see module docstring
+2026-12-30T01:22:06Z	PXD073207	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD073207	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD073207	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD073207	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD073207	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD073207	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD073207	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD073207	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD073207	see module docstring
+2026-12-30T01:22:06Z	PXD078553	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD078553	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD078553	evidence_group		D	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD078553	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD078553	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD078553	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD078553	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD078553	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD078553	see module docstring
+2026-12-30T01:22:06Z	PXD079436	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD079436	role		contextual_or_exploratory	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD079436	evidence_group		D	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD079436	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD079436	design_completeness		paired_documented_raw_only	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD079436	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD079436	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD079436	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD079436	see module docstring
+2026-12-30T01:22:06Z	PXD079646	membership		canonical_plan	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD079646	role		unassigned	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD079646	evidence_group		UNASSIGNED	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD079646	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD079646	design_completeness		paired_documented	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD079646	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD079646	evidence_sufficiency		undetermined	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD079646	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD079646	see module docstring
+2026-12-30T01:22:06Z	PXD085470	membership		discovery_only	in the 34-row manifest -> canonical_plan, else discovery_only
+2026-12-30T01:22:06Z	PXD085470	role		primary_mechanism	integration/config/accession_roles.yaml, else unassigned
+2026-12-30T01:22:06Z	PXD085470	evidence_group		A	stage8 anchor reconciliation, then stage8 master registry, else UNASSIGNED
+2026-12-30T01:22:06Z	PXD085470	data_availability		inventory_only	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:22:06Z	PXD085470	design_completeness		unresolved	manifest verdict and the three paired_* columns
+2026-12-30T01:22:06Z	PXD085470	execution_status		BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:22:06Z	PXD085470	evidence_sufficiency		sufficient_for_primary	judgement, see evidence_sufficiency_basis; never derived from availability
+2026-12-30T01:22:06Z	PXD085470	blocking_reason		No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD085470	see module docstring
+2026-12-30T01:25:22Z	PXD056426	data_availability	inventory_only	quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:25:22Z	PXD056426	execution_status	BLOCKED	PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:25:22Z	PXD056426	blocking_reason	No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD056426	Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T01:25:22Z	PXD060572	execution_status	PARTIAL	VALIDATION_REQUIRED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:25:22Z	PXD060572	blocking_reason	Quantitative table is local; no adapter has run on it.	Source-proteome tables are generated but the sample-to-condition map is unresolved, so no condition effect rows exist. Settled in C7.	see module docstring
+2026-12-30T01:25:22Z	PXD085470	data_availability	inventory_only	quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T01:25:22Z	PXD085470	execution_status	BLOCKED	PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T01:25:22Z	PXD085470	blocking_reason	No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD085470	Quantitative table is local; no adapter has run on it.	see module docstring

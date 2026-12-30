@@ -18,3 +18,9 @@ venv/
 *.bam
 *.sra
 *.d/
+
+# Regenerable in seconds from committed inputs by a committed script
+# (integration/ingest/parse_directdia_pivots.py). The audit table under
+# reports/integration/ carries the hashes, so provenance is committed and the
+# 17 MB of derived tables are not.
+data/processed/

@@ -36,8 +36,8 @@ AACR-Stage5-PXD066995-sample-resolved.zip	integration/analysis/summarize_pxd0669
 AACR-Stage5-PXD066995-sample-resolved.zip	integration/analysis/__pycache__/summarize_pxd066995.cpython-313.pyc	11561	87f54420	absent		
 AACR-Stage5-PXD066995-sample-resolved.zip	APPLY_STAGE5.txt	549	f14df1f1	identical	549	dda59b883c7497ae6011357e47187a2663e5707577d51a5a4271b92201ca18cf
 AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/README.md	302	2ef77971	identical	302	73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad
-AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/v/cache/nodeids	444	f72bb45f	identical	444	41d5f9d4de3de7154dbbe81189ddb7873262ce8bb587168c78b744b4889d5582
-AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/v/cache/lastfailed	2	a3a6bf43	identical	2	44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/v/cache/nodeids	444	f72bb45f	CONFLICT	12827	bc8faf0746abee188b8952b5a381a1c5718d69623f5d6a024c63b054ce0bcfce
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/v/cache/lastfailed	2	a3a6bf43	CONFLICT	133	0b6e8a2bc90fb004e7608b4048cc39a0cfba532a1efc76c61cb53342c3ce2012
 AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/.gitignore	37	b23dede7	identical	37	3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd
 AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/CACHEDIR.TAG	191	6dc4ec48	identical	191	37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4
 AACR-Stage5-PXD066995-sample-resolved.zip	jobs/run_pxd066995_stage5.ps1	573	ea9dc632	identical	573	0a39b06f5f7a6d5255fdec9679182e65ede0dd027a6571ede707493a755cb91f
@@ -51,33 +51,33 @@ AACR-Stage6-34-accession-screen.zip	README_STAGE6.md	5555	368d1443	identical	555
 AACR-Stage7-Integration-Overlay-2026-12-29.zip	README_STAGE7.md	5863	54dea40b	absent		
 AACR-Stage7-Integration-Overlay-2026-12-29.zip	SHA256SUMS.txt	3346	3cd6b72a	absent		
 AACR-Stage7-Integration-Overlay-2026-12-29.zip	STAGE7_PACKAGE_MANIFEST.txt	474	0c04432e	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/config/combination_hypotheses.tsv	3119	9d4ac833	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/run_stage7_integration.py	16352	a3fb4766	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/templates/accession_adapter_contract.tsv	898	b3c78ea3	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/templates/transcript_peptide_join_template.tsv	395	fb5084c1	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	jobs/run_full_aacr_buildout.ps1	1134	1dec0653	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	jobs/run_stage7_integration.ps1	2433	20646693	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/34_vs_37_accession_reconciliation.tsv	6997	b12705a9	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/BUILDOUT_ROADMAP.md	6796	40fc2bec	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_all_accession_differential_elution.tsv	329637	a0e974d0	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_all_sample_qc.tsv	1280	fbe42e74	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_cross_accession_peptide_direction.tsv	52674	912a46b2	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_peptide_source_proteome_link.tsv	260570	47f16e2f	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_ERAP1_KO_vs_WT_DMSO_differential.tsv	98738	f68d3219	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_WT_ERAP1i_vs_WT_DMSO_differential.tsv	97799	63cacfcc	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_peptide_biological_sample_matrix.tsv	426913	7ab521b9	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_sample_design_resolved.tsv	2289	46b2053f	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_sample_qc.tsv	695	c1555837	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_ERAP1_KO_vs_WT_DMSO_differential.tsv	68459	8dfea87d	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_WT_ERAP1i_vs_WT_DMSO_differential.tsv	65733	82bf11ae	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_peptide_biological_sample_matrix.tsv	300194	58f058fa	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_sample_design_resolved.tsv	2289	94d4f5f0	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_sample_qc.tsv	691	9cbb7be1	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD060572_gene_source_proteome_effects.tsv	196961	3aa0af18	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD060572_peptide_to_source_gene_map.tsv	4890079	c0c5b2c2	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/STAGE7_FIRST_PASS_FINDINGS.md	5163	678af453	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/STAGE7_RUN_SUMMARY.json	763	3d277280	absent		
-AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/accession_buildout_ledger.tsv	12978	744a3679	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/config/combination_hypotheses.tsv	3119	9d4ac833	identical	3119	e95c529617a7a8694a115423fc61f5365f321e8d4e696efefb590425a0cd7c40
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/run_stage7_integration.py	16352	a3fb4766	identical	16352	9a9523a3231d8271aff9bbe803296a5e1ccc4663d2cf726b1fdc71c84ca1b92b
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/templates/accession_adapter_contract.tsv	898	b3c78ea3	identical	898	ceb49f3b28e8bde27c2869f0a2b05f4d1171ddfc5dbe1b6eadeb72cde67616cb
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/templates/transcript_peptide_join_template.tsv	395	fb5084c1	identical	395	3956622bac6c8569048ccb2a10f4cc178354f79a40c12eee9fd4210a52819a8b
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	jobs/run_full_aacr_buildout.ps1	1134	1dec0653	identical	1134	5bc0a587913549de1097c6c2969b493b44648c5d4e1e1aa15c6d0a7e1553174f
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	jobs/run_stage7_integration.ps1	2433	20646693	identical	2433	41d1b3953053f9fcd4db068b395cb763e3768db3b44ee79d18f3c31074c4b0ea
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/34_vs_37_accession_reconciliation.tsv	6997	b12705a9	identical	6997	b48f30d504f3ce5f8c24ad43ea5d29eadd5de0d0d9437f2e41608fdb5c958170
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/BUILDOUT_ROADMAP.md	6796	40fc2bec	identical	6796	f26d7fe38a8644430eca16aceec0c93968da5c623abf598e6f6d8422549d9520
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_all_accession_differential_elution.tsv	329637	a0e974d0	identical	329637	5727e9d647e33952fe377da72489b4c4093111232f594b0413ec4fe9ac121ec9
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_all_sample_qc.tsv	1280	fbe42e74	identical	1280	bdba92430d27e106030faed21a5924365a308bd957212f6d06327171efbb8208
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_cross_accession_peptide_direction.tsv	52674	912a46b2	identical	52674	82d200092119b6e25b2e9e9529ae155cdacd8da7719ecd96b6340c59f08dc824
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_peptide_source_proteome_link.tsv	260570	47f16e2f	identical	260570	96aba7ef10a406d6fabdfcd93c4badb34bd6fa7d78248cf199f575a2e688b7c6
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_ERAP1_KO_vs_WT_DMSO_differential.tsv	98738	f68d3219	identical	98738	9377bb181e4f53abe228594e7e8a8869f3afa432cd27c9e3189bdbd0193079c9
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_WT_ERAP1i_vs_WT_DMSO_differential.tsv	97799	63cacfcc	identical	97799	90a9bca786085e30a89ee89917776e782665aac95d027279fbb822e026fea4f9
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_peptide_biological_sample_matrix.tsv	426913	7ab521b9	identical	426913	712ee66c9ff656af02d6ace4a6e4348a32e541ba60a5ec5f05a7d1706ebe5d23
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_sample_design_resolved.tsv	2289	46b2053f	identical	2289	1b511e507f43833b4b8794e497796f2e2551b322e505a439355675fec5f843a8
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_sample_qc.tsv	695	c1555837	identical	695	c59a3222416f42209cd8b0823c12ea52556a316181407d73a0d072a95bcbb4df
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_ERAP1_KO_vs_WT_DMSO_differential.tsv	68459	8dfea87d	identical	68459	a6191744190bbf8c006400c8d3cbed27ba642d86a3254662eff74cbf31ea3b4c
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_WT_ERAP1i_vs_WT_DMSO_differential.tsv	65733	82bf11ae	identical	65733	4dab9eba9fc19d1fae37199106f42fd59b41f3bac570dad7dd497031755a07db
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_peptide_biological_sample_matrix.tsv	300194	58f058fa	identical	300194	be36c3363870fb1519fc74010fc35feac3fee757280fc79621c408362952f7ef
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_sample_design_resolved.tsv	2289	94d4f5f0	identical	2289	b998e225ecdf6a8b7ff3df6d385db0c0c171dbbb18b556f80defc9d08c76b134
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_sample_qc.tsv	691	9cbb7be1	identical	691	230200779e4ee9ac449b564d4c90d46c4398e54ee0c8ee61bfda0ea391820817
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD060572_gene_source_proteome_effects.tsv	196961	3aa0af18	identical	196961	39e1f0e8667c7ee0deeb6926893968fc9cc25876e19a7b3bc895e16559e6ae5c
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD060572_peptide_to_source_gene_map.tsv	4890079	c0c5b2c2	identical	4890079	d1561686544eab799eeb33d1b8bac0c9043b6ccd88d06080a52a5d4e346e010a
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/STAGE7_FIRST_PASS_FINDINGS.md	5163	678af453	identical	5163	c3c5ec36ee0408ca9faa3e78ba43ee9439ab17a7340327348104e2617a094090
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/STAGE7_RUN_SUMMARY.json	763	3d277280	identical	763	deb968b6af661aaaf32087bb92c92c481456f7cb2f9f714fc7a5f3df12ca9d98
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/accession_buildout_ledger.tsv	12978	744a3679	identical	12978	74bea21a8496f8d64ccee7981fe3a50977365fc23d8dc4898dffa7362f048a58
 AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054097/sample_info.xlsx	11749	0669ca2c	identical	11749	3a8450be28af58c9ca1cc8966932c1690a0d4812ae32ea275f451280c5c22687
 AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054417/Panc1_HLAp_Small_DIA_DIANN_main_Report.tsv	50474466	fb1cbd44	identical	50474466	406b0a023f1a8f321afb5f0857efee5c7d43586acdedd722f531a9fc77903ef7
 AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054491/Peptide_List_PartI.txt	109337	ea5efd63	identical	109337	ff6e38bbef4ede13238d043072eecc8d290c57da729e03b611a857bf6a4b7abe

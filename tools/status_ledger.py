@@ -40,6 +40,7 @@ CHECKPOINT_ARTIFACTS: dict[str, list[str]] = {
     "C0": [
         "runtime/BASELINE_2026-12-29.json",
         "pyproject.toml",
+        "uv.lock",
         "requirements.lock.txt",
     ],
     "C1": [
@@ -216,24 +217,53 @@ def artifact_rows() -> list[dict[str, str]]:
     return rows
 
 
-def lockfile_drift() -> dict[str, object]:
-    """Compare the running interpreter's installed set against requirements.lock.txt."""
-    lock = REPO / "requirements.lock.txt"
+def _uv_lock_versions() -> dict[str, set[str]]:
+    """Every version uv.lock resolves per package, across all marker forks.
+
+    requires-python spans two minor versions, so numpy, scipy and contourpy each
+    resolve twice. A package is only drifted if the installed version matches none
+    of its forks.
+    """
+    import tomllib
+
+    lock = REPO / "uv.lock"
     if not lock.exists():
+        return {}
+    data = tomllib.loads(lock.read_text(encoding="utf-8"))
+    out: dict[str, set[str]] = {}
+    for pkg in data.get("package", []):
+        name = str(pkg.get("name", "")).lower().replace("_", "-")
+        version = str(pkg.get("version", ""))
+        if name and version:
+            out.setdefault(name, set()).add(version)
+    return out
+
+
+def _export_pins() -> dict[str, set[str]]:
+    """Versions named by the pip fallback export, keyed by package."""
+    export = REPO / "requirements.lock.txt"
+    if not export.exists():
+        return {}
+    out: dict[str, set[str]] = {}
+    for raw in export.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or line.startswith("--"):
+            continue
+        token = line.split()[0]
+        if "==" not in token:
+            continue
+        name, version = token.split("==", 1)
+        out.setdefault(name.lower().replace("_", "-"), set()).add(version)
+    return out
+
+
+def lockfile_drift() -> dict[str, object]:
+    """Compare the running interpreter's installed set against uv.lock."""
+    pinned = _uv_lock_versions()
+    if not pinned:
         return {"state": "NO_LOCKFILE", "missing": [], "extra": [], "changed": []}
 
-    pinned: dict[str, str] = {}
-    for line in lock.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or "==" not in line:
-            continue
-        name, version = line.split("==", 1)
-        pinned[name.lower().replace("_", "-")] = version
-
-    try:
-        from importlib.metadata import distributions
-    except ImportError as exc:  # Python < 3.8 has no importlib.metadata
-        return {"state": f"UNCHECKABLE: {exc}", "missing": [], "extra": [], "changed": []}
+    from importlib.metadata import distributions
 
     installed: dict[str, str] = {}
     for dist in distributions():
@@ -241,15 +271,44 @@ def lockfile_drift() -> dict[str, object]:
         if name:
             installed[name.lower().replace("_", "-")] = dist.version
 
+    # package = false, so the project is locked for metadata but never installed.
+    pinned.pop("erap-vs-nmp-trial", None)
+
+    # A pip-built venv carries these; a uv-built one does not. Either way they are
+    # bootstrap furniture, not dependencies, so counting them would park this check
+    # at DRIFTED permanently and make it noise nobody reads.
+    bootstrap = {"pip", "setuptools", "wheel", "uv"}
+
     missing = sorted(set(pinned) - set(installed))
-    extra = sorted(set(installed) - set(pinned))
+    extra = sorted(set(installed) - set(pinned) - bootstrap)
     changed = sorted(
-        f"{n}: lock {pinned[n]} != installed {installed[n]}"
+        f"{n}: lock {sorted(pinned[n])} != installed {installed[n]}"
         for n in set(pinned) & set(installed)
-        if pinned[n] != installed[n]
+        if installed[n] not in pinned[n]
     )
-    state = "MATCHES_LOCKFILE" if not (missing or extra or changed) else "DRIFTED"
-    return {"state": state, "missing": missing, "extra": extra, "changed": changed}
+
+    # The export is generated from uv.lock; if it disagrees, it was hand-edited or
+    # left behind by a lock update, and anyone installing from it gets a different
+    # environment than the one recorded here.
+    export = _export_pins()
+    stale = sorted(
+        f"{n}: export {sorted(export[n])} not in lock {sorted(pinned.get(n, set()))}"
+        for n in export
+        if not export[n] <= pinned.get(n, set())
+    )
+
+    if missing or extra or changed:
+        state = "DRIFTED"
+    elif stale:
+        state = "EXPORT_STALE"
+    else:
+        state = "MATCHES_LOCKFILE"
+    return {
+        "state": state,
+        "missing": missing,
+        "extra": extra,
+        "changed": changed + stale,
+    }
 
 
 def last_test_run() -> dict[str, object]:

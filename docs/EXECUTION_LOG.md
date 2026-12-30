@@ -247,3 +247,100 @@ and no BH q-value drops below 0.05 without someone noticing.
   confirmed against the publication methods.
 - The PXD060572 source bridge is condition-level and cross-accession. 1055
   bridge rows, of which the KO contrast carries source annotation for 103.
+
+## C2 — Registry reconciliation (34 vs 37)
+
+`python integration/registry/reconcile_registry.py` — builds
+`data/manifests/CANONICAL_REGISTRY.tsv` (37 rows x 24 columns) and appends to
+`data/manifests/REGISTRY_AUDIT.tsv`. Neither input is written: the 34-row
+`accession_manifest.tsv` and the 37-row `stage6_accession_registry.tsv` stay as
+they are, and two tests assert their bytes are unchanged after a run.
+
+The union is 37. The three accessions in the Stage 6 discovery record but not in
+the 34-row plan are `PXD038691`, `PXD056426`, `PXD085470`, each carried with
+`membership=discovery_only`. No manifest accession is dropped. Note that
+`reports/stage8/STAGE8_RUN_SUMMARY.json` names only PXD056426 and PXD085470 as
+`anchor_ids_not_in_manifest`; PXD038691 is unaccounted for there. The registry
+records all three rather than inheriting that omission.
+
+**Availability and eligibility are separate fields.** `data_availability` is a
+fact about files on this machine. `evidence_sufficiency` is a judgement about
+whether a study design can answer the question asked of it; every non-default
+value carries a written basis and the label `inferred`, never `verified`. Nine
+accessions have a judgement so far; the other 28 are `undetermined` with
+"Study design not yet read for this phase." as the basis. A BLOCKED accession is
+blocked on a download, not scored as negative evidence —
+`test_blocked_is_never_recorded_as_insufficient_evidence` enforces it.
+
+Execution status uses the seven-state vocabulary, validated against a closed set
+before write. Current distribution: BLOCKED 27, PARTIAL 7, COMPLETE 2,
+VALIDATION_REQUIRED 1. Nothing is FAILED; nothing has run and failed.
+Every BLOCKED row names the command that unblocks it.
+
+Two derivation defects found and fixed while testing:
+
+- `local_files()` looked only in `data/downloads/<ACCESSION>`. PXD085470 and
+  PXD056426 predate that convention and sit under `cache/pxd085470/` and
+  `cache/pxd056426_tbl/`, so both were reported as having no local data. Now
+  both locations are searched.
+- PXD060572 came out PARTIAL rather than VALIDATION_REQUIRED because the
+  predicate keyed off membership in the Stage 7 differential table's `accession`
+  column, which it is not in — its Stage 7 outputs are separate per-accession
+  tables. Now keyed off those outputs. VALIDATION_REQUIRED is the right state:
+  the tables exist, the sample-to-condition map does not, and that is neither a
+  block nor a failure.
+
+**Not a recovery — a false alarm, recorded because it was nearly written up as
+one.** A `find` for `parse_directdia_pivots.py` returned nothing and I took the
+script to be lost. It is tracked at HEAD as
+`integration/ingest/parse_directdia_pivots.py` (committed in `434b67b`) and its
+blob hashes to `c1f4864a…`, byte-identical to the copy in both
+`AACR-Stage4.1-PXD066995-Pivot-Parser.zip` and
+`AACR_Differential_Screen_Inputs.zip` (CRC `f69d6187` in each). Nothing was
+restored over it: the add-only run on that archive reported 1 absent / 2
+identical / 0 conflicts, and the one absent entry was the archive's own
+`README_STAGE4_1.md`, which landed in `recovery/overlay_docs/`. The claim of a
+lost file was briefly written into `recovery/UNRECOVERED.md` and removed once
+`git cat-file` settled it. The lesson stands as a procedure note: a negative
+`find` is not evidence that a tracked file is missing — `git ls-files` and
+`git status` are.
+
+Its 4 tests pass. Re-run against the deposited PXD066995 files the parser
+reproduces the predecessor session's figures exactly: CV-50 11865 x 30
+sha256 `82fb399d…`, CV-65 5359 x 30 sha256 `779f3ed8…`, both signatures
+`TEXT_DELIMITED` (`50472e466173746146696c6573095047` = `PG.FastaFiles\tPG`), so
+the `.xls` extension is wrong on both and an Excel reader cannot open them. The
+two hashes independently match `recovery/ARCHIVE_INVENTORY.tsv`. Audit written to
+`reports/integration/PXD066995_pivot_parse_audit.tsv`; the 17 MB of derived
+tables under `data/processed/` are gitignored as regenerable.
+
+**Preservation gap closed.** The C-1 snapshot did not cover the abstract or the
+poster, which Phase 1 explicitly requires preserving. Four targets added
+(`reports/AACR_abstract_2027.md`, `reports/AACR_poster_2027.pptx`,
+`reports/stage8/MASTER_PROJECT_OUTLINE.md`,
+`reports/stage12_presentation_checkpoint/INITIAL_RESEARCHER_SLIDE_OUTLINE.md`)
+and the snapshot re-run. The overwrite audit now reports 2 CONFLICTs where C-1
+reported 0; both are `.pytest_cache` entries that differ because tests have since
+run. Rather than suppress them, each audit row now carries `path_class`, and the
+summary separates `conflict_repository_content=0` from
+`conflict_runtime_cache=2`. Zero scientific artifacts are in conflict.
+
+**Provenance.** `docs/chat_history/README.md` records what the second ChatGPT
+share link establishes: the build's original framing in the user's own words
+(combination therapy, costimulation pathway, treatment-emergent pathology —
+the same three contributions the thesis statement names, carried per accession in
+the registry's `thesis_contribution`), the predecessor working directory that
+explains the `"repository"` field in the committed stage summaries, and the
+inherited lxml failure. Share pages render the user's turns and tool output only;
+they are provenance references, not transcripts, and nothing is justified by
+citing one alone.
+
+Tests: 126 passed, 0 failed (108 after C1; +18 in
+`integration/tests/test_registry_reconciliation.py`).
+
+**Carried over from C0, committed here:** `uv.lock` and the `[tool.uv]
+package = false` stanza in `pyproject.toml`, plus the rewrite of
+`tools/status_ledger.py`'s drift check to read `uv.lock` across marker forks
+(`requires-python` spans two minor versions, so numpy, scipy and contourpy each
+resolve twice; a package counts as drifted only if the installed version matches
+none of its forks). Written during C0 and left uncommitted.

@@ -39,6 +39,12 @@ PRESERVE_TARGETS = [
     "reports/integration/stage6/stage6_accession_registry.tsv",
     "integration/config/accession_roles.yaml",
     "config/ACCESSION_DESIGN_MAP_STAGE3.md",
+    # Added after the first snapshot: the abstract and poster are the deliverable
+    # the whole schedule exists to produce, and the first pass left them out.
+    "reports/AACR_abstract_2027.md",
+    "reports/AACR_poster_2027.pptx",
+    "reports/stage8/MASTER_PROJECT_OUTLINE.md",
+    "reports/stage12_presentation_checkpoint/INITIAL_RESEARCHER_SLIDE_OUTLINE.md",
 ]
 
 
@@ -129,6 +135,16 @@ def archive_inventory() -> list[dict[str, object]]:
     return rows
 
 
+RUNTIME_CACHE_PREFIXES = (".pytest_cache/", "__pycache__/", ".ruff_cache/", ".mypy_cache/")
+
+
+def path_class_of(entry: str) -> str:
+    normalized = entry.replace("\\", "/")
+    if any(part + "/" in "/" + normalized for part in (p.rstrip("/") for p in RUNTIME_CACHE_PREFIXES)):
+        return "runtime_cache"
+    return "repository_content"
+
+
 def overwrite_audit() -> list[dict[str, object]]:
     """For every archive entry, report whether a restore would land on an existing file.
 
@@ -136,6 +152,10 @@ def overwrite_audit() -> list[dict[str, object]]:
         absent    - nothing on disk at that path; restore is a pure addition
         identical - on-disk bytes already equal the archive entry
         CONFLICT  - a different file is already there; restore must refuse it
+
+    Each row also carries path_class. A test runner's own cache differs from
+    the archived copy after any test run, and burying a conflict over a
+    scientific table among those is how a real one gets missed.
     """
     rows = []
     if not ZIP_DIR.is_dir():
@@ -162,6 +182,7 @@ def overwrite_audit() -> list[dict[str, object]]:
                         "entry": info.filename,
                         "entry_bytes": info.file_size,
                         "entry_crc32": format(info.CRC, "08x"),
+                        "path_class": path_class_of(info.filename),
                         "disk_status": status,
                         "disk_bytes": target.stat().st_size if target.exists() else "",
                         "disk_sha256": disk_sha,
@@ -217,6 +238,16 @@ def main() -> int:
             "absent": sum(1 for r in audit if r["disk_status"] == "absent"),
             "identical": sum(1 for r in audit if r["disk_status"] == "identical"),
             "conflict": sum(1 for r in audit if r["disk_status"] == "CONFLICT"),
+            "conflict_repository_content": sum(
+                1
+                for r in audit
+                if r["disk_status"] == "CONFLICT" and r["path_class"] == "repository_content"
+            ),
+            "conflict_runtime_cache": sum(
+                1
+                for r in audit
+                if r["disk_status"] == "CONFLICT" and r["path_class"] == "runtime_cache"
+            ),
             "detail_file": "recovery/OVERWRITE_AUDIT.tsv",
         },
     }
@@ -245,7 +276,8 @@ def main() -> int:
     print(f"tracked={len(tracked)} archives={len(archives)}")
     print(
         "audit: {entries_examined} entries / absent={absent} identical={identical} "
-        "CONFLICT={conflict}".format(**snapshot["overwrite_audit"])
+        "CONFLICT={conflict} (repository_content={conflict_repository_content} "
+        "runtime_cache={conflict_runtime_cache})".format(**snapshot["overwrite_audit"])
     )
     if missing:
         print("preserve targets MISSING: " + ", ".join(missing))

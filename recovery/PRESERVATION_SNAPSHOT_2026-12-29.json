@@ -1,10 +1,10 @@
 {
   "checkpoint": "C-1",
-  "generated": "2026-12-29T19:52:51-05:00",
+  "generated": "2026-12-29T20:29:38-05:00",
   "git": {
     "branch": "handoff-2026-12-29",
-    "head": "434b67bda7806fc064a304fc96f476d694fd039b",
-    "head_subject": "Restore ERAP-vs-NMP workflow, scripts, runtime records, and handoff",
+    "head": "a08c6bade4fd1ceba3495aa5d3227a25df1904e6",
+    "head_subject": "C1: restore Stage 7 from the recovery overlay and prove it reproduces",
     "remotes": [
       "origin\thttps://github.com/jruppe-debug/ERAP-vs-NMP-trial.git (fetch)",
       "origin\thttps://github.com/jruppe-debug/ERAP-vs-NMP-trial.git (push)"
@@ -12,7 +12,17 @@
     "main_head": "434b67bda7806fc064a304fc96f476d694fd039b",
     "working_tree_clean": false,
     "dirty_entries": [
-      "?? recovery/preserve_snapshot.py"
+      " M pyproject.toml",
+      " M recovery/OVERWRITE_AUDIT.tsv",
+      " M recovery/PRESERVATION_SNAPSHOT_2026-12-29.json",
+      " M recovery/preserve_snapshot.py",
+      " M requirements.lock.txt",
+      " M tools/status_ledger.py",
+      "?? data/manifests/CANONICAL_REGISTRY.tsv",
+      "?? data/manifests/REGISTRY_AUDIT.tsv",
+      "?? integration/registry/",
+      "?? integration/tests/test_registry_reconciliation.py",
+      "?? uv.lock"
     ]
   },
   "platform": {
@@ -23,8 +33,44 @@
     "machine": "AMD64"
   },
   "tracked_files": {
-    "count": 253,
+    "count": 310,
     "files": [
+      {
+        "path": ".claude/agents/dependency-doctor.md",
+        "present": true,
+        "bytes": 2958,
+        "sha256": "08a64a2afe0909a6247fa75de396b8f59362d06f892177b0535c3c925ab1bcc9"
+      },
+      {
+        "path": ".claude/agents/scientific-auditor.md",
+        "present": true,
+        "bytes": 3399,
+        "sha256": "8b36bdaa74b7d9587fc1cae40a371adc6279f4fb3db685332d34fdc9396f3e0b"
+      },
+      {
+        "path": ".claude/agents/stage-recovery-auditor.md",
+        "present": true,
+        "bytes": 2615,
+        "sha256": "a23330b3fcf8f977bcd8c692da64a69c3dcb72a7f8fbf55eb4bd57fa4891c47d"
+      },
+      {
+        "path": ".claude/hooks/guard_destructive.py",
+        "present": true,
+        "bytes": 6196,
+        "sha256": "e1a4f114383f983b5831317a64fd8b0bfe34e6278d35a5e1a87952f8611d1f31"
+      },
+      {
+        "path": ".claude/settings.json",
+        "present": true,
+        "bytes": 267,
+        "sha256": "d0f116296c489cbb2a021bbf5aaaadb1d3241c7a8939bf8025bd7c5fe27b35d7"
+      },
+      {
+        "path": ".claude/skills/checkpoint/SKILL.md",
+        "present": true,
+        "bytes": 3801,
+        "sha256": "1276e3b2e900333759735a69d7ae0fac9d756aab1295894df30d36f4dc5eaf74"
+      },
       {
         "path": ".gitattributes",
         "present": true,
@@ -338,6 +384,12 @@
         "sha256": "401abd7367071175065f5ceab745314d43f2600bdb88216527d3483843305f63"
       },
       {
+        "path": "docs/EXECUTION_LOG.md",
+        "present": true,
+        "bytes": 12137,
+        "sha256": "b510e5b1c0142fa439811376118709fe93b9e8bb81affbc4aa0b85908290201f"
+      },
+      {
         "path": "docs/HANDOFF_2026-12-29.txt",
         "present": true,
         "bytes": 10614,
@@ -592,8 +644,8 @@
       {
         "path": "integration/requirements.txt",
         "present": true,
-        "bytes": 102,
-        "sha256": "d95b33f6348322168b61d8222578691dd2724384cff7ff6e5852ced75e375b35"
+        "bytes": 126,
+        "sha256": "910a4e0c41aa85925e834d8808388bdf820a9bc4124db085756a751ea8dc794e"
       },
       {
         "path": "integration/run_workflow.py",
@@ -618,6 +670,30 @@
         "present": true,
         "bytes": 4660,
         "sha256": "26dec49b06f33fa11a45aae350eb5799e15ca79bf5704906b1684d3e56497b8b"
+      },
+      {
+        "path": "integration/stage7/config/combination_hypotheses.tsv",
+        "present": true,
+        "bytes": 3119,
+        "sha256": "e95c529617a7a8694a115423fc61f5365f321e8d4e696efefb590425a0cd7c40"
+      },
+      {
+        "path": "integration/stage7/run_stage7_integration.py",
+        "present": true,
+        "bytes": 16352,
+        "sha256": "9a9523a3231d8271aff9bbe803296a5e1ccc4663d2cf726b1fdc71c84ca1b92b"
+      },
+      {
+        "path": "integration/stage7/templates/accession_adapter_contract.tsv",
+        "present": true,
+        "bytes": 898,
+        "sha256": "ceb49f3b28e8bde27c2869f0a2b05f4d1171ddfc5dbe1b6eadeb72cde67616cb"
+      },
+      {
+        "path": "integration/stage7/templates/transcript_peptide_join_template.tsv",
+        "present": true,
+        "bytes": 395,
+        "sha256": "3956622bac6c8569048ccb2a10f4cc178354f79a40c12eee9fd4210a52819a8b"
       },
       {
         "path": "integration/staging/README_STAGE2.md",
@@ -662,6 +738,12 @@
         "sha256": "6e2df8918d9f271bc91dce72afd46b987e6753af8a6aebc5a90b4e70e507e3e8"
       },
       {
+        "path": "integration/tests/test_compare_tables.py",
+        "present": true,
+        "bytes": 4370,
+        "sha256": "1fde37b0f4ba9afeff9ca6c0bf7b0b178b1d93aa2a151ebd1f393db7f9a2fb96"
+      },
+      {
         "path": "integration/tests/test_directdia_pivot_parser.py",
         "present": true,
         "bytes": 1904,
@@ -672,6 +754,12 @@
         "present": true,
         "bytes": 1296,
         "sha256": "81ca3564f6ad73853b8d88b6722c630c4dc677d29d663e4ba1af549a5130bcfd"
+      },
+      {
+        "path": "integration/tests/test_guard_destructive.py",
+        "present": true,
+        "bytes": 4071,
+        "sha256": "0c61524129a69dca388c71a2498a2d9f77f832d8f0e002b4f5482102421d714c"
       },
       {
         "path": "integration/tests/test_paired_depth_qc.py",
@@ -702,6 +790,12 @@
         "present": true,
         "bytes": 2335,
         "sha256": "cc93240b6e908524c945aa4125fc43771acf2ff8ba86a4ccb9cf9e1ba8f0112e"
+      },
+      {
+        "path": "integration/tests/test_stage7_restoration.py",
+        "present": true,
+        "bytes": 3770,
+        "sha256": "428f04ea42a96bc8a4b1befd2b0bfde02cf5dc63e00604145663e3125bb38742"
       },
       {
         "path": "integration/tests/test_workflow.py",
@@ -764,6 +858,12 @@
         "sha256": "a0e9750c22a63bbd820b77d7d7403407e8acd607bd83ed08670d8890b66a55e0"
       },
       {
+        "path": "jobs/run_full_aacr_buildout.ps1",
+        "present": true,
+        "bytes": 1134,
+        "sha256": "5bc0a587913549de1097c6c2969b493b44648c5d4e1e1aa15c6d0a7e1553174f"
+      },
+      {
         "path": "jobs/run_local_pilot.ps1",
         "present": true,
         "bytes": 244,
@@ -788,6 +888,12 @@
         "sha256": "492d667b056e2a7b98baff2d227e58d14b1a5164e963c19468ed57d4a1782f8f"
       },
       {
+        "path": "jobs/run_stage7_integration.ps1",
+        "present": true,
+        "bytes": 2433,
+        "sha256": "41d1b3953053f9fcd4db068b395cb763e3768db3b44ee79d18f3c31074c4b0ea"
+      },
+      {
         "path": "jobs/stage10_step6_mechanistic_integration_v2.py",
         "present": true,
         "bytes": 65219,
@@ -810,6 +916,78 @@
         "present": true,
         "bytes": 59598,
         "sha256": "320e1f0f8286e063422c948ebd17bb85c3d990befd0fb03157b514969b7b1a8d"
+      },
+      {
+        "path": "pyproject.toml",
+        "present": true,
+        "bytes": 2728,
+        "sha256": "897a0188634ce5d9beddb66b3cdb9ccfbcdaaa116bbb869c7ad2c2245b7859e6"
+      },
+      {
+        "path": "recovery/ARCHIVE_INVENTORY.tsv",
+        "present": true,
+        "bytes": 127454,
+        "sha256": "e4cd67ef5d1e687b24ba66d0e824e85e7a2d6499ab4aeab589545b2259597c13"
+      },
+      {
+        "path": "recovery/OVERWRITE_AUDIT.tsv",
+        "present": true,
+        "bytes": 61073,
+        "sha256": "604fe580386cb617bb40808de2c6e7377a053e7a89c99d519d0723ca75fd8734"
+      },
+      {
+        "path": "recovery/PRESERVATION_SNAPSHOT_2026-12-29.json",
+        "present": true,
+        "bytes": 76488,
+        "sha256": "1d3e0c218f753d0c7bf015057151075163eee81aae480a957042e0c07b985e46"
+      },
+      {
+        "path": "recovery/RESTORE_CONFLICTS.tsv",
+        "present": true,
+        "bytes": 79,
+        "sha256": "711ac309dbfce6ae2996c57c80f812bc85ea7ffa6aa057945dff871a5288b49e"
+      },
+      {
+        "path": "recovery/UNRECOVERED.md",
+        "present": true,
+        "bytes": 2663,
+        "sha256": "e1e0235573ac909068fcd56ba4564c2079536e0b58a6f187c10261c0544a04b9"
+      },
+      {
+        "path": "recovery/inventory_archives.py",
+        "present": true,
+        "bytes": 3522,
+        "sha256": "928e7de795422add95001ea5b8fe39575dcbca1f36eb93815be357d9c159f95b"
+      },
+      {
+        "path": "recovery/overlay_docs/AACR-Stage7-Integration-Overlay-2026-12-29/README_STAGE7.md",
+        "present": true,
+        "bytes": 5863,
+        "sha256": "d67bf43abd5bf0564060ac463641647dd96d14943abca620a287c1fc9ff4ac43"
+      },
+      {
+        "path": "recovery/overlay_docs/AACR-Stage7-Integration-Overlay-2026-12-29/SHA256SUMS.txt",
+        "present": true,
+        "bytes": 3346,
+        "sha256": "7bdf077e6c2da07206d453f01ff2855fc9aa381afeaa2aa0f0f07f851feb891a"
+      },
+      {
+        "path": "recovery/overlay_docs/AACR-Stage7-Integration-Overlay-2026-12-29/STAGE7_PACKAGE_MANIFEST.txt",
+        "present": true,
+        "bytes": 474,
+        "sha256": "fb892dba1b5eeba99daa071a901effe3584e9d0d39b0da5ab672213fc5179475"
+      },
+      {
+        "path": "recovery/preserve_snapshot.py",
+        "present": true,
+        "bytes": 10561,
+        "sha256": "780c9e2803d1848b33afee0c561c3cb34ef15a60296b10822190773ac578d000"
+      },
+      {
+        "path": "recovery/restore_overlays.py",
+        "present": true,
+        "bytes": 8869,
+        "sha256": "6381951f7a3f68f22a7ae56a7629d4680e63b93875ac8c42db32d25ff699e77f"
       },
       {
         "path": "recovery/source_zips/AACR-Stage2-search-selection-tools.zip",
@@ -900,6 +1078,18 @@
         "present": true,
         "bytes": 44241,
         "sha256": "22de6f3da1433096ccce78cd5e35cbccdcdffaa86edd43f4d82920554173cd2a"
+      },
+      {
+        "path": "reports/BUILD_STATUS.md",
+        "present": true,
+        "bytes": 3514,
+        "sha256": "30007e9db2bc246828c2e4c9e03cc278e3c61017c528ac99535ca2c4f876bedf"
+      },
+      {
+        "path": "reports/BUILD_STATUS.tsv",
+        "present": true,
+        "bytes": 2322,
+        "sha256": "33c7e78ad591aa5987a7669d75460aa32b72da81aeae0fe3e84e9f9366b52fa4"
       },
       {
         "path": "reports/CROSS_DATASET_ERAP1_SUMO_WORKFLOW.md",
@@ -1280,6 +1470,138 @@
         "sha256": "b4629a5582b5597ff112e0a63245e6b3d7cecc7625b496f64ea25aa881ca33f9"
       },
       {
+        "path": "reports/stage7/34_vs_37_accession_reconciliation.tsv",
+        "present": true,
+        "bytes": 6997,
+        "sha256": "b48f30d504f3ce5f8c24ad43ea5d29eadd5de0d0d9437f2e41608fdb5c958170"
+      },
+      {
+        "path": "reports/stage7/BUILDOUT_ROADMAP.md",
+        "present": true,
+        "bytes": 6796,
+        "sha256": "f26d7fe38a8644430eca16aceec0c93968da5c623abf598e6f6d8422549d9520"
+      },
+      {
+        "path": "reports/stage7/ERAP1_all_accession_differential_elution.tsv",
+        "present": true,
+        "bytes": 329637,
+        "sha256": "5727e9d647e33952fe377da72489b4c4093111232f594b0413ec4fe9ac121ec9"
+      },
+      {
+        "path": "reports/stage7/ERAP1_all_sample_qc.tsv",
+        "present": true,
+        "bytes": 1280,
+        "sha256": "bdba92430d27e106030faed21a5924365a308bd957212f6d06327171efbb8208"
+      },
+      {
+        "path": "reports/stage7/ERAP1_cross_accession_peptide_direction.tsv",
+        "present": true,
+        "bytes": 52674,
+        "sha256": "82d200092119b6e25b2e9e9529ae155cdacd8da7719ecd96b6340c59f08dc824"
+      },
+      {
+        "path": "reports/stage7/ERAP1_peptide_source_proteome_link.tsv",
+        "present": true,
+        "bytes": 260570,
+        "sha256": "96aba7ef10a406d6fabdfcd93c4badb34bd6fa7d78248cf199f575a2e688b7c6"
+      },
+      {
+        "path": "reports/stage7/PXD054491_ERAP1_KO_vs_WT_DMSO_differential.tsv",
+        "present": true,
+        "bytes": 98738,
+        "sha256": "9377bb181e4f53abe228594e7e8a8869f3afa432cd27c9e3189bdbd0193079c9"
+      },
+      {
+        "path": "reports/stage7/PXD054491_WT_ERAP1i_vs_WT_DMSO_differential.tsv",
+        "present": true,
+        "bytes": 97799,
+        "sha256": "90a9bca786085e30a89ee89917776e782665aac95d027279fbb822e026fea4f9"
+      },
+      {
+        "path": "reports/stage7/PXD054491_peptide_biological_sample_matrix.tsv",
+        "present": true,
+        "bytes": 426913,
+        "sha256": "712ee66c9ff656af02d6ace4a6e4348a32e541ba60a5ec5f05a7d1706ebe5d23"
+      },
+      {
+        "path": "reports/stage7/PXD054491_sample_design_resolved.tsv",
+        "present": true,
+        "bytes": 2289,
+        "sha256": "1b511e507f43833b4b8794e497796f2e2551b322e505a439355675fec5f843a8"
+      },
+      {
+        "path": "reports/stage7/PXD054491_sample_qc.tsv",
+        "present": true,
+        "bytes": 695,
+        "sha256": "c59a3222416f42209cd8b0823c12ea52556a316181407d73a0d072a95bcbb4df"
+      },
+      {
+        "path": "reports/stage7/PXD054494_ERAP1_KO_vs_WT_DMSO_differential.tsv",
+        "present": true,
+        "bytes": 68459,
+        "sha256": "a6191744190bbf8c006400c8d3cbed27ba642d86a3254662eff74cbf31ea3b4c"
+      },
+      {
+        "path": "reports/stage7/PXD054494_WT_ERAP1i_vs_WT_DMSO_differential.tsv",
+        "present": true,
+        "bytes": 65733,
+        "sha256": "4dab9eba9fc19d1fae37199106f42fd59b41f3bac570dad7dd497031755a07db"
+      },
+      {
+        "path": "reports/stage7/PXD054494_peptide_biological_sample_matrix.tsv",
+        "present": true,
+        "bytes": 300194,
+        "sha256": "be36c3363870fb1519fc74010fc35feac3fee757280fc79621c408362952f7ef"
+      },
+      {
+        "path": "reports/stage7/PXD054494_sample_design_resolved.tsv",
+        "present": true,
+        "bytes": 2289,
+        "sha256": "b998e225ecdf6a8b7ff3df6d385db0c0c171dbbb18b556f80defc9d08c76b134"
+      },
+      {
+        "path": "reports/stage7/PXD054494_sample_qc.tsv",
+        "present": true,
+        "bytes": 691,
+        "sha256": "230200779e4ee9ac449b564d4c90d46c4398e54ee0c8ee61bfda0ea391820817"
+      },
+      {
+        "path": "reports/stage7/PXD060572_gene_source_proteome_effects.tsv",
+        "present": true,
+        "bytes": 196961,
+        "sha256": "39e1f0e8667c7ee0deeb6926893968fc9cc25876e19a7b3bc895e16559e6ae5c"
+      },
+      {
+        "path": "reports/stage7/PXD060572_peptide_to_source_gene_map.tsv",
+        "present": true,
+        "bytes": 4890079,
+        "sha256": "d1561686544eab799eeb33d1b8bac0c9043b6ccd88d06080a52a5d4e346e010a"
+      },
+      {
+        "path": "reports/stage7/STAGE7_FIRST_PASS_FINDINGS.md",
+        "present": true,
+        "bytes": 5163,
+        "sha256": "c3c5ec36ee0408ca9faa3e78ba43ee9439ab17a7340327348104e2617a094090"
+      },
+      {
+        "path": "reports/stage7/STAGE7_REPRODUCTION_2026-12-29.json",
+        "present": true,
+        "bytes": 18707,
+        "sha256": "949d5a50c0067726ca52f715cfeb25d324f5eb5b5205d9bb6bff37996313d56e"
+      },
+      {
+        "path": "reports/stage7/STAGE7_RUN_SUMMARY.json",
+        "present": true,
+        "bytes": 763,
+        "sha256": "deb968b6af661aaaf32087bb92c92c481456f7cb2f9f714fc7a5f3df12ca9d98"
+      },
+      {
+        "path": "reports/stage7/accession_buildout_ledger.tsv",
+        "present": true,
+        "bytes": 12978,
+        "sha256": "74bea21a8496f8d64ccee7981fe3a50977365fc23d8dc4898dffa7362f048a58"
+      },
+      {
         "path": "reports/stage8/ERAP1_differential_source_bridge_audit.tsv",
         "present": true,
         "bytes": 435195,
@@ -1520,10 +1842,22 @@
         "sha256": "eb1461133cfe30695767f15cabac26c896460df74d1d8da69bf0df0da241f4cd"
       },
       {
+        "path": "requirements.lock.txt",
+        "present": true,
+        "bytes": 44900,
+        "sha256": "3396c38b4c7217b88e8bb872d690747d9c8d8799c8964b8fe6172daf9f3f2ace"
+      },
+      {
         "path": "requirements.txt",
         "present": true,
         "bytes": 61,
         "sha256": "7d53a954b2fefe57662009e5e6820f3a86d5b11424a80afa1ee8db422c77d927"
+      },
+      {
+        "path": "runtime/BASELINE_2026-12-29.json",
+        "present": true,
+        "bytes": 12101,
+        "sha256": "a7c6f882cb141e2b27653f9393dc93010653a64a65a420890dd19ab8ab5f2e59"
       },
       {
         "path": "runtime/ENVIRONMENT_SNAPSHOT_2026-12-29.txt",
@@ -1538,20 +1872,46 @@
         "sha256": "d7769f232d8a91e17d2c94a1300a09a28e40abe141ae1e2be6631307eb11a869"
       },
       {
+        "path": "runtime/record_baseline.py",
+        "present": true,
+        "bytes": 5907,
+        "sha256": "3df91f65cad39cd6bbcc5726616aa06b309b3349cb606ce6f5a4b6dad78619a3"
+      },
+      {
         "path": "runtime/requirements-current-session-2026-12-29.txt",
         "present": true,
         "bytes": 542,
         "sha256": "f5695ae9168203e5f721ecd3f13509d99613270a4dd7ac6550e4df54211f9e79"
+      },
+      {
+        "path": "tools/compare_tables.py",
+        "present": true,
+        "bytes": 9307,
+        "sha256": "820ccde67477e8246de1da34fde88c2c94e9267ca4fdb15e145c191154bfda75"
+      },
+      {
+        "path": "tools/status_ledger.py",
+        "present": true,
+        "bytes": 18231,
+        "sha256": "e5a356a48edc752d265226e3fbc7f7a427d09a4bdbf6f4cc58e4e3d2212ad5b6"
       }
     ]
   },
   "working_tree": {
     "untracked": [
-      "recovery/preserve_snapshot.py"
+      "data/manifests/CANONICAL_REGISTRY.tsv",
+      "data/manifests/REGISTRY_AUDIT.tsv",
+      "integration/registry/",
+      "integration/tests/test_registry_reconciliation.py",
+      "uv.lock"
     ],
     "ignored": [
       ".pytest_cache/",
-      ".venv/"
+      ".venv/",
+      "ingest/__pycache__/",
+      "integration/__pycache__/",
+      "integration/analysis/__pycache__/",
+      "integration/tests/__pycache__/"
     ]
   },
   "recovery_archives": [
@@ -1714,13 +2074,35 @@
       "present": true,
       "bytes": 1832,
       "sha256": "cbb8d2eb4fe2852de0a37138d7eafd4172c156040af4c2b845b6240b57cca5d6"
+    },
+    "reports/AACR_abstract_2027.md": {
+      "present": true,
+      "bytes": 6112,
+      "sha256": "69610fb02851215d9a04eaa96b4e7946964f6b5d0fffbb3c96f612ac91d742e9"
+    },
+    "reports/AACR_poster_2027.pptx": {
+      "present": true,
+      "bytes": 44241,
+      "sha256": "22de6f3da1433096ccce78cd5e35cbccdcdffaa86edd43f4d82920554173cd2a"
+    },
+    "reports/stage8/MASTER_PROJECT_OUTLINE.md": {
+      "present": true,
+      "bytes": 5149,
+      "sha256": "1defa4cd2029ae133978835a5775e737b758db794d097dc180e1df00beb84a96"
+    },
+    "reports/stage12_presentation_checkpoint/INITIAL_RESEARCHER_SLIDE_OUTLINE.md": {
+      "present": true,
+      "bytes": 2302,
+      "sha256": "40d62e0ea8f6731ed09fb8a3db8c7c4f4cce96a7aae1835715b66c791ec564c9"
     }
   },
   "overwrite_audit": {
     "entries_examined": 370,
-    "absent": 266,
-    "identical": 104,
-    "conflict": 0,
+    "absent": 239,
+    "identical": 129,
+    "conflict": 2,
+    "conflict_repository_content": 0,
+    "conflict_runtime_cache": 2,
     "detail_file": "recovery/OVERWRITE_AUDIT.tsv"
   }
 }

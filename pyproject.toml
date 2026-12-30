@@ -40,6 +40,12 @@ dev = [
 # from shadowing the working tree.
 packages = []
 
+[tool.uv]
+# A build-system is declared, so uv would otherwise install this project into the
+# environment in editable mode and shadow the working tree. Dependencies are what
+# the lockfile is for; the analysis code is run from the checkout.
+package = false
+
 [tool.ruff]
 line-length = 100
 target-version = "py311"

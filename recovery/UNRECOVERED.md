@@ -49,3 +49,4 @@ derived from file existence and gate results.
   the canonical registry: that table records a status, not an eligibility
   judgement, and it does not separate "we have no data" from "the design cannot
   answer the question".
+
