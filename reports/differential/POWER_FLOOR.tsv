@@ -1,0 +1,3 @@
+result_family	n_biological_units	min_attainable_two_sided_p	can_reach_q_0.05	n_peptides_tested	n_below_q_0.05	interpretation
+PXD066995_minus50	3	0.25	no	10508	0	POWER FLOOR: with 3 biological units the smallest attainable two-sided p is 0.25, so no peptide can reach q < 0.05. The absence of significant peptides here is a limit of the number of cultures, not evidence of no effect.
+PXD066995_minus65	3	0.25	no	5001	0	POWER FLOOR: with 3 biological units the smallest attainable two-sided p is 0.25, so no peptide can reach q < 0.05. The absence of significant peptides here is a limit of the number of cultures, not evidence of no effect.

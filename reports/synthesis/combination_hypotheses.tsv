@@ -1,0 +1,4 @@
+hypothesis	axis_a	axis_b	accession_a	accession_b	limiting_axis	limiting_n	statistically_supportable	reason
+IFN_chromatin x NMD	IFN_chromatin	NMD	PXD061731	PXD066995	IFN_chromatin	0	no	the IFN_chromatin axis carries n=0; a paired exact test needs n>=6 to reach p<0.05
+IFN_chromatin x trimming	IFN_chromatin	trimming	PXD061731	PXD060572	IFN_chromatin	0	no	the IFN_chromatin axis carries n=0; a paired exact test needs n>=6 to reach p<0.05
+NMD x trimming	NMD	trimming	PXD066995	PXD060572	NMD	3	no	the NMD axis carries n=3; a paired exact test needs n>=6 to reach p<0.05

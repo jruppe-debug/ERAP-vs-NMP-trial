@@ -2,33 +2,25 @@
 
 Derived from the working tree and git history by `tools/status_ledger.py`. Every value here is measured, not asserted. Regenerate before trusting it; where this disagrees with `docs/EXECUTION_LOG.md`, this file is correct.
 
-Generated: 2026-12-30T01:34:15Z
+Generated: 2026-12-30T02:04:18Z
 
 ## Git
 
-- branch: `handoff-2026-12-29` at `a08c6bad` — C1: restore Stage 7 from the recovery overlay and prove it reproduces
+- branch: `handoff-2026-12-29` at `102d9138` — Canonical schema, Spectronaut adapter, differential presentation
 - upstream `origin/handoff-2026-12-29`: pushed: yes
 - `main` at `434b67bd`, `origin/main` at `434b67bd`: unchanged, as required
-- working tree: 19 uncommitted entr(y/ies)
-  - `M  .gitignore`
-  - `A  data/manifests/CANONICAL_REGISTRY.tsv`
-  - `A  data/manifests/REGISTRY_AUDIT.tsv`
-  - `M  docs/EXECUTION_LOG.md`
-  - `A  docs/chat_history/README.md`
-  - `A  integration/registry/reconcile_registry.py`
-  - `A  integration/tests/test_registry_reconciliation.py`
-  - `M  pyproject.toml`
-  - `M  recovery/OVERWRITE_AUDIT.tsv`
-  - `M  recovery/PRESERVATION_SNAPSHOT_2026-12-29.json`
-  - `M  recovery/UNRECOVERED.md`
-  - `A  recovery/overlay_docs/AACR-Stage4.1-PXD066995-Pivot-Parser/README_STAGE4_1.md`
-  - `M  recovery/preserve_snapshot.py`
-  - `M  reports/BUILD_STATUS.md`
-  - `M  reports/BUILD_STATUS.tsv`
-  - `A  reports/integration/PXD066995_pivot_parse_audit.tsv`
-  - `M  requirements.lock.txt`
-  - `M  tools/status_ledger.py`
-  - `A  uv.lock`
+- working tree: 11 uncommitted entr(y/ies)
+  - `M docs/EXECUTION_LOG.md`
+  - ` M integration/schema.py`
+  - `?? integration/adapters/diann_matrix_adapter.py`
+  - `?? integration/adapters/peaks_adapter.py`
+  - `?? integration/figures.py`
+  - `?? integration/power.py`
+  - `?? integration/synthesis.py`
+  - `?? integration/tests/test_power_floor.py`
+  - `?? reports/differential/POWER_FLOOR.tsv`
+  - `?? reports/figures/`
+  - `?? reports/synthesis/`
 
 ## Checkpoints
 
@@ -37,8 +29,8 @@ Generated: 2026-12-30T01:34:15Z
 | C-1 | COMPLETE | `97f8093` | 4/4 |
 | C0 | COMPLETE | `4f317ab` | 4/4 |
 | C1 | COMPLETE | `a08c6ba` | 6/6 |
-| C2 | IN_PROGRESS | `—` | 3/4 |
-| C3 | NOT_STARTED | `—` | 0/3 |
+| C2 | PARTIAL | `d820f43` | 3/4 |
+| C3 | PARTIAL | `c0b97f7` | 0/3 |
 | C4 | NOT_STARTED | `—` | 0/2 |
 | C5 | NOT_STARTED | `—` | 0/4 |
 | C6 | NOT_STARTED | `—` | 0/3 |
@@ -79,14 +71,16 @@ All 6 protected files present and unmodified against HEAD.
 ## Tests
 
 - state: FAILING
-- collected: 127, failing: 1
-- last run: 2026-12-30T01:33:05Z
+- collected: 143, failing: 1
+- last run: 2026-12-30T02:03:55Z
   - `integration/tests/test_registry_reconciliation.py::test_an_accession_can_be_eligible_with_no_local_quantitative_table`
 
 ## Report directories
 
 | Directory | Files | Bytes |
 | --- | ---: | ---: |
+| `reports/differential` | 5 | 777,609 |
+| `reports/figures` | 2 | 169,235 |
 | `reports/integration` | 13 | 2,139,909 |
 | `reports/paired_screen` | 1 | 23,649 |
 | `reports/stage10_v2` | 22 | 18,541,297 |
@@ -95,4 +89,5 @@ All 6 protected files present and unmodified against HEAD.
 | `reports/stage8` | 12 | 913,696 |
 | `reports/stage9` | 18 | 43,654,995 |
 | `reports/step4_stratification` | 10 | 19,078,222 |
+| `reports/synthesis` | 2 | 2,193 |
 

@@ -44,6 +44,10 @@ OPTIONAL = (
     "q_value",
     "hla_allele",
     "isotope_channel",
+    # The deposit's own arm label. condition collapses to control/treated for
+    # the test; this keeps what the study actually called the arm, so a
+    # three-arm design is not silently read as two.
+    "treatment_arm",
 )
 
 FIELDS = REQUIRED + OPTIONAL

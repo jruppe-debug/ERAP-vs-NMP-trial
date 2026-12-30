@@ -383,3 +383,69 @@ The PXD066995 pivot parse (C2) produces
 `data/processed/PXD066995/directdia_pivots/`, which is a different artifact from
 the `sample_resolved/` tables Stage 9 wants. Whether the pivots can be resolved
 to samples is the open question the chat log ends on, and it is C5 adapter work.
+
+## Lean execution: the six scientific stages, end to end
+
+Scope was cut to the six stages the goal names, built on the canonical schema
+and nothing more. What runs:
+
+| stage | module | output |
+|---|---|---|
+| 1 ingestion | `integration/adapters/spectronaut_pivot_adapter.py` | PXD066995 CV-50 / CV-65 canonical |
+| 1 ingestion | `integration/adapters/diann_matrix_adapter.py` | PXD060572 sample map + protein long |
+| 1 ingestion | `integration/adapters/peaks_adapter.py` | PXD061731 canonical + label conflicts |
+| 2 differential | `integration/differential.py` | `reports/differential/*_differential.tsv` |
+| 3 validation | `integration/power.py` | `reports/differential/POWER_FLOOR.tsv` |
+| 4-5 integration | `integration/synthesis.py` | `reports/synthesis/*.tsv` |
+| 6 figures | `integration/figures.py` | `reports/figures/FIG1_design_capacity.{png,pdf}` |
+
+### The result that changes how the rest is read
+
+A paired exact McNemar test on n units has a smallest attainable two-sided p
+of `2 / 2**n`. **Six paired biological units are needed before p < 0.05 is
+reachable at all.** The deepest axis in this repository carries four:
+
+    PXD060572  trimming       n=4   floor 0.125
+    PXD066995  NMD            n=3   floor 0.25
+    PXD054491  trimming       n=2   floor 0.5
+    PXD054494  trimming       n=2   floor 0.5
+    PXD061731  IFN/chromatin  n=0   no within-unit pair exists
+
+Every "0 peptides at q<0.05" in this project - the two PXD066995 contrasts
+here and the four Stage 7 contrasts - is therefore a **power floor, not a
+null result**. No effect size, however large, could have cleared the
+threshold. Recording this as evidence of no effect would have been the
+central error of the analysis.
+
+`reports/synthesis/combination_hypotheses.tsv`: 3 two-axis pairings, **0
+statistically supportable**, each limited by the weaker axis.
+
+### Independent corroboration of the adapter
+
+The Spectronaut adapter reaches **10,508 and 5,001 peptides** for CV-50 and
+CV-65. `reports/stage9/STAGE9_RUN_SUMMARY.json`, written by the lost pipeline,
+records 10508 and 5001. The two parse paths share no code, so the deposit is
+being read the same way it was read before.
+
+`KEY_30431.xlsx` resolves PXD060572: raw files 15476-15487 map to WT_1-4,
+Compound_1-4 and ERAP1_KO_1-4, closing the handoff's
+`sample_condition_mapping_required`. PXD061731's submission form decodes all
+24 codes; **BKT-III and D13KT-III carry treated codes against "Untreated"
+full names** and are written to `PXD061731_label_conflicts.tsv` and excluded,
+not guessed at.
+
+### What the schema refuses
+
+`integration/schema.py` rejects, at write time: an identification carrying an
+abundance; a zero standing in for a missing value; an abundance on a
+`not_detected` or `not_measured` row; and a table whose biological units are
+its MS runs. Eleven tests in `test_schema_prohibitions.py` hold these.
+
+Tests: 142 passed, 0 failed.
+
+### Not done
+
+- C3 phase-graph runner, C4 Stage 8 reconstruction, C6 flame-graph pass.
+  The stages here run as named modules; no graph layer was built over them.
+- Stages 9-12 remain unreproducible for the reason recorded above: their
+  inputs are absent from the tree and from all 12 archives.
