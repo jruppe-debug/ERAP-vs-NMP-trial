@@ -1,0 +1,371 @@
+archive	entry	entry_bytes	entry_crc32	disk_status	disk_bytes	disk_sha256
+AACR-Stage2-search-selection-tools.zip	integration/staging/README_STAGE2.md	5573	535521ed	identical	5573	280a81868f01ef7787f1f348a6f41307cc9c811730c6a8bd014da2db9e63b31c
+AACR-Stage2-search-selection-tools.zip	integration/staging/download_selected_files.py	3866	bfda53d9	identical	3866	7dbaa806a923f18434427b423c62d2f2baafdb237a6356e0fa0c6e9cf4d8eaa4
+AACR-Stage2-search-selection-tools.zip	integration/staging/build_review_manifests.py	6234	7c749e8f	identical	6234	577cf630641094b7485795fc3ff3defa2c097fea2d3bd3438e254485e9536279
+AACR-Stage2-search-selection-tools.zip	integration/tests/test_stage2_staging.py	2602	5e68427f	identical	2602	73338c8fd002cb38318fd3ca4ddcab7f271a4144b33a3349e6d9c1aaf8b8555f
+AACR-Stage2-search-selection-tools.zip	APPLY_THIS_PATCH.txt	789	b05ac744	identical	789	99193c3af5406547e6d8c56f2b250d7c4fba44922441d8dfd045dfcce4f6caec
+AACR-Stage2-search-selection-tools.zip	reports/integration/ACCESSION_WAVE_PLAN.tsv	7219	404149df	identical	7219	af00301e91206c12338100698bcca96206d727411a010fc9831930aba868eb43
+AACR-Stage2-search-selection-tools.zip	reports/integration/FULL_WORKFLOW_2027.md	9151	f12595d1	identical	9151	ec49469f47ec77871b347c39a0cd21fef11a8b596f3b1eb07daf80fbca18b4b4
+AACR-Stage2.1-curated-first-wave.zip	integration/staging/build_first_wave_shortlist.py	10756	1f04b51d	identical	10756	014b3b1d23ae79a2586aa37a18d61f4afbaf03d89447edbf89bb899ed53f3a3f
+AACR-Stage2.1-curated-first-wave.zip	integration/tests/test_first_wave_shortlist.py	1296	f0f3f088	identical	1296	81ca3564f6ad73853b8d88b6722c630c4dc677d29d663e4ba1af549a5130bcfd
+AACR-Stage2.1-curated-first-wave.zip	APPLY.txt	297	65718918	identical	297	ad1151e689c5461ee2c11ffc74511363d3f3cbcbc27d890ea8d67f4ca1f238d1
+AACR-Stage2.1-curated-first-wave.zip	reports/integration/FIRST_WAVE_EXPERIMENT_DESIGN.md	2767	ecc59fd0	identical	2767	f5e37bff3f3ba2f42b5768e821732d687e27f38408dd25b95b25fb335e91c347
+AACR-Stage2.1-curated-first-wave.zip	README_STAGE2_1.md	3179	a35fb0bc	identical	3179	191a4e0c8b4a88f1910058d9a8bbd11a2e43a208f6eb2637e193a9bd9bff6660
+AACR-Stage3-curated-download-ingestion.zip	integration/staging/build_stage3_download_manifest.py	9181	9390fe04	identical	9181	671f5bf76c32450b604e23713a9b707b10872f1029e468898300b1b9d59bd93c
+AACR-Stage3-curated-download-ingestion.zip	integration/ingest/profile_downloaded_files.py	3432	2504150e	identical	3432	f72788e20f01c10cb611b49e7b23de536f9b5f782d2fb15e29910e2ace563dbc
+AACR-Stage3-curated-download-ingestion.zip	integration/tests/test_stage3_manifest.py	895	e874d62d	identical	895	fee1b99e6b41fb2e9a0f4198cc8bf011f9019d39b8314540bc0afa66c5e56c26
+AACR-Stage3-curated-download-ingestion.zip	integration/download/download_selected_pride_files.py	6419	0a7e5803	identical	6419	2aa263eb1a011e62824ae1fca8d754079154eefa8a45bdd58af0283e2bcc2667
+AACR-Stage3-curated-download-ingestion.zip	config/ACCESSION_DESIGN_MAP_STAGE3.md	1832	7d150b4b	identical	1832	cbb8d2eb4fe2852de0a37138d7eafd4172c156040af4c2b845b6240b57cca5d6
+AACR-Stage3-curated-download-ingestion.zip	README_STAGE3.md	2509	0f7e7b1b	identical	2509	478b62826b3db6bde1b114f053069316d4856dff14b32ca8bc7905e4af073af8
+AACR-Stage3-curated-download-ingestion.zip	APPLY_STAGE3.txt	393	5f0901cd	identical	393	530d03fa22f7e938d21f2c75ed67873b6adaa82f5d25d215e437542013625e42
+AACR-Stage4-adapter-schema-ingestion.zip	integration/ingest/build_adapter_blueprint.py	6044	1b1d866d	identical	6044	b838a6f232ef0851d0b86b104f1d64d83bf3452ae471cf26fec0771d6a37f536
+AACR-Stage4-adapter-schema-ingestion.zip	integration/ingest/profile_diagnostics.py	1631	6dddb9bd	identical	1631	091357d89c61673f4bac99d4b7c5817a9459ea704d022999072a3ab3f91d10f2
+AACR-Stage4-adapter-schema-ingestion.zip	integration/ingest/normalize_table.py	8477	a50ed3df	identical	8477	11e221dd885f5a55d1252932adbdb5024d702ff27b59d85556088e25c276789e
+AACR-Stage4-adapter-schema-ingestion.zip	integration/tests/test_stage4_adapters.py	2335	ac815c39	identical	2335	cc93240b6e908524c945aa4125fc43771acf2ff8ba86a4ccb9cf9e1ba8f0112e
+AACR-Stage4-adapter-schema-ingestion.zip	config/adapters/README.md	1926	0409a5c7	identical	1926	550b564c155bb0a3a0055291164181d0a7566db0a612c8874959a8c75e719adb
+AACR-Stage4-adapter-schema-ingestion.zip	README_STAGE4.md	3634	4d8cb29d	identical	3634	8cc2b86c79cb187c36b95bc8e55d3c9122377245363ecc4ea61b71ba8e979943
+AACR-Stage4-adapter-schema-ingestion.zip	APPLY_STAGE4.txt	314	91d86820	identical	314	854a01d5643b04d09fd5f873b4c1ca480bfd475b22df00696c410a2bfa4b2e37
+AACR-Stage4.1-PXD066995-Pivot-Parser.zip	integration/ingest/parse_directdia_pivots.py	11420	f69d6187	identical	11420	c1f4864a163c6ef7078f97c43117cb6033601d1ceb156a65c784a2d81798abce
+AACR-Stage4.1-PXD066995-Pivot-Parser.zip	integration/tests/test_directdia_pivot_parser.py	1904	7e7ff6ec	identical	1904	b370fb59f2b17ffc1efedaa5a67124bab2caffe2202d1467d99c196ea43c0100
+AACR-Stage4.1-PXD066995-Pivot-Parser.zip	README_STAGE4_1.md	2489	a3e0a4b2	identical	2489	b95104e959e2813abd2b3f3612f140571b210b013d2d0d19ac5957eb1f533455
+AACR-Stage5-PXD066995-sample-resolved.zip	integration/ingest/build_pxd066995_long.py	14960	5929d05c	identical	14960	e49f9a37ec02a1d1fe46c1ef03596f225e79845e026c13206bcbf142569142bc
+AACR-Stage5-PXD066995-sample-resolved.zip	integration/ingest/__pycache__/build_pxd066995_long.cpython-313.pyc	21969	49b72f75	absent		
+AACR-Stage5-PXD066995-sample-resolved.zip	integration/tests/__pycache__/test_pxd066995_stage5.cpython-313-pytest-9.0.2.pyc	18844	be5c0128	absent		
+AACR-Stage5-PXD066995-sample-resolved.zip	integration/tests/test_pxd066995_stage5.py	4674	e0babb22	identical	4674	694743d1b8f9e1c6d4adcd237be95964a72affb665c18148b278bc323588a085
+AACR-Stage5-PXD066995-sample-resolved.zip	integration/analysis/summarize_pxd066995.py	7197	af6283d2	identical	7197	3151a0d7f3bd89acd8b785d6989f899f1ed43c385294dd3ad70c0103d8888061
+AACR-Stage5-PXD066995-sample-resolved.zip	integration/analysis/__pycache__/summarize_pxd066995.cpython-313.pyc	11561	87f54420	absent		
+AACR-Stage5-PXD066995-sample-resolved.zip	APPLY_STAGE5.txt	549	f14df1f1	identical	549	dda59b883c7497ae6011357e47187a2663e5707577d51a5a4271b92201ca18cf
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/README.md	302	2ef77971	identical	302	73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/v/cache/nodeids	444	f72bb45f	identical	444	41d5f9d4de3de7154dbbe81189ddb7873262ce8bb587168c78b744b4889d5582
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/v/cache/lastfailed	2	a3a6bf43	identical	2	44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/.gitignore	37	b23dede7	identical	37	3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd
+AACR-Stage5-PXD066995-sample-resolved.zip	.pytest_cache/CACHEDIR.TAG	191	6dc4ec48	identical	191	37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4
+AACR-Stage5-PXD066995-sample-resolved.zip	jobs/run_pxd066995_stage5.ps1	573	ea9dc632	identical	573	0a39b06f5f7a6d5255fdec9679182e65ede0dd027a6571ede707493a755cb91f
+AACR-Stage5-PXD066995-sample-resolved.zip	README_STAGE5.md	3577	7bf823e0	identical	3577	6f006e4dfd2e5795a002e23d7f783771fa57e7fde579f4329cd9cffb5bb48f30
+AACR-Stage6-34-accession-screen.zip	integration/config/stage6_paper_evidence.tsv	4649	721d0e57	identical	4649	dff8d90d8ea182d0e02333d2425beffab3096d37aeb17aae28c7ae5d6b5ea04a
+AACR-Stage6-34-accession-screen.zip	integration/stage6/profile_quant_tables.py	4660	f969c1af	identical	4660	26dec49b06f33fa11a45aae350eb5799e15ca79bf5704906b1684d3e56497b8b
+AACR-Stage6-34-accession-screen.zip	integration/stage6/build_stage6_screen.py	3131	6e657387	identical	3131	428c8f597b4070dd584fb1fa49b62af4a867dbe83a24f84f11519b4ac980c294
+AACR-Stage6-34-accession-screen.zip	integration/stage6/build_stage6_registry.py	4544	f92655f9	identical	4544	a3ed605239c8607dca76002f97f51e3a5937d7fe3ef3a9ecb33de117e34739ac
+AACR-Stage6-34-accession-screen.zip	jobs/run_stage6_screen.ps1	313	e436fb37	identical	313	492d667b056e2a7b98baff2d227e58d14b1a5164e963c19468ed57d4a1782f8f
+AACR-Stage6-34-accession-screen.zip	README_STAGE6.md	5555	368d1443	identical	5555	ad1ac76d79930678636c3ceba78af4f054e14b0857184c0bc9eb8369b53b0db5
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	README_STAGE7.md	5863	54dea40b	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	SHA256SUMS.txt	3346	3cd6b72a	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	STAGE7_PACKAGE_MANIFEST.txt	474	0c04432e	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/config/combination_hypotheses.tsv	3119	9d4ac833	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/run_stage7_integration.py	16352	a3fb4766	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/templates/accession_adapter_contract.tsv	898	b3c78ea3	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	integration/stage7/templates/transcript_peptide_join_template.tsv	395	fb5084c1	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	jobs/run_full_aacr_buildout.ps1	1134	1dec0653	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	jobs/run_stage7_integration.ps1	2433	20646693	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/34_vs_37_accession_reconciliation.tsv	6997	b12705a9	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/BUILDOUT_ROADMAP.md	6796	40fc2bec	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_all_accession_differential_elution.tsv	329637	a0e974d0	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_all_sample_qc.tsv	1280	fbe42e74	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_cross_accession_peptide_direction.tsv	52674	912a46b2	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/ERAP1_peptide_source_proteome_link.tsv	260570	47f16e2f	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_ERAP1_KO_vs_WT_DMSO_differential.tsv	98738	f68d3219	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_WT_ERAP1i_vs_WT_DMSO_differential.tsv	97799	63cacfcc	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_peptide_biological_sample_matrix.tsv	426913	7ab521b9	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_sample_design_resolved.tsv	2289	46b2053f	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054491_sample_qc.tsv	695	c1555837	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_ERAP1_KO_vs_WT_DMSO_differential.tsv	68459	8dfea87d	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_WT_ERAP1i_vs_WT_DMSO_differential.tsv	65733	82bf11ae	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_peptide_biological_sample_matrix.tsv	300194	58f058fa	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_sample_design_resolved.tsv	2289	94d4f5f0	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD054494_sample_qc.tsv	691	9cbb7be1	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD060572_gene_source_proteome_effects.tsv	196961	3aa0af18	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/PXD060572_peptide_to_source_gene_map.tsv	4890079	c0c5b2c2	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/STAGE7_FIRST_PASS_FINDINGS.md	5163	678af453	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/STAGE7_RUN_SUMMARY.json	763	3d277280	absent		
+AACR-Stage7-Integration-Overlay-2026-12-29.zip	reports/stage7/accession_buildout_ledger.tsv	12978	744a3679	absent		
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054097/sample_info.xlsx	11749	0669ca2c	identical	11749	3a8450be28af58c9ca1cc8966932c1690a0d4812ae32ea275f451280c5c22687
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054417/Panc1_HLAp_Small_DIA_DIANN_main_Report.tsv	50474466	fb1cbd44	identical	50474466	406b0a023f1a8f321afb5f0857efee5c7d43586acdedd722f531a9fc77903ef7
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054491/Peptide_List_PartI.txt	109337	ea5efd63	identical	109337	ff6e38bbef4ede13238d043072eecc8d290c57da729e03b611a857bf6a4b7abe
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD054494/Peptide_List_PartII.txt	77594	56501f44	identical	77594	03ff88b7add6a5aa4ded75faa0ab7f59de954d09a41aad9952c1cb11237b0b38
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD055207/HT29_Autophagy_IPP_Peptides.csv	3488194	d7d621de	identical	3488194	23524e88983e45a483af109573e06e66fb4a3aa541ce313d93177324ecd98557
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD060572/KEY_30431.xlsx	9509	272075d7	identical	9509	f7af0b011b00cd374ceb603f50a075202f9715f5a91a0c25faedd0fda8b6c2c9
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD060572/Stratikos_30431_181224_report.pg_matrix.tsv	2905918	3d31dd89	identical	2905918	c2d886c602931decd0539cae451c480ebe6ca0463b5354f387cc28f7f3bd7d6c
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD060572/Stratikos_30431_181224_report.pr_matrix.tsv	40750510	614e33de	identical	40750510	a2c4466db31e5980abe7eed8c571e74e329ddc2150014e5b24d4a2855fdfb059
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD060572/Stratikos_30431_181224_report.unique_genes_matrix.tsv	2368775	86c926e2	identical	2368775	1b16f3925dae81e56a891856823a94858f663966a50c4ad19a14418d784a7843
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD061731/db.modifiedPeptide.csv	392665	58d382bf	identical	392665	7061b2cd01f29ad16c612a21cf55ed47234e9538b7f39c9925ccb6640bda6499
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD061731/db.protein-peptides.csv	3513433	067b1318	identical	3513433	49a103e19db8a425d0a7df3aaa8b4872f85b31725b172d1e438357e82b6420ba
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD061731/MS_sample_submission_form_v1.xlsx	57479	e8e05880	identical	57479	9d6237fb2f420f00978f0353c314526adceb5c9ea2a1917e943d18c83d82d058
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD066995/file_sample_matching.csv	1132	44c29d6e	identical	1132	656cca622410b2589a0f931b53e7c546340ce285051fb34365d0bec79c624d81
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-50_no-rep3_ConditionSetup.tsv	737	9b8f964e	identical	737	1df2b647903759794d4edb684327dc2582100cb80d39269263dea28e13cbe31d
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-50_no-rep3_Report_immunopeptidomics_v2_Pivot.xls	6880059	b686740b	identical	6880059	82fb399d536a475c382083e118558c1da6458516958cbb4dc92c6c892a5e29ad
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-65_no-rep3_ConditionSetup.tsv	737	82542d79	identical	737	3d8c545152019d1f7bcdc84aa707b3d455735fd394efdaaf4d1facadfe0b3e74
+AACR_Differential_Screen_Inputs.zip	data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-65_no-rep3_Report_immunopeptidomics_v2_Pivot.xls	3119645	656930c2	identical	3119645	779f3ed8b5fbf768fa59ca2333c8fd33afcdb1dc2d89d1c1d130f89e632bf341
+AACR_Differential_Screen_Inputs.zip	data/manifests/accession_manifest.tsv	23649	f7d5a015	identical	23649	99880a64081215711ded3e3f3093dc66b80aaa043544eddaae812af35211677e
+AACR_Differential_Screen_Inputs.zip	data/manifests/accession_review.tsv	24495	5a00c4e2	identical	24495	0a3a5b1707a633b63fba8bfed08e87144ba6d1b26a4d683225a3b29d8aa6e8d6
+AACR_Differential_Screen_Inputs.zip	integration/fetch_pride_inventory.py	2041	7cb73f86	identical	2041	74b0fe15a8ffcd4fac3462917154a2941011bfd381429cb72a6956e7da1cd7dc
+AACR_Differential_Screen_Inputs.zip	integration/run_workflow.py	21047	d5bd9dd9	identical	21047	174c35feb083f6f25b362e5d20aa8f8856bcdc4260bf71fd754b15b86f6f1200
+AACR_Differential_Screen_Inputs.zip	integration/adapters/generic_tsv_adapter.py	1282	d1caf09a	identical	1282	1307a5f0b4af089a34fd8a17e446bf3253995c2b81466bf2ce48cfd3630d6ed0
+AACR_Differential_Screen_Inputs.zip	integration/analysis/factorial_interaction.py	2089	cb27d582	identical	2089	9fcc0cf708fd97946d9c19d8b17b59ff2f1a375f2d776dc7cb5241e71eb827a7
+AACR_Differential_Screen_Inputs.zip	integration/analysis/paired_depth_qc.py	17380	4007ef1a	identical	17380	330ee7e1376782f81ffd3237386b795cf55f38b1b5f505317cca5d04d1d494fe
+AACR_Differential_Screen_Inputs.zip	integration/analysis/summarize_pxd066995.py	7197	af6283d2	identical	7197	3151a0d7f3bd89acd8b785d6989f899f1ed43c385294dd3ad70c0103d8888061
+AACR_Differential_Screen_Inputs.zip	integration/download/download_selected_pride_files.py	6419	0a7e5803	identical	6419	2aa263eb1a011e62824ae1fca8d754079154eefa8a45bdd58af0283e2bcc2667
+AACR_Differential_Screen_Inputs.zip	integration/ingest/build_adapter_blueprint.py	6044	1b1d866d	identical	6044	b838a6f232ef0851d0b86b104f1d64d83bf3452ae471cf26fec0771d6a37f536
+AACR_Differential_Screen_Inputs.zip	integration/ingest/build_pxd066995_long.py	14960	5929d05c	identical	14960	e49f9a37ec02a1d1fe46c1ef03596f225e79845e026c13206bcbf142569142bc
+AACR_Differential_Screen_Inputs.zip	integration/ingest/normalize_table.py	8477	a50ed3df	identical	8477	11e221dd885f5a55d1252932adbdb5024d702ff27b59d85556088e25c276789e
+AACR_Differential_Screen_Inputs.zip	integration/ingest/parse_directdia_pivots.py	11420	f69d6187	identical	11420	c1f4864a163c6ef7078f97c43117cb6033601d1ceb156a65c784a2d81798abce
+AACR_Differential_Screen_Inputs.zip	integration/ingest/profile_diagnostics.py	1631	6dddb9bd	identical	1631	091357d89c61673f4bac99d4b7c5817a9459ea704d022999072a3ab3f91d10f2
+AACR_Differential_Screen_Inputs.zip	integration/ingest/profile_downloaded_files.py	3432	2504150e	identical	3432	f72788e20f01c10cb611b49e7b23de536f9b5f782d2fb15e29910e2ace563dbc
+AACR_Differential_Screen_Inputs.zip	integration/stage6/build_stage6_registry.py	4544	f92655f9	identical	4544	a3ed605239c8607dca76002f97f51e3a5937d7fe3ef3a9ecb33de117e34739ac
+AACR_Differential_Screen_Inputs.zip	integration/stage6/build_stage6_screen.py	3131	6e657387	identical	3131	428c8f597b4070dd584fb1fa49b62af4a867dbe83a24f84f11519b4ac980c294
+AACR_Differential_Screen_Inputs.zip	integration/stage6/profile_quant_tables.py	4660	f969c1af	identical	4660	26dec49b06f33fa11a45aae350eb5799e15ca79bf5704906b1684d3e56497b8b
+AACR_Differential_Screen_Inputs.zip	integration/staging/build_first_wave_shortlist.py	10756	1f04b51d	identical	10756	014b3b1d23ae79a2586aa37a18d61f4afbaf03d89447edbf89bb899ed53f3a3f
+AACR_Differential_Screen_Inputs.zip	integration/staging/build_review_manifests.py	6234	7c749e8f	identical	6234	577cf630641094b7485795fc3ff3defa2c097fea2d3bd3438e254485e9536279
+AACR_Differential_Screen_Inputs.zip	integration/staging/build_stage3_download_manifest.py	9181	9390fe04	identical	9181	671f5bf76c32450b604e23713a9b707b10872f1029e468898300b1b9d59bd93c
+AACR_Differential_Screen_Inputs.zip	integration/staging/download_selected_files.py	3866	bfda53d9	identical	3866	7dbaa806a923f18434427b423c62d2f2baafdb237a6356e0fa0c6e9cf4d8eaa4
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_directdia_pivot_parser.py	1904	7e7ff6ec	identical	1904	b370fb59f2b17ffc1efedaa5a67124bab2caffe2202d1467d99c196ea43c0100
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_first_wave_shortlist.py	1296	f0f3f088	identical	1296	81ca3564f6ad73853b8d88b6722c630c4dc677d29d663e4ba1af549a5130bcfd
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_paired_depth_qc.py	1899	78e9b8dd	identical	1899	fa8793d25fa6d5abc73b94d047adfe753449937cf4c0521466015ff17cdddd90
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_pxd066995_stage5.py	4674	e0babb22	identical	4674	694743d1b8f9e1c6d4adcd237be95964a72affb665c18148b278bc323588a085
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_stage2_staging.py	2602	5e68427f	identical	2602	73338c8fd002cb38318fd3ca4ddcab7f271a4144b33a3349e6d9c1aaf8b8555f
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_stage3_manifest.py	895	e874d62d	identical	895	fee1b99e6b41fb2e9a0f4198cc8bf011f9019d39b8314540bc0afa66c5e56c26
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_stage4_adapters.py	2335	ac815c39	identical	2335	cc93240b6e908524c945aa4125fc43771acf2ff8ba86a4ccb9cf9e1ba8f0112e
+AACR_Differential_Screen_Inputs.zip	integration/tests/test_workflow.py	3028	b56acb2c	identical	3028	724c25ff48c53ef8be604323596eeb5b522b82474268a7501b9e91374b10ac25
+AACR_Differential_Screen_Inputs.zip	jobs/run_local_pilot.ps1	244	8a0607f8	identical	244	38488038afa5193bff82606ae41030446d7de0c62b6954aa3831c1a51da87e9e
+AACR_Differential_Screen_Inputs.zip	jobs/run_pxd066995_stage5.ps1	573	ea9dc632	identical	573	0a39b06f5f7a6d5255fdec9679182e65ede0dd027a6571ede707493a755cb91f
+AACR_Differential_Screen_Inputs.zip	jobs/run_stage6_screen.ps1	313	e436fb37	identical	313	492d667b056e2a7b98baff2d227e58d14b1a5164e963c19468ed57d4a1782f8f
+AACR_Differential_Screen_Inputs.zip	reports/integration/downloaded_file_profiles.tsv	127934	026b1cf0	identical	127934	84c34163b6b862f2f38a58080dfc324bad859ef6180db67caee86baf08b2f6e4
+AACR_Differential_Screen_Inputs.zip	reports/integration/download_audit.tsv	19019	a52eb689	identical	19019	48679b5bfd21b21c441018d7d0be210f5ddbae3813f687a03826bd9e2391d354
+AACR_Differential_Screen_Inputs.zip	reports/integration/FIRST_WAVE_EXPERIMENT_DESIGN.md	2767	ecc59fd0	identical	2767	f5e37bff3f3ba2f42b5768e821732d687e27f38408dd25b95b25fb335e91c347
+AACR_Differential_Screen_Inputs.zip	reports/integration/metadata_inventory_summary.tsv	5224	d28b4ad8	identical	5224	7f8af8b4f3b8f45265b23773fe51468d057bee9fa3034d45f4d934aecd63ff0c
+AACR_Differential_Screen_Inputs.zip	reports/integration/sdrf_design_rows.tsv	1908720	8c359cdb	identical	1908720	a6033a38a68ee7d1b466a16d67b95f2f2a020e10aaaa1c0f3da215acab9ae4a6
+AACR_Differential_Screen_Inputs.zip	reports/integration/stage6/stage6_accession_registry.tsv	29142	c2b7f85e	identical	29142	180568c9f213ace5a1c2eb3e0a0ec915901f060b93c452395b6a35c89b1753c1
+AACR_Differential_Screen_Inputs.zip	reports/integration/stage6/stage6_accession_screen_matrix.tsv	11153	f4d62afd	identical	11153	fe1a61578eeca86b21a70f18be2ce9f1a8cd9b71534c93deb4ce53e783091658
+AACR_Differential_Screen_Inputs.zip	reports/integration/stage6/stage6_table_profiles.tsv	8997	b5b0126e	identical	8997	6da8b8d33ab839e2ee67fa591de6d796f8f492dcababdd6a36bda29e72d276fb
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/data/manifests/accession_review.tsv	24495	5a00c4e2	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/data/manifests/accession_manifest.tsv	23649	f7d5a015	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/fetch_pride_inventory.py	2041	7cb73f86	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/templates/PXD068731_sample_map_template.tsv	1389	2cbad113	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/run_workflow.py	21047	d5bd9dd9	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/README.md	8505	c1d4cb9d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/analysis/factorial_interaction.py	2089	cb27d582	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/analysis/__pycache__/paired_depth_qc.cpython-313.pyc	31197	80f8bd7a	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/analysis/paired_depth_qc.py	17380	4007ef1a	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/__pycache__/run_workflow.cpython-313.pyc	38189	fd68c8ee	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/PAIRED_DEPTH_QC_GUIDE.md	6706	6d061172	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/ANCHOR_PXD085470.md	1100	346e2077	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/test_paired_depth_qc.py	1899	78e9b8dd	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/test_workflow.py	3028	b56acb2c	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/fixtures/demo_unpaired_peptides.tsv	514	0e019744	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/fixtures/demo_paired_peptides.tsv	1469	617796e2	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/__pycache__/test_workflow.cpython-313-pytest-9.0.2.pyc	13048	00a83d0d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/__pycache__/test_paired_depth_qc.cpython-313-pytest-9.0.2.pyc	8645	d43b792e	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/CHANGELOG_PAIRED_QC_V2.md	1693	2b1706dc	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/adapters/README.md	877	d0212a21	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/adapters/generic_tsv_adapter.py	1282	d1caf09a	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/requirements.txt	102	eb47536b	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/config/accession_roles.yaml	527	0d2b0db8	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/config/pathways.gmt	1015	b4505a25	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.gitattributes	8	88d5a3b9	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_METHOD.md	9356	1f49e7e9	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_AGENT_RUNBOOK.md	12043	0095dc89	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/paired_screen_shortlist.tsv	23684	25a1365f	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_figure_data.xlsx	20208	ad40b1ae	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_abstract_2027.md	6112	8e562dba	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/integration/STATISTICAL_PLAN.md	4575	75c6ba50	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/integration/EXECUTION_PLAN.md	3228	f53dbd40	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_poster_2027.pptx	44241	eb075a4d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PRESPEC_TAPBP_2026-12-27.md	4239	c03517a6	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/CROSS_DATASET_ERAP1_SUMO_WORKFLOW.md	5210	6e4a3493	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_AGENT_WORKFLOW_REFERENCE.md	11718	27d2e8d1	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/paired_screen/screen.tsv	23649	f7d5a015	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/NEXT_STEPS_ERAP_AXIS_2026-12-25.md	8039	03b4ce84	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_WORKFLOW_REFERENCE.md	9037	1f44df41	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pathway_groups.py	7804	79530313	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_binders.py	5817	0420ef03	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/make_netmhcpan_input.py	1843	14f597c8	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/arm_medians.py	2466	e6336b09	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_taz_erap_axis.py	8455	1130ca82	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pathway_termini.py	4731	e652d966	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/run_netmhcpan.sh	4517	4652d03f	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/analyze_pxd085470.py	5978	c909754d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_tcr_face.py	3390	3a11d767	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_termini.py	6637	0d138dc3	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/compare_netmhcpan.py	9726	f3ae0529	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/pool_erap_rank.py	4471	ffcd5d4a	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/bridge_pxd085470_bt245.py	5663	02b03bb0	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_erap_epitope_quality.py	3477	62261db9	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/run_mhcflurry.py	2667	de5b9009	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_allelesens.py	3387	d7fb2555	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/audit_pxd085470_depth.py	5823	fcbb55ca	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_pxd056426_table.py	2611	fca7adb5	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/screen_paired.py	26061	c98e89fd	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_length.py	7493	28cb345f	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_poster_pptx.py	33564	e23f9812	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_pxd085470_table.py	7572	99c1d378	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/pxd.py	4470	4c6a8fa0	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/README_INTEGRATION.md	4640	c5168d06	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.pytest_cache/CACHEDIR.TAG	191	6dc4ec48	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.pytest_cache/README.md	302	2ef77971	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.pytest_cache/v/cache/nodeids	807	7e09b169	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.pytest_cache/.gitignore	37	b23dede7	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/run_local_pilot.ps1	244	8a0607f8	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/20_analyze_one_uge.sh	254	bbef05a8	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/run_local_pilot.sh	230	1056f5bb	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/40_factorial_interaction_uge.sh	323	4dc3b7c3	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/00_validate_manifest.sh	91	1a9c1a0c	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/00_setup_crc_env.sh	394	9a0727f0	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/accessions_to_stage.txt	340	200468b9	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/run_demo.sh	356	755c5b9d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/30_cross_study_uge.sh	225	b801cbf2	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/10_ingest_one_uge.sh	324	ff89bb7b	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/05_inventory_array_uge.sh	291	c29f0f64	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd056426_tbl/peptides.tsv	5125958	261c5e3c	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.psms.csv	13090414	8744704d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/peptide_gene_map.tsv	414341	41f800ac	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.peptides.csv	3323966	ccc65893	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.proteins.csv	1058375	db8bfafb	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/geo/GSE324153/GSE324153_ReadsPerGene_TAZ_CTRL_allsamples.txt.gz	728390	c34ad05d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/peptide_obs.tsv	11068120	df9af781	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/mhcflurry.tsv	9440079	048cbba1	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/peptide_meta.tsv	2598802	01c1911d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len09.pep	158070	694a31b7	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len10.pep	64526	d2144059	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len13.pep	12068	eca832ad	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len08.pep	18126	6b6d1fd5	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len12.pep	20241	dfe098c9	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len14.pep	5745	b048427d	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len11.pep	48780	848557f8	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.gitignore	225	bd9de282	absent		
+ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/requirements.txt	61	79a7f7f4	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/data/manifests/accession_review.tsv	24495	5a00c4e2	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/data/manifests/accession_manifest.tsv	23649	f7d5a015	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/fetch_pride_inventory.py	2041	7cb73f86	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/run_workflow.py	17786	f931f9a2	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/README.md	5610	8d6aabdb	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/analysis/factorial_interaction.py	2089	cb27d582	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/ANCHOR_PXD085470.md	1100	346e2077	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/test_workflow.py	1028	7ba3e4ac	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/fixtures/demo_unpaired_peptides.tsv	514	0e019744	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/tests/fixtures/demo_paired_peptides.tsv	1469	617796e2	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/adapters/README.md	877	d0212a21	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/adapters/generic_tsv_adapter.py	1282	d1caf09a	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/requirements.txt	102	eb47536b	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/config/accession_roles.yaml	527	0d2b0db8	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/integration/config/pathways.gmt	1015	b4505a25	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.gitattributes	8	88d5a3b9	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_METHOD.md	9356	1f49e7e9	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_AGENT_RUNBOOK.md	12043	0095dc89	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/paired_screen_shortlist.tsv	23684	25a1365f	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_figure_data.xlsx	20208	ad40b1ae	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_abstract_2027.md	6112	8e562dba	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/integration/STATISTICAL_PLAN.md	4575	75c6ba50	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/integration/EXECUTION_PLAN.md	2368	1b99941f	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_poster_2027.pptx	44241	eb075a4d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PRESPEC_TAPBP_2026-12-27.md	4239	c03517a6	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/CROSS_DATASET_ERAP1_SUMO_WORKFLOW.md	5210	6e4a3493	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_AGENT_WORKFLOW_REFERENCE.md	11718	27d2e8d1	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/paired_screen/screen.tsv	23649	f7d5a015	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/NEXT_STEPS_ERAP_AXIS_2026-12-25.md	8039	03b4ce84	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_WORKFLOW_REFERENCE.md	9037	1f44df41	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pathway_groups.py	7804	79530313	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_binders.py	5817	0420ef03	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/make_netmhcpan_input.py	1843	14f597c8	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/arm_medians.py	2466	e6336b09	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_taz_erap_axis.py	8455	1130ca82	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pathway_termini.py	4731	e652d966	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/run_netmhcpan.sh	4517	4652d03f	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/analyze_pxd085470.py	5978	c909754d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_tcr_face.py	3390	3a11d767	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_termini.py	6637	0d138dc3	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/compare_netmhcpan.py	9726	f3ae0529	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/pool_erap_rank.py	4471	ffcd5d4a	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/bridge_pxd085470_bt245.py	5663	02b03bb0	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_erap_epitope_quality.py	3477	62261db9	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/run_mhcflurry.py	2667	de5b9009	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_allelesens.py	3387	d7fb2555	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/audit_pxd085470_depth.py	5823	fcbb55ca	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_pxd056426_table.py	2611	fca7adb5	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/screen_paired.py	26061	c98e89fd	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_length.py	7493	28cb345f	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_poster_pptx.py	33564	e23f9812	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_pxd085470_table.py	7572	99c1d378	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/pxd.py	4470	4c6a8fa0	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/README_INTEGRATION.md	4640	c5168d06	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/run_local_pilot.ps1	244	8a0607f8	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/20_analyze_one_uge.sh	254	bbef05a8	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/run_local_pilot.sh	230	1056f5bb	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/40_factorial_interaction_uge.sh	323	4dc3b7c3	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/00_validate_manifest.sh	91	1a9c1a0c	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/00_setup_crc_env.sh	394	9a0727f0	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/accessions_to_stage.txt	340	200468b9	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/run_demo.sh	356	755c5b9d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/30_cross_study_uge.sh	225	b801cbf2	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/10_ingest_one_uge.sh	324	ff89bb7b	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/jobs/05_inventory_array_uge.sh	291	c29f0f64	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd056426_tbl/peptides.tsv	5125958	261c5e3c	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.psms.csv	13090414	8744704d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/peptide_gene_map.tsv	414341	41f800ac	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.peptides.csv	3323966	ccc65893	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.proteins.csv	1058375	db8bfafb	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/geo/GSE324153/GSE324153_ReadsPerGene_TAZ_CTRL_allsamples.txt.gz	728390	c34ad05d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/peptide_obs.tsv	11068120	df9af781	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/mhcflurry.tsv	9440079	048cbba1	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/peptide_meta.tsv	2598802	01c1911d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len09.pep	158070	694a31b7	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len10.pep	64526	d2144059	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len13.pep	12068	eca832ad	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len08.pep	18126	6b6d1fd5	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len12.pep	20241	dfe098c9	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len14.pep	5745	b048427d	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len11.pep	48780	848557f8	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.gitignore	225	bd9de282	absent		
+ERAP1-AACR-cross-accession-workflow-2027.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/requirements.txt	61	79a7f7f4	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.gitattributes	8	88d5a3b9	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/.gitignore	54	43f7e1ff	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/geo/GSE324153/GSE324153_ReadsPerGene_TAZ_CTRL_allsamples.txt.gz	728390	c34ad05d	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd056426_tbl/peptides.tsv	5125958	261c5e3c	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.peptides.csv	3323966	ccc65893	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.proteins.csv	1058375	db8bfafb	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/db.psms.csv	13090414	8744704d	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd061731_peaks/peptide_gene_map.tsv	414341	41f800ac	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/mhcflurry.tsv	9440079	048cbba1	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len08.pep	18126	6b6d1fd5	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len09.pep	158070	694a31b7	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len10.pep	64526	d2144059	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len11.pep	48780	848557f8	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len12.pep	20241	dfe098c9	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len13.pep	12068	eca832ad	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/netmhcpan_in/len14.pep	5745	b048427d	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/peptide_meta.tsv	2598802	01c1911d	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/cache/pxd085470/peptide_obs.tsv	11068120	df9af781	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/analyze_pxd085470.py	5978	c909754d	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/arm_medians.py	2466	e6336b09	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/audit_pxd085470_depth.py	5823	fcbb55ca	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/bridge_pxd085470_bt245.py	5663	02b03bb0	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_poster_pptx.py	33564	e23f9812	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_pxd056426_table.py	2611	fca7adb5	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/build_pxd085470_table.py	7572	99c1d378	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/compare_netmhcpan.py	9726	f3ae0529	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/make_netmhcpan_input.py	1843	14f597c8	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/pool_erap_rank.py	4471	ffcd5d4a	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/pxd.py	4470	4c6a8fa0	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/run_mhcflurry.py	2667	de5b9009	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/run_netmhcpan.sh	4517	4652d03f	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/screen_paired.py	26061	c98e89fd	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_erap_epitope_quality.py	3477	62261db9	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pathway_groups.py	7804	79530313	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pathway_termini.py	4731	e652d966	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_allelesens.py	3387	d7fb2555	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_binders.py	5817	0420ef03	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_length.py	7493	28cb345f	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_pxd085470_termini.py	6637	0d138dc3	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_taz_erap_axis.py	8455	1130ca82	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/ingest/test_tcr_face.py	3390	3a11d767	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_abstract_2027.md	6112	8e562dba	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_figure_data.xlsx	20208	ad40b1ae	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/AACR_poster_2027.pptx	44241	eb075a4d	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/CROSS_DATASET_ERAP1_SUMO_WORKFLOW.md	5210	6e4a3493	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/NEXT_STEPS_ERAP_AXIS_2026-12-25.md	8039	03b4ce84	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_AGENT_RUNBOOK.md	12043	0095dc89	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_AGENT_WORKFLOW_REFERENCE.md	11718	27d2e8d1	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_METHOD.md	9356	1f49e7e9	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PAIRED_OMICS_WORKFLOW_REFERENCE.md	9037	1f44df41	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/PRESPEC_TAPBP_2026-12-27.md	4239	c03517a6	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/paired_screen/screen.tsv	23649	f7d5a015	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/reports/paired_screen_shortlist.tsv	23684	25a1365f	absent		
+ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip	ERAP1-workflow-erap-pathway-screen-tapbp-prespec/requirements.txt	61	79a7f7f4	absent		

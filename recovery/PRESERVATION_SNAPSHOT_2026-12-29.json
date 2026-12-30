@@ -1,0 +1,1726 @@
+{
+  "checkpoint": "C-1",
+  "generated": "2026-12-29T19:52:51-05:00",
+  "git": {
+    "branch": "handoff-2026-12-29",
+    "head": "434b67bda7806fc064a304fc96f476d694fd039b",
+    "head_subject": "Restore ERAP-vs-NMP workflow, scripts, runtime records, and handoff",
+    "remotes": [
+      "origin\thttps://github.com/jruppe-debug/ERAP-vs-NMP-trial.git (fetch)",
+      "origin\thttps://github.com/jruppe-debug/ERAP-vs-NMP-trial.git (push)"
+    ],
+    "main_head": "434b67bda7806fc064a304fc96f476d694fd039b",
+    "working_tree_clean": false,
+    "dirty_entries": [
+      "?? recovery/preserve_snapshot.py"
+    ]
+  },
+  "platform": {
+    "python": "3.11.9",
+    "implementation": "CPython",
+    "system": "Windows",
+    "release": "10",
+    "machine": "AMD64"
+  },
+  "tracked_files": {
+    "count": 253,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "present": true,
+        "bytes": 8,
+        "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+      },
+      {
+        "path": ".gitignore",
+        "present": true,
+        "bytes": 226,
+        "sha256": "72125e0ac18128ce1058203f40a1f5a8ac815bad6c075a27d279db0a924cbdd1"
+      },
+      {
+        "path": "APPLY.txt",
+        "present": true,
+        "bytes": 297,
+        "sha256": "ad1151e689c5461ee2c11ffc74511363d3f3cbcbc27d890ea8d67f4ca1f238d1"
+      },
+      {
+        "path": "APPLY_STAGE3.txt",
+        "present": true,
+        "bytes": 393,
+        "sha256": "530d03fa22f7e938d21f2c75ed67873b6adaa82f5d25d215e437542013625e42"
+      },
+      {
+        "path": "APPLY_STAGE4.txt",
+        "present": true,
+        "bytes": 314,
+        "sha256": "854a01d5643b04d09fd5f873b4c1ca480bfd475b22df00696c410a2bfa4b2e37"
+      },
+      {
+        "path": "APPLY_STAGE5.txt",
+        "present": true,
+        "bytes": 549,
+        "sha256": "dda59b883c7497ae6011357e47187a2663e5707577d51a5a4271b92201ca18cf"
+      },
+      {
+        "path": "APPLY_THIS_PATCH.txt",
+        "present": true,
+        "bytes": 789,
+        "sha256": "99193c3af5406547e6d8c56f2b250d7c4fba44922441d8dfd045dfcce4f6caec"
+      },
+      {
+        "path": "README_INTEGRATION.md",
+        "present": true,
+        "bytes": 4640,
+        "sha256": "6f089a92559c152f0f033b944f1eed331d54f7f2a4061fb2bcadf3c47d905104"
+      },
+      {
+        "path": "README_STAGE2_1.md",
+        "present": true,
+        "bytes": 3179,
+        "sha256": "191a4e0c8b4a88f1910058d9a8bbd11a2e43a208f6eb2637e193a9bd9bff6660"
+      },
+      {
+        "path": "README_STAGE3.md",
+        "present": true,
+        "bytes": 2509,
+        "sha256": "478b62826b3db6bde1b114f053069316d4856dff14b32ca8bc7905e4af073af8"
+      },
+      {
+        "path": "README_STAGE4.md",
+        "present": true,
+        "bytes": 3634,
+        "sha256": "8cc2b86c79cb187c36b95bc8e55d3c9122377245363ecc4ea61b71ba8e979943"
+      },
+      {
+        "path": "README_STAGE4_1.md",
+        "present": true,
+        "bytes": 2489,
+        "sha256": "b95104e959e2813abd2b3f3612f140571b210b013d2d0d19ac5957eb1f533455"
+      },
+      {
+        "path": "README_STAGE5.md",
+        "present": true,
+        "bytes": 3577,
+        "sha256": "6f006e4dfd2e5795a002e23d7f783771fa57e7fde579f4329cd9cffb5bb48f30"
+      },
+      {
+        "path": "README_STAGE6.md",
+        "present": true,
+        "bytes": 5555,
+        "sha256": "ad1ac76d79930678636c3ceba78af4f054e14b0857184c0bc9eb8369b53b0db5"
+      },
+      {
+        "path": "cache/geo/GSE324153/GSE324153_ReadsPerGene_TAZ_CTRL_allsamples.txt.gz",
+        "present": true,
+        "bytes": 728390,
+        "sha256": "09f05b35be66f2eb0536e50ec1706229225565f539099f5ce7b94977c2ee5186"
+      },
+      {
+        "path": "cache/pxd056426_tbl/peptides.tsv",
+        "present": true,
+        "bytes": 5125958,
+        "sha256": "da8ab164a22389948383ce71a5256c36856bb809a638050789c58bf04d69fe0f"
+      },
+      {
+        "path": "cache/pxd061731_peaks/db.peptides.csv",
+        "present": true,
+        "bytes": 3323966,
+        "sha256": "21834aebf0810b8e3da3dc10cccd4caaf127003f9f2503e4d0cc4576a9e2820d"
+      },
+      {
+        "path": "cache/pxd061731_peaks/db.proteins.csv",
+        "present": true,
+        "bytes": 1058375,
+        "sha256": "be5c188b226226c37a474700ee4287e92b3db881c8a7c64e65fc3e0c082f18f6"
+      },
+      {
+        "path": "cache/pxd061731_peaks/db.psms.csv",
+        "present": true,
+        "bytes": 13090414,
+        "sha256": "a581c93e86a833a42388d32f9062131675fbb65a29bc0da2f5dcaa3ca92f45b1"
+      },
+      {
+        "path": "cache/pxd061731_peaks/peptide_gene_map.tsv",
+        "present": true,
+        "bytes": 414341,
+        "sha256": "076fbf2f95b2526134abff07a40c6fc2d32b6a314ee8b59d36966599432404a5"
+      },
+      {
+        "path": "cache/pxd085470/mhcflurry.tsv",
+        "present": true,
+        "bytes": 9440079,
+        "sha256": "d5915407d7ec353b68f64cda2f0eac0a8a2a64e68c4133873387aeaa004c7a7e"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len08.pep",
+        "present": true,
+        "bytes": 18126,
+        "sha256": "e7edb3076a48f53b3721644a3d3334cf66ac9d9ab3bbc7a3e2e3c2b820a95345"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len09.pep",
+        "present": true,
+        "bytes": 158070,
+        "sha256": "62e2c8238b09a2c79049546bba5b18393dff5bda57d8c1f3370cb03f58374489"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len10.pep",
+        "present": true,
+        "bytes": 64526,
+        "sha256": "822dc4722687011edce87d0edabf4ae665802f3d1a56d6ac06f68dcf8dfe8b7e"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len11.pep",
+        "present": true,
+        "bytes": 48780,
+        "sha256": "8153bbafccf2a3a924977ab155d4ccd9092bd2105cdab96ee9a66f5bafdc732a"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len12.pep",
+        "present": true,
+        "bytes": 20241,
+        "sha256": "d399bbde2096a8d3b197bede7542c5ecdd2040819e757ffe2c42f709aedb0361"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len13.pep",
+        "present": true,
+        "bytes": 12068,
+        "sha256": "978d7226c2817f2cce48c004e0126cb13fa476802b4e8e66b1f9751508426b23"
+      },
+      {
+        "path": "cache/pxd085470/netmhcpan_in/len14.pep",
+        "present": true,
+        "bytes": 5745,
+        "sha256": "791f41bede7964dfca13ddc21156b259faf27fbc93a51168d908097bdb4a5c02"
+      },
+      {
+        "path": "cache/pxd085470/peptide_meta.tsv",
+        "present": true,
+        "bytes": 2598802,
+        "sha256": "ac754bf4ca0a94d06ab3ff320b46ccb8ef53e22f9664641a9a01be4e91f26edc"
+      },
+      {
+        "path": "cache/pxd085470/peptide_obs.tsv",
+        "present": true,
+        "bytes": 11068120,
+        "sha256": "1a49b01d66b27f35e041caf33ea261068c81c69265b9b6058b0c351c10858b61"
+      },
+      {
+        "path": "config/ACCESSION_DESIGN_MAP_STAGE3.md",
+        "present": true,
+        "bytes": 1832,
+        "sha256": "cbb8d2eb4fe2852de0a37138d7eafd4172c156040af4c2b845b6240b57cca5d6"
+      },
+      {
+        "path": "config/adapters/README.md",
+        "present": true,
+        "bytes": 1926,
+        "sha256": "550b564c155bb0a3a0055291164181d0a7566db0a612c8874959a8c75e719adb"
+      },
+      {
+        "path": "data/downloads/PXD054097/sample_info.xlsx",
+        "present": true,
+        "bytes": 11749,
+        "sha256": "3a8450be28af58c9ca1cc8966932c1690a0d4812ae32ea275f451280c5c22687"
+      },
+      {
+        "path": "data/downloads/PXD054417/Panc1_HLAp_Small_DIA_DIANN_main_Report.tsv",
+        "present": true,
+        "bytes": 50474466,
+        "sha256": "406b0a023f1a8f321afb5f0857efee5c7d43586acdedd722f531a9fc77903ef7"
+      },
+      {
+        "path": "data/downloads/PXD054491/Peptide_List_PartI.txt",
+        "present": true,
+        "bytes": 109337,
+        "sha256": "ff6e38bbef4ede13238d043072eecc8d290c57da729e03b611a857bf6a4b7abe"
+      },
+      {
+        "path": "data/downloads/PXD054494/Peptide_List_PartII.txt",
+        "present": true,
+        "bytes": 77594,
+        "sha256": "03ff88b7add6a5aa4ded75faa0ab7f59de954d09a41aad9952c1cb11237b0b38"
+      },
+      {
+        "path": "data/downloads/PXD055207/HT29_Autophagy_IPP_Peptides.csv",
+        "present": true,
+        "bytes": 3488194,
+        "sha256": "23524e88983e45a483af109573e06e66fb4a3aa541ce313d93177324ecd98557"
+      },
+      {
+        "path": "data/downloads/PXD060572/KEY_30431.xlsx",
+        "present": true,
+        "bytes": 9509,
+        "sha256": "f7af0b011b00cd374ceb603f50a075202f9715f5a91a0c25faedd0fda8b6c2c9"
+      },
+      {
+        "path": "data/downloads/PXD060572/Stratikos_30431_181224_report.pg_matrix.tsv",
+        "present": true,
+        "bytes": 2905918,
+        "sha256": "c2d886c602931decd0539cae451c480ebe6ca0463b5354f387cc28f7f3bd7d6c"
+      },
+      {
+        "path": "data/downloads/PXD060572/Stratikos_30431_181224_report.pr_matrix.tsv",
+        "present": true,
+        "bytes": 40750510,
+        "sha256": "a2c4466db31e5980abe7eed8c571e74e329ddc2150014e5b24d4a2855fdfb059"
+      },
+      {
+        "path": "data/downloads/PXD060572/Stratikos_30431_181224_report.unique_genes_matrix.tsv",
+        "present": true,
+        "bytes": 2368775,
+        "sha256": "1b16f3925dae81e56a891856823a94858f663966a50c4ad19a14418d784a7843"
+      },
+      {
+        "path": "data/downloads/PXD061731/MS_sample_submission_form_v1.xlsx",
+        "present": true,
+        "bytes": 57479,
+        "sha256": "9d6237fb2f420f00978f0353c314526adceb5c9ea2a1917e943d18c83d82d058"
+      },
+      {
+        "path": "data/downloads/PXD061731/db.modifiedPeptide.csv",
+        "present": true,
+        "bytes": 392665,
+        "sha256": "7061b2cd01f29ad16c612a21cf55ed47234e9538b7f39c9925ccb6640bda6499"
+      },
+      {
+        "path": "data/downloads/PXD061731/db.protein-peptides.csv",
+        "present": true,
+        "bytes": 3513433,
+        "sha256": "49a103e19db8a425d0a7df3aaa8b4872f85b31725b172d1e438357e82b6420ba"
+      },
+      {
+        "path": "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-50_no-rep3_ConditionSetup.tsv",
+        "present": true,
+        "bytes": 737,
+        "sha256": "1df2b647903759794d4edb684327dc2582100cb80d39269263dea28e13cbe31d"
+      },
+      {
+        "path": "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-50_no-rep3_Report_immunopeptidomics_v2_Pivot.xls",
+        "present": true,
+        "bytes": 6880059,
+        "sha256": "82fb399d536a475c382083e118558c1da6458516958cbb4dc92c6c892a5e29ad"
+      },
+      {
+        "path": "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-65_no-rep3_ConditionSetup.tsv",
+        "present": true,
+        "bytes": 737,
+        "sha256": "3d8c545152019d1f7bcdc84aa707b3d455735fd394efdaaf4d1facadfe0b3e74"
+      },
+      {
+        "path": "data/downloads/PXD066995/H1048_SMG1i_directDIA_CV_-65_no-rep3_Report_immunopeptidomics_v2_Pivot.xls",
+        "present": true,
+        "bytes": 3119645,
+        "sha256": "779f3ed8b5fbf768fa59ca2333c8fd33afcdb1dc2d89d1c1d130f89e632bf341"
+      },
+      {
+        "path": "data/downloads/PXD066995/file_sample_matching.csv",
+        "present": true,
+        "bytes": 1132,
+        "sha256": "656cca622410b2589a0f931b53e7c546340ce285051fb34365d0bec79c624d81"
+      },
+      {
+        "path": "data/manifests/accession_manifest.tsv",
+        "present": true,
+        "bytes": 23649,
+        "sha256": "99880a64081215711ded3e3f3093dc66b80aaa043544eddaae812af35211677e"
+      },
+      {
+        "path": "data/manifests/accession_review.tsv",
+        "present": true,
+        "bytes": 24495,
+        "sha256": "0a3a5b1707a633b63fba8bfed08e87144ba6d1b26a4d683225a3b29d8aa6e8d6"
+      },
+      {
+        "path": "docs/CHAT_LOG_REFERENCES.md",
+        "present": true,
+        "bytes": 423,
+        "sha256": "401abd7367071175065f5ceab745314d43f2600bdb88216527d3483843305f63"
+      },
+      {
+        "path": "docs/HANDOFF_2026-12-29.txt",
+        "present": true,
+        "bytes": 10614,
+        "sha256": "bbf62c9281f386805bf652b09b5b2ed84d2628651963776463900d9ac2a09b16"
+      },
+      {
+        "path": "ingest/analyze_pxd085470.py",
+        "present": true,
+        "bytes": 5978,
+        "sha256": "80ab4ba04a63270e947338ec998586231a5e23c1ab47711dd7cd235245a254e5"
+      },
+      {
+        "path": "ingest/arm_medians.py",
+        "present": true,
+        "bytes": 2466,
+        "sha256": "85f106a95721943d7269434d4420f2b1ec4f83d2b43a5d4b04387883b6abec12"
+      },
+      {
+        "path": "ingest/audit_pxd085470_depth.py",
+        "present": true,
+        "bytes": 5823,
+        "sha256": "5ce32028ea80c6217df5ccbe5d3c2ec289dece0fca26cfe9d92d3602645497b1"
+      },
+      {
+        "path": "ingest/bridge_pxd085470_bt245.py",
+        "present": true,
+        "bytes": 5663,
+        "sha256": "09ab9d910aeba1b4572887efd6c3f5454ccb99d654e388070059f9b6a824c33e"
+      },
+      {
+        "path": "ingest/build_poster_pptx.py",
+        "present": true,
+        "bytes": 33564,
+        "sha256": "869059d7db508a72d6ef2d6fc589d9a9afd4579c712f0ba7fe657104acc6e420"
+      },
+      {
+        "path": "ingest/build_pxd056426_table.py",
+        "present": true,
+        "bytes": 2611,
+        "sha256": "4022848ad12899cb2f61a4d4b288f1689e6d5e93ed32e0ca9de16d197ead019a"
+      },
+      {
+        "path": "ingest/build_pxd085470_table.py",
+        "present": true,
+        "bytes": 7572,
+        "sha256": "afc0774c70d80e4343e154b41a5e749f2de537b6b045b2128d9acfeb4bf172e8"
+      },
+      {
+        "path": "ingest/compare_netmhcpan.py",
+        "present": true,
+        "bytes": 9726,
+        "sha256": "7d76aba2776b963188672e24a06c6eaddf06c8010d16a8f26c8d696e60cecdfe"
+      },
+      {
+        "path": "ingest/make_netmhcpan_input.py",
+        "present": true,
+        "bytes": 1843,
+        "sha256": "41bae309bf4f0e85e92595ef0aef5a28f13c78eeac54039aab5a7d01700b90b8"
+      },
+      {
+        "path": "ingest/pool_erap_rank.py",
+        "present": true,
+        "bytes": 4471,
+        "sha256": "7cce98ec023006c896586b8caeed92c9ac88f8c10d87c9e70ed02a6844a9484e"
+      },
+      {
+        "path": "ingest/pxd.py",
+        "present": true,
+        "bytes": 4470,
+        "sha256": "f3b566c8dc13cb3c1526c19ecac52e60d4205d4444e86b0556fb95525a6695c7"
+      },
+      {
+        "path": "ingest/run_mhcflurry.py",
+        "present": true,
+        "bytes": 2667,
+        "sha256": "84dec844e72be746f20af81e0e50e04650639b6a9b4c19e5f3549c3480a11f43"
+      },
+      {
+        "path": "ingest/run_netmhcpan.sh",
+        "present": true,
+        "bytes": 4517,
+        "sha256": "eee80175dd353ef862708155008842fd3acd91beabcc63a9d3ef3d5ca3c91bcc"
+      },
+      {
+        "path": "ingest/screen_paired.py",
+        "present": true,
+        "bytes": 26061,
+        "sha256": "6a9a02183be9bc14398bee5dcf4c34470a44a16b32bea8607597c3030015adb2"
+      },
+      {
+        "path": "ingest/test_erap_epitope_quality.py",
+        "present": true,
+        "bytes": 3477,
+        "sha256": "015bf0da65a7bb75e169d3b4c97e8536b8979cf9083e224cea884f9347b4cf09"
+      },
+      {
+        "path": "ingest/test_pathway_groups.py",
+        "present": true,
+        "bytes": 7804,
+        "sha256": "9db7bb3825dc67868a577a4722f42c2b9100f410df7e17fdecc3dbf82ff81bba"
+      },
+      {
+        "path": "ingest/test_pathway_termini.py",
+        "present": true,
+        "bytes": 4731,
+        "sha256": "4cee294198e54cbad726c09ea10797d74a12398921dd04364373ca4039710e64"
+      },
+      {
+        "path": "ingest/test_pxd085470_allelesens.py",
+        "present": true,
+        "bytes": 3387,
+        "sha256": "241f5b2b7b1f3a65f36291cf26200f703ebe750cce8eaf2649a0d6ea04e204b0"
+      },
+      {
+        "path": "ingest/test_pxd085470_binders.py",
+        "present": true,
+        "bytes": 5817,
+        "sha256": "5b832852be16a6a268ff6b7f2c7ebd4858ae0dbb62439ba52bb2d067e58d00c5"
+      },
+      {
+        "path": "ingest/test_pxd085470_length.py",
+        "present": true,
+        "bytes": 7493,
+        "sha256": "9548c5b9da2481fe4a78c8368d88dc77d9400528dc1c6ff952e1c65842d6889e"
+      },
+      {
+        "path": "ingest/test_pxd085470_termini.py",
+        "present": true,
+        "bytes": 6637,
+        "sha256": "01fa37937e327a00db873cbd344e10540cd5bd05ad250447e28681d5492d03f7"
+      },
+      {
+        "path": "ingest/test_taz_erap_axis.py",
+        "present": true,
+        "bytes": 8455,
+        "sha256": "27c7b0fe7c08f8d437f84aecf9d02ab2b25f4de89b815002316121a65571cdad"
+      },
+      {
+        "path": "ingest/test_tcr_face.py",
+        "present": true,
+        "bytes": 3390,
+        "sha256": "d3d5adc0c2643c1d523cc0c6a5894bd91f5bf0b02e2b2ddd2173a2b77db5df18"
+      },
+      {
+        "path": "integration/ANCHOR_PXD085470.md",
+        "present": true,
+        "bytes": 1100,
+        "sha256": "950eb831083da8c16f621aa451207f3916dcecfe3165e23ff55561a2ec0d6c3a"
+      },
+      {
+        "path": "integration/README.md",
+        "present": true,
+        "bytes": 5610,
+        "sha256": "76a97952e4009f3e3b1d8ef93efd025b38b64d7b3d4e7020375f183238fc37ad"
+      },
+      {
+        "path": "integration/adapters/README.md",
+        "present": true,
+        "bytes": 877,
+        "sha256": "49f181c520abb6444fe48c00d3eb645c5c3a23bbdd6f83d88eca31fdc17781be"
+      },
+      {
+        "path": "integration/adapters/generic_tsv_adapter.py",
+        "present": true,
+        "bytes": 1282,
+        "sha256": "1307a5f0b4af089a34fd8a17e446bf3253995c2b81466bf2ce48cfd3630d6ed0"
+      },
+      {
+        "path": "integration/analysis/factorial_interaction.py",
+        "present": true,
+        "bytes": 2089,
+        "sha256": "9fcc0cf708fd97946d9c19d8b17b59ff2f1a375f2d776dc7cb5241e71eb827a7"
+      },
+      {
+        "path": "integration/analysis/paired_depth_qc.py",
+        "present": true,
+        "bytes": 17380,
+        "sha256": "330ee7e1376782f81ffd3237386b795cf55f38b1b5f505317cca5d04d1d494fe"
+      },
+      {
+        "path": "integration/analysis/summarize_pxd066995.py",
+        "present": true,
+        "bytes": 7197,
+        "sha256": "3151a0d7f3bd89acd8b785d6989f899f1ed43c385294dd3ad70c0103d8888061"
+      },
+      {
+        "path": "integration/config/accession_roles.yaml",
+        "present": true,
+        "bytes": 527,
+        "sha256": "4b8e3c692318dff754740cbe3bf49919acccbe5874c7711b2702b4be986722ca"
+      },
+      {
+        "path": "integration/config/pathways.gmt",
+        "present": true,
+        "bytes": 1015,
+        "sha256": "e1401374f727d4147694c4fc048d3836d6c3e2ad7505dace2fcb1a6bad63f3c6"
+      },
+      {
+        "path": "integration/config/stage6_paper_evidence.tsv",
+        "present": true,
+        "bytes": 4649,
+        "sha256": "dff8d90d8ea182d0e02333d2425beffab3096d37aeb17aae28c7ae5d6b5ea04a"
+      },
+      {
+        "path": "integration/download/download_selected_pride_files.py",
+        "present": true,
+        "bytes": 6419,
+        "sha256": "2aa263eb1a011e62824ae1fca8d754079154eefa8a45bdd58af0283e2bcc2667"
+      },
+      {
+        "path": "integration/fetch_pride_inventory.py",
+        "present": true,
+        "bytes": 2041,
+        "sha256": "74b0fe15a8ffcd4fac3462917154a2941011bfd381429cb72a6956e7da1cd7dc"
+      },
+      {
+        "path": "integration/ingest/build_adapter_blueprint.py",
+        "present": true,
+        "bytes": 6044,
+        "sha256": "b838a6f232ef0851d0b86b104f1d64d83bf3452ae471cf26fec0771d6a37f536"
+      },
+      {
+        "path": "integration/ingest/build_pxd066995_long.py",
+        "present": true,
+        "bytes": 14960,
+        "sha256": "e49f9a37ec02a1d1fe46c1ef03596f225e79845e026c13206bcbf142569142bc"
+      },
+      {
+        "path": "integration/ingest/normalize_table.py",
+        "present": true,
+        "bytes": 8477,
+        "sha256": "11e221dd885f5a55d1252932adbdb5024d702ff27b59d85556088e25c276789e"
+      },
+      {
+        "path": "integration/ingest/parse_directdia_pivots.py",
+        "present": true,
+        "bytes": 11420,
+        "sha256": "c1f4864a163c6ef7078f97c43117cb6033601d1ceb156a65c784a2d81798abce"
+      },
+      {
+        "path": "integration/ingest/profile_diagnostics.py",
+        "present": true,
+        "bytes": 1631,
+        "sha256": "091357d89c61673f4bac99d4b7c5817a9459ea704d022999072a3ab3f91d10f2"
+      },
+      {
+        "path": "integration/ingest/profile_downloaded_files.py",
+        "present": true,
+        "bytes": 3432,
+        "sha256": "f72788e20f01c10cb611b49e7b23de536f9b5f782d2fb15e29910e2ace563dbc"
+      },
+      {
+        "path": "integration/requirements.txt",
+        "present": true,
+        "bytes": 102,
+        "sha256": "d95b33f6348322168b61d8222578691dd2724384cff7ff6e5852ced75e375b35"
+      },
+      {
+        "path": "integration/run_workflow.py",
+        "present": true,
+        "bytes": 21047,
+        "sha256": "174c35feb083f6f25b362e5d20aa8f8856bcdc4260bf71fd754b15b86f6f1200"
+      },
+      {
+        "path": "integration/stage6/build_stage6_registry.py",
+        "present": true,
+        "bytes": 4544,
+        "sha256": "a3ed605239c8607dca76002f97f51e3a5937d7fe3ef3a9ecb33de117e34739ac"
+      },
+      {
+        "path": "integration/stage6/build_stage6_screen.py",
+        "present": true,
+        "bytes": 3131,
+        "sha256": "428c8f597b4070dd584fb1fa49b62af4a867dbe83a24f84f11519b4ac980c294"
+      },
+      {
+        "path": "integration/stage6/profile_quant_tables.py",
+        "present": true,
+        "bytes": 4660,
+        "sha256": "26dec49b06f33fa11a45aae350eb5799e15ca79bf5704906b1684d3e56497b8b"
+      },
+      {
+        "path": "integration/staging/README_STAGE2.md",
+        "present": true,
+        "bytes": 5573,
+        "sha256": "280a81868f01ef7787f1f348a6f41307cc9c811730c6a8bd014da2db9e63b31c"
+      },
+      {
+        "path": "integration/staging/build_first_wave_shortlist.py",
+        "present": true,
+        "bytes": 10756,
+        "sha256": "014b3b1d23ae79a2586aa37a18d61f4afbaf03d89447edbf89bb899ed53f3a3f"
+      },
+      {
+        "path": "integration/staging/build_review_manifests.py",
+        "present": true,
+        "bytes": 6234,
+        "sha256": "577cf630641094b7485795fc3ff3defa2c097fea2d3bd3438e254485e9536279"
+      },
+      {
+        "path": "integration/staging/build_stage3_download_manifest.py",
+        "present": true,
+        "bytes": 9181,
+        "sha256": "671f5bf76c32450b604e23713a9b707b10872f1029e468898300b1b9d59bd93c"
+      },
+      {
+        "path": "integration/staging/download_selected_files.py",
+        "present": true,
+        "bytes": 3866,
+        "sha256": "7dbaa806a923f18434427b423c62d2f2baafdb237a6356e0fa0c6e9cf4d8eaa4"
+      },
+      {
+        "path": "integration/tests/fixtures/demo_paired_peptides.tsv",
+        "present": true,
+        "bytes": 1469,
+        "sha256": "a8d278b1d71f6a9e08f4981c0d48b5e9bd948f658ce8a76ad4868391ed451ddf"
+      },
+      {
+        "path": "integration/tests/fixtures/demo_unpaired_peptides.tsv",
+        "present": true,
+        "bytes": 514,
+        "sha256": "6e2df8918d9f271bc91dce72afd46b987e6753af8a6aebc5a90b4e70e507e3e8"
+      },
+      {
+        "path": "integration/tests/test_directdia_pivot_parser.py",
+        "present": true,
+        "bytes": 1904,
+        "sha256": "b370fb59f2b17ffc1efedaa5a67124bab2caffe2202d1467d99c196ea43c0100"
+      },
+      {
+        "path": "integration/tests/test_first_wave_shortlist.py",
+        "present": true,
+        "bytes": 1296,
+        "sha256": "81ca3564f6ad73853b8d88b6722c630c4dc677d29d663e4ba1af549a5130bcfd"
+      },
+      {
+        "path": "integration/tests/test_paired_depth_qc.py",
+        "present": true,
+        "bytes": 1899,
+        "sha256": "fa8793d25fa6d5abc73b94d047adfe753449937cf4c0521466015ff17cdddd90"
+      },
+      {
+        "path": "integration/tests/test_pxd066995_stage5.py",
+        "present": true,
+        "bytes": 4674,
+        "sha256": "694743d1b8f9e1c6d4adcd237be95964a72affb665c18148b278bc323588a085"
+      },
+      {
+        "path": "integration/tests/test_stage2_staging.py",
+        "present": true,
+        "bytes": 2602,
+        "sha256": "73338c8fd002cb38318fd3ca4ddcab7f271a4144b33a3349e6d9c1aaf8b8555f"
+      },
+      {
+        "path": "integration/tests/test_stage3_manifest.py",
+        "present": true,
+        "bytes": 895,
+        "sha256": "fee1b99e6b41fb2e9a0f4198cc8bf011f9019d39b8314540bc0afa66c5e56c26"
+      },
+      {
+        "path": "integration/tests/test_stage4_adapters.py",
+        "present": true,
+        "bytes": 2335,
+        "sha256": "cc93240b6e908524c945aa4125fc43771acf2ff8ba86a4ccb9cf9e1ba8f0112e"
+      },
+      {
+        "path": "integration/tests/test_workflow.py",
+        "present": true,
+        "bytes": 3028,
+        "sha256": "724c25ff48c53ef8be604323596eeb5b522b82474268a7501b9e91374b10ac25"
+      },
+      {
+        "path": "jobs/00_setup_crc_env.sh",
+        "present": true,
+        "bytes": 394,
+        "sha256": "05ac0c99a5017e307a996e03a50bf0be139f25e0eb418170b57e1c14067d58c7"
+      },
+      {
+        "path": "jobs/00_validate_manifest.sh",
+        "present": true,
+        "bytes": 91,
+        "sha256": "47bfc47caadb8494977f2d80fecaea68e0ffd32acd1c3f7b43f5b9535d11677d"
+      },
+      {
+        "path": "jobs/05_inventory_array_uge.sh",
+        "present": true,
+        "bytes": 291,
+        "sha256": "597f5523a03e5ea00bf7140880036d53419f39051e3b4b7b5b49d219177f5a4d"
+      },
+      {
+        "path": "jobs/10_ingest_one_uge.sh",
+        "present": true,
+        "bytes": 324,
+        "sha256": "b2081cf48c2c4dee2fea7ba4fad61fc49a5f86004b87f3688ae3d4517679efc2"
+      },
+      {
+        "path": "jobs/20_analyze_one_uge.sh",
+        "present": true,
+        "bytes": 254,
+        "sha256": "e6640b5d746a5be69b9bbc50c035aca55cc5d7b7571d7f1e2c23020e86e13c4f"
+      },
+      {
+        "path": "jobs/30_cross_study_uge.sh",
+        "present": true,
+        "bytes": 225,
+        "sha256": "982115f7b632773dc631dffc673d730bf453fcf09578dd0e37f069ef42117501"
+      },
+      {
+        "path": "jobs/40_factorial_interaction_uge.sh",
+        "present": true,
+        "bytes": 323,
+        "sha256": "9047a0d3fd0da9700b92941dec90b5d9e97a76edea210e72f7ccd786fda02927"
+      },
+      {
+        "path": "jobs/accessions_to_stage.txt",
+        "present": true,
+        "bytes": 340,
+        "sha256": "8727d2e0f3a2796cad9464572e06da648f594876985776d84f0212ba8f7f5833"
+      },
+      {
+        "path": "jobs/run_demo.sh",
+        "present": true,
+        "bytes": 356,
+        "sha256": "a0e9750c22a63bbd820b77d7d7403407e8acd607bd83ed08670d8890b66a55e0"
+      },
+      {
+        "path": "jobs/run_local_pilot.ps1",
+        "present": true,
+        "bytes": 244,
+        "sha256": "38488038afa5193bff82606ae41030446d7de0c62b6954aa3831c1a51da87e9e"
+      },
+      {
+        "path": "jobs/run_local_pilot.sh",
+        "present": true,
+        "bytes": 230,
+        "sha256": "7df231d90b543cc3be9ba63f9c2e97ceef7b3c067993c57f27bd0b043d046f25"
+      },
+      {
+        "path": "jobs/run_pxd066995_stage5.ps1",
+        "present": true,
+        "bytes": 573,
+        "sha256": "0a39b06f5f7a6d5255fdec9679182e65ede0dd027a6571ede707493a755cb91f"
+      },
+      {
+        "path": "jobs/run_stage6_screen.ps1",
+        "present": true,
+        "bytes": 313,
+        "sha256": "492d667b056e2a7b98baff2d227e58d14b1a5164e963c19468ed57d4a1782f8f"
+      },
+      {
+        "path": "jobs/stage10_step6_mechanistic_integration_v2.py",
+        "present": true,
+        "bytes": 65219,
+        "sha256": "9561c66e64333ba45bd55448188ee0f9830fe4bcde6fc1dd8268981d52c4f300"
+      },
+      {
+        "path": "jobs/stage11_effect_stratification.py",
+        "present": true,
+        "bytes": 51117,
+        "sha256": "efb9294a82b112f3280139837c39cfd2e5ce130ba3d4aac4424ba770382cfb84"
+      },
+      {
+        "path": "jobs/stage12_presentation_checkpoint.py",
+        "present": true,
+        "bytes": 69997,
+        "sha256": "6b93f73ef74404df9ba273c318814afcca2698c1bacfc1dbc1342c9c90ad8688"
+      },
+      {
+        "path": "jobs/stage9_mechanistic_integration.py",
+        "present": true,
+        "bytes": 59598,
+        "sha256": "320e1f0f8286e063422c948ebd17bb85c3d990befd0fb03157b514969b7b1a8d"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage2-search-selection-tools.zip",
+        "present": true,
+        "bytes": 16883,
+        "sha256": "1a2bba6f5f8aa2c461b9524ed22e512dd83f03b307adc0bdc9def8340ba401f6"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage2.1-curated-first-wave.zip",
+        "present": true,
+        "bytes": 9359,
+        "sha256": "1c936f559409b2e625329968fb8b6812a3a730d3c2488c064ee8ca2cef1955bb"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage3-curated-download-ingestion.zip",
+        "present": true,
+        "bytes": 12669,
+        "sha256": "0f40efde1d3252d1695249372ff07ce2efa95b7b26a6310ff9173f0da7d7b45d"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage4-adapter-schema-ingestion.zip",
+        "present": true,
+        "bytes": 12347,
+        "sha256": "ca7f1ddea3d76baa9ca3a95e34a423b6587df0b6460ab4c76735018fc45d4c79"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage4.1-PXD066995-Pivot-Parser.zip",
+        "present": true,
+        "bytes": 7233,
+        "sha256": "360dea1c4eae87fb4402acf497c22053baedbf5418522a36e4f937a38bd31efe"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage5-PXD066995-sample-resolved.zip",
+        "present": true,
+        "bytes": 39781,
+        "sha256": "9c7346089ac0edfe93bb6cb78157b4a83b2442e0edb9d9aea2e5f9f3dcdd3f47"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage6-34-accession-screen.zip",
+        "present": true,
+        "bytes": 11296,
+        "sha256": "01baaaa1a5e499c44842c9e4e531c8c2dc29970db073cb8c66d86ee555792711"
+      },
+      {
+        "path": "recovery/source_zips/AACR-Stage7-Integration-Overlay-2026-12-29.zip",
+        "present": true,
+        "bytes": 2582486,
+        "sha256": "1d538d59dd01d3b3b958fb336662c733cc8b561a866e1aa138d672b11bd679cc"
+      },
+      {
+        "path": "recovery/source_zips/AACR_Differential_Screen_Inputs.zip",
+        "present": true,
+        "bytes": 33467466,
+        "sha256": "09e3e2ead233a216465644bfe4a00d6aeda2b3b47b67845d9a870d135f68ee32"
+      },
+      {
+        "path": "recovery/source_zips/ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip",
+        "present": true,
+        "bytes": 12844860,
+        "sha256": "0e057b56db521338d6c42114d9e947fce3eeaee76e3ca42bf74145fdafcd5fb7"
+      },
+      {
+        "path": "recovery/source_zips/ERAP1-AACR-cross-accession-workflow-2027.zip",
+        "present": true,
+        "bytes": 12785071,
+        "sha256": "19668ce21a4491cfe83b53facb4bade137e22ac2a82672c26622ff504cea3b47"
+      },
+      {
+        "path": "recovery/source_zips/ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip",
+        "present": true,
+        "bytes": 12726884,
+        "sha256": "54cd06ef456e1d22bd8987ef4ff0b19f9005e21fd0ece1b40fc43cc2e810c140"
+      },
+      {
+        "path": "reports/AACR_abstract_2027.md",
+        "present": true,
+        "bytes": 6112,
+        "sha256": "69610fb02851215d9a04eaa96b4e7946964f6b5d0fffbb3c96f612ac91d742e9"
+      },
+      {
+        "path": "reports/AACR_figure_data.xlsx",
+        "present": true,
+        "bytes": 20208,
+        "sha256": "b80a7a267a0dc5cad054b3e4f83e10b11a774dc0da116d42194109645b8db527"
+      },
+      {
+        "path": "reports/AACR_poster_2027.pptx",
+        "present": true,
+        "bytes": 44241,
+        "sha256": "22de6f3da1433096ccce78cd5e35cbccdcdffaa86edd43f4d82920554173cd2a"
+      },
+      {
+        "path": "reports/CROSS_DATASET_ERAP1_SUMO_WORKFLOW.md",
+        "present": true,
+        "bytes": 5210,
+        "sha256": "0d604e8a423a04931421a750d21328a01d3bdb7e5bd46b9da51c4b4d44de5826"
+      },
+      {
+        "path": "reports/NEXT_STEPS_ERAP_AXIS_2026-12-25.md",
+        "present": true,
+        "bytes": 8039,
+        "sha256": "5b69daa6a494d5d02b546e1d7209e400e29d51495f61b3161a22f7ab623e1c0d"
+      },
+      {
+        "path": "reports/PAIRED_OMICS_AGENT_RUNBOOK.md",
+        "present": true,
+        "bytes": 12043,
+        "sha256": "3fa8629f6051fb3d08762e76134e892dc735b37bb19f1da2837d3dec49217453"
+      },
+      {
+        "path": "reports/PAIRED_OMICS_AGENT_WORKFLOW_REFERENCE.md",
+        "present": true,
+        "bytes": 11718,
+        "sha256": "157bc6d97e8be4d9c3ae600c159cac630070e9583370f81da49bc0711016cd45"
+      },
+      {
+        "path": "reports/PAIRED_OMICS_METHOD.md",
+        "present": true,
+        "bytes": 9356,
+        "sha256": "dfda74e0fe7fb1c2bdf3629f0b4426ca4456605230b70659a4104a0de0f65d1b"
+      },
+      {
+        "path": "reports/PAIRED_OMICS_WORKFLOW_REFERENCE.md",
+        "present": true,
+        "bytes": 9037,
+        "sha256": "b0526c7d4e524c770e71ec26da1620cd7c50ce9a4f431c64065c3cbf7be8454d"
+      },
+      {
+        "path": "reports/PRESPEC_TAPBP_2026-12-27.md",
+        "present": true,
+        "bytes": 4239,
+        "sha256": "b263a4a06da53e0fe3b8702c2ff04ed319b08a3a1e7e7cf747e940f603d894eb"
+      },
+      {
+        "path": "reports/integration/ACCESSION_WAVE_PLAN.tsv",
+        "present": true,
+        "bytes": 7219,
+        "sha256": "af00301e91206c12338100698bcca96206d727411a010fc9831930aba868eb43"
+      },
+      {
+        "path": "reports/integration/EXECUTION_PLAN.md",
+        "present": true,
+        "bytes": 2368,
+        "sha256": "836120d361e17d2eebed79129d6fea7d0619f99e31e834265e2187a35889c27a"
+      },
+      {
+        "path": "reports/integration/FIRST_WAVE_EXPERIMENT_DESIGN.md",
+        "present": true,
+        "bytes": 2767,
+        "sha256": "f5e37bff3f3ba2f42b5768e821732d687e27f38408dd25b95b25fb335e91c347"
+      },
+      {
+        "path": "reports/integration/FULL_WORKFLOW_2027.md",
+        "present": true,
+        "bytes": 9151,
+        "sha256": "ec49469f47ec77871b347c39a0cd21fef11a8b596f3b1eb07daf80fbca18b4b4"
+      },
+      {
+        "path": "reports/integration/STATISTICAL_PLAN.md",
+        "present": true,
+        "bytes": 4575,
+        "sha256": "60ffa0eb51c137f827bb6469554ba8ffff4df871aa0f21387638c4bf8072ce82"
+      },
+      {
+        "path": "reports/integration/download_audit.tsv",
+        "present": true,
+        "bytes": 19019,
+        "sha256": "48679b5bfd21b21c441018d7d0be210f5ddbae3813f687a03826bd9e2391d354"
+      },
+      {
+        "path": "reports/integration/downloaded_file_profiles.tsv",
+        "present": true,
+        "bytes": 127934,
+        "sha256": "84c34163b6b862f2f38a58080dfc324bad859ef6180db67caee86baf08b2f6e4"
+      },
+      {
+        "path": "reports/integration/metadata_inventory_summary.tsv",
+        "present": true,
+        "bytes": 5224,
+        "sha256": "7f8af8b4f3b8f45265b23773fe51468d057bee9fa3034d45f4d934aecd63ff0c"
+      },
+      {
+        "path": "reports/integration/sdrf_design_rows.tsv",
+        "present": true,
+        "bytes": 1908720,
+        "sha256": "a6033a38a68ee7d1b466a16d67b95f2f2a020e10aaaa1c0f3da215acab9ae4a6"
+      },
+      {
+        "path": "reports/integration/stage6/stage6_accession_registry.tsv",
+        "present": true,
+        "bytes": 29142,
+        "sha256": "180568c9f213ace5a1c2eb3e0a0ec915901f060b93c452395b6a35c89b1753c1"
+      },
+      {
+        "path": "reports/integration/stage6/stage6_accession_screen_matrix.tsv",
+        "present": true,
+        "bytes": 11153,
+        "sha256": "fe1a61578eeca86b21a70f18be2ce9f1a8cd9b71534c93deb4ce53e783091658"
+      },
+      {
+        "path": "reports/integration/stage6/stage6_table_profiles.tsv",
+        "present": true,
+        "bytes": 8997,
+        "sha256": "6da8b8d33ab839e2ee67fa591de6d796f8f492dcababdd6a36bda29e72d276fb"
+      },
+      {
+        "path": "reports/paired_screen/screen.tsv",
+        "present": true,
+        "bytes": 23649,
+        "sha256": "99880a64081215711ded3e3f3093dc66b80aaa043544eddaae812af35211677e"
+      },
+      {
+        "path": "reports/paired_screen_shortlist.tsv",
+        "present": true,
+        "bytes": 23684,
+        "sha256": "74995c2b5b75c93b7ad9101e4792288aaeca4205060a232e4dd086f574c17fc0"
+      },
+      {
+        "path": "reports/stage10_v2/ERAP1_Spearman_v2.tsv",
+        "present": true,
+        "bytes": 1085,
+        "sha256": "9750895ac0453e652f113016e574eac03ce73b9b79a859912801466e7517ca20"
+      },
+      {
+        "path": "reports/stage10_v2/ERAP1_gene_level_effects_v2.tsv",
+        "present": true,
+        "bytes": 6565,
+        "sha256": "8a7e83f0039b7f1934041fe3220c14caa2df7fa0fd7ece3e36d536eb60938a61"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_all_gene_tests.tsv",
+        "present": true,
+        "bytes": 2828341,
+        "sha256": "5a50046e309c97169458f97cb0480825b298a87b67c0fdcace87ec1a21d28a35"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_all_peptide_tests.tsv",
+        "present": true,
+        "bytes": 5535817,
+        "sha256": "fbec534723bbc58a95bbc6609f2d95338752292aa96d2c734a5580044bb185ec"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus50_ambiguous_gene_mappings.tsv",
+        "present": true,
+        "bytes": 388106,
+        "sha256": "c2b86fcdbc157b599fc05f471797f377bfb3fe0f379fca8271287f4c288a811e"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus50_gene_tests.tsv",
+        "present": true,
+        "bytes": 1742456,
+        "sha256": "f8acaef71f505c8d889e77a5b998d21566dbad3109e431d3e85c264c5d0be38f"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus50_pairing_audit.tsv",
+        "present": true,
+        "bytes": 346,
+        "sha256": "4cbab61566a6e3fdc7fa948b34a34cd1e8aeaea22f518e93ed1065a5ee3d546b"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus50_peptide_tests.tsv",
+        "present": true,
+        "bytes": 3749284,
+        "sha256": "da9067c7067dee8bcb3cd601ead4614ff73cc910443f5cb54a8ac415cf7d4cb5"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus65_ambiguous_gene_mappings.tsv",
+        "present": true,
+        "bytes": 160156,
+        "sha256": "aeed23f1d484fa73a1c5ac626f5a1d7cae3d9fb84ec0afa0e893375007d46a85"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus65_gene_tests.tsv",
+        "present": true,
+        "bytes": 1086690,
+        "sha256": "8b1fa5f32deb5f16680dc91185290f2611b577949715c66eb908e2c93457eea6"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus65_pairing_audit.tsv",
+        "present": true,
+        "bytes": 346,
+        "sha256": "05d3d4df898ff79b352ef97cb86c2d6dea533f9fe682e70602fe7e6c97332876"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_minus65_peptide_tests.tsv",
+        "present": true,
+        "bytes": 1787338,
+        "sha256": "36ced3e9104f54f5cc0603e9a3d21d8c0ecee6cf06d3a630f4505f30e77749b4"
+      },
+      {
+        "path": "reports/stage10_v2/PXD066995_pairing_audit_all.tsv",
+        "present": true,
+        "bytes": 485,
+        "sha256": "b05d27ceb866ded25248f10ee6b6d8650c0fdc34b0ed50b501b606cd307e0fa6"
+      },
+      {
+        "path": "reports/stage10_v2/STAGE10_V2_RUN_SUMMARY.json",
+        "present": true,
+        "bytes": 2438,
+        "sha256": "51ee70172387455fdc2f2b5a0adf6c42d8566ef64f3d15c3e86d3be87619797d"
+      },
+      {
+        "path": "reports/stage10_v2/STEP6_RESEARCHER_BRIEF_v2.md",
+        "present": true,
+        "bytes": 3759,
+        "sha256": "819b2f103727a9a76b6478cdf05a54262e4124b172e50b420e849881d1d34321"
+      },
+      {
+        "path": "reports/stage10_v2/cross_CV_Spearman_directional_agreement.tsv",
+        "present": true,
+        "bytes": 1208,
+        "sha256": "df75a31817ea48ce5bd4e8a79d44fe4b261d60c52eaced9bc413e77bc87a1b6c"
+      },
+      {
+        "path": "reports/stage10_v2/joint_NMD_ERAP1_hypothesis_matrix.tsv",
+        "present": true,
+        "bytes": 1723,
+        "sha256": "f235b52b8b40f2bb2205b7be99f4db71adf124a5746d4aec29bae6020933e82f"
+      },
+      {
+        "path": "reports/stage10_v2/pairing_overrides.tsv",
+        "present": true,
+        "bytes": 1903,
+        "sha256": "9e938549196da2689a9aaa7cb8e0f1f07ccf405756ff192f0bfc122cb640443b"
+      },
+      {
+        "path": "reports/stage10_v2/pathway_ora_FISHER_PROXY_EXPLORATORY.tsv",
+        "present": true,
+        "bytes": 1746,
+        "sha256": "56a6637e6bbde00f4487e97ae4cd1c9de56134d00e3edb9d5542b625e7613b16"
+      },
+      {
+        "path": "reports/stage10_v2/pathway_ora_FISHER_STRICT.tsv",
+        "present": true,
+        "bytes": 4391,
+        "sha256": "2366832732fb0052ffd8bcd8c835aa9ef7d520ecb2e5f8572b59053c04e03cb8"
+      },
+      {
+        "path": "reports/stage10_v2/pathway_preranked_GSEA_STYLE.tsv",
+        "present": true,
+        "bytes": 7539,
+        "sha256": "15b98e425ca9a965b31b2f46d4b0dafd4d32115bd11265b4e7240a87088096ca"
+      },
+      {
+        "path": "reports/stage10_v2/source_protein_universe_TEMPLATE.tsv",
+        "present": true,
+        "bytes": 1229575,
+        "sha256": "a5fdaed90bbde48861e6d95be0739b04752e5df21eba4ac2bbc05bba98403e29"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/34_ACCESSION_CHECKPOINT.tsv",
+        "present": true,
+        "bytes": 4485,
+        "sha256": "fe9c82ab4deab0880d4e98310ca81cffcbe295c793486a54e24074b39186d5b0"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/ERAP1_EFFECTS_WITH_DETECTION_CAVEAT.tsv",
+        "present": true,
+        "bytes": 559894,
+        "sha256": "33c6de4a32bf3ecfbbcfd079bd5d910b03ee869516eee0b3cb86bc70e53e9a8a"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/HLA_TRANSCRIPT_EVIDENCE_AUDIT.tsv",
+        "present": true,
+        "bytes": 247,
+        "sha256": "dac6245e1bdf3d685bd680a37769d9526212b8551079c6f8e0992284929cb10d"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/INITIAL_RESEARCHER_SLIDE_OUTLINE.md",
+        "present": true,
+        "bytes": 2302,
+        "sha256": "40d62e0ea8f6731ed09fb8a3db8c7c4f4cce96a7aae1835715b66c791ec564c9"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/MISSING_EVIDENCE_AND_VALIDATION_GAPS.tsv",
+        "present": true,
+        "bytes": 2838,
+        "sha256": "252d01576cd65e792dade86bac6c410ddc616143fa352bd3a089ccfdbe8a7949"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/NMD_ERAP1_SHARED_GENE_PRESENTATION_LIST.tsv",
+        "present": true,
+        "bytes": 6009,
+        "sha256": "10c691402da48420c36874d2a55c4a016c5ac2b713828c3729da0c43a7877597"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/NMD_ERAP1_SOURCE_GENE_OVERLAP_AUDIT.tsv",
+        "present": true,
+        "bytes": 603851,
+        "sha256": "5a514d02a2ca06b0f338fe3f78ad72e5deb6ee000746958cfd2cca2faf5e4cb7"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PATHWAY_ENRICHMENT_AUDIT.tsv",
+        "present": true,
+        "bytes": 514,
+        "sha256": "e9c55021860ecd077479bfb9ba973f1bc73085d48899047c1f20baf2622c9ee6"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PHASE_COMPLETION_CHECKPOINT.tsv",
+        "present": true,
+        "bytes": 1820,
+        "sha256": "8a489dc9c06bb89e07b24d70a7cbc649a49958b4f0b307420b24db4b7d04ee18"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PRESENTATION_FIGURE_DATA.tsv",
+        "present": true,
+        "bytes": 4114,
+        "sha256": "72ad151a5ef1f4a60cd444d925a9a9214dd735044cbf2ffd4f28e5b1f80007b5"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PXD066995_CANDIDATE_VALIDATION_QUEUE.tsv",
+        "present": true,
+        "bytes": 4295516,
+        "sha256": "37d26389e20deb26ace4d5780da54cd7b2da05a173aed460483242a36463db2e"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PXD066995_minus50_DESIGN_AUDIT.tsv",
+        "present": true,
+        "bytes": 1078,
+        "sha256": "56b9c83305b523be1302be4969cacbd3eb9f778077be94f3cf64b779d6d39db2"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PXD066995_minus50_PEPTIDE_EFFECT_RECONSTRUCTION.tsv",
+        "present": true,
+        "bytes": 4294861,
+        "sha256": "4cac2c748118330b3c009e4fce1cb644b917a63bd4468ea099fb2d52ec73cdcd"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PXD066995_minus65_DESIGN_AUDIT.tsv",
+        "present": true,
+        "bytes": 1078,
+        "sha256": "40a00f3fb3f797564d41ffe4f2d27313c74195389869fdf84239f7cacc2538d1"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/PXD066995_minus65_PEPTIDE_EFFECT_RECONSTRUCTION.tsv",
+        "present": true,
+        "bytes": 2051636,
+        "sha256": "8f781ffa081659c9d064136c9fa8578cd63ff5c3aa9e1c5403b387d7e5fdca31"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/STAGE11_EFFECT_SCORE_CAVEAT_AUDIT.tsv",
+        "present": true,
+        "bytes": 392,
+        "sha256": "d9d6b62dfb754ebff6b1d65a09b43a189a5c5dcb7c0a03760f88551185eb7a0b"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/STAGE12_INPUT_AUDIT.tsv",
+        "present": true,
+        "bytes": 2042,
+        "sha256": "fad7a7c6c4941578205d7bf07d4f56142682afe9581f46df5bc34fe4e59c133a"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/STAGE12_RESEARCH_CHECKPOINT.md",
+        "present": true,
+        "bytes": 5510,
+        "sha256": "940944ddc682b7267e261e91e02dc518804c28545bf07743f345e3d7a832bfeb"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/STAGE12_RUN_SUMMARY.json",
+        "present": true,
+        "bytes": 4171,
+        "sha256": "09b3ad0b0999760e20b600e6daa950b0492e7a035e777e54a8a683b407e17601"
+      },
+      {
+        "path": "reports/stage12_presentation_checkpoint/STATISTICAL_TEST_COVERAGE_AUDIT.tsv",
+        "present": true,
+        "bytes": 3131,
+        "sha256": "b4629a5582b5597ff112e0a63245e6b3d7cecc7625b496f64ea25aa881ca33f9"
+      },
+      {
+        "path": "reports/stage8/ERAP1_differential_source_bridge_audit.tsv",
+        "present": true,
+        "bytes": 435195,
+        "sha256": "8e283f5c438b981fefd4643f9abbce659c109ffabc2baceac9bd1d4b43119c95"
+      },
+      {
+        "path": "reports/stage8/ERAP1_source_bridge_coverage.tsv",
+        "present": true,
+        "bytes": 705,
+        "sha256": "565fbe75d5be27cc783d1b22ecdce7de7f9f02726a242f5917cbe419aa80db29"
+      },
+      {
+        "path": "reports/stage8/MASTER_PROJECT_OUTLINE.md",
+        "present": true,
+        "bytes": 5149,
+        "sha256": "1defa4cd2029ae133978835a5775e737b758db794d097dc180e1df00beb84a96"
+      },
+      {
+        "path": "reports/stage8/NEXT_ACTIONS.md",
+        "present": true,
+        "bytes": 2842,
+        "sha256": "867aec1eea64ade03420b97cc20d7a501258b9384bd102efa903e4adeb4927b2"
+      },
+      {
+        "path": "reports/stage8/STAGE8_RUN_SUMMARY.json",
+        "present": true,
+        "bytes": 1123,
+        "sha256": "281fff67c77655b72dd47fc74a169783a70abe18b8ac6734ea38ea4611359ef4"
+      },
+      {
+        "path": "reports/stage8/common_peptide_schema_contract.tsv",
+        "present": true,
+        "bytes": 3272,
+        "sha256": "ece079a051d5ace9d03e74d9d7a98eaafbc9f414d26c347e2d28c4228feeee6a"
+      },
+      {
+        "path": "reports/stage8/evidence_group_anchor_reconciliation.tsv",
+        "present": true,
+        "bytes": 1247,
+        "sha256": "90855f885450523f326dca2bdb470619aae86bca12cc068e1b20723097a1395a"
+      },
+      {
+        "path": "reports/stage8/local_text_file_inventory.tsv",
+        "present": true,
+        "bytes": 1874,
+        "sha256": "05ddfbd5e11ab5ec5d829446b96ec514879d11aff752f449c1dd1523d9c7c431"
+      },
+      {
+        "path": "reports/stage8/master_accession_registry.tsv",
+        "present": true,
+        "bytes": 9285,
+        "sha256": "58f72f6775ca1c912546cbd5307d5d4d2e2175617c0a6f8517a9860b295026a1"
+      },
+      {
+        "path": "reports/stage8/mechanistic_priority_queue.tsv",
+        "present": true,
+        "bytes": 2457,
+        "sha256": "60781fd405b287096aa317c888b26d30bf6c6f7fa318f1294a1810e36343b959"
+      },
+      {
+        "path": "reports/stage8/peptide_change_decomposition.tsv",
+        "present": true,
+        "bytes": 447888,
+        "sha256": "67efe2585161c2a21ebbd4625dd2db984264782b4284426a9ff2d5ca02bde35c"
+      },
+      {
+        "path": "reports/stage8/phase_status.tsv",
+        "present": true,
+        "bytes": 2659,
+        "sha256": "f603c2f4e3c32a03f7fa7e1f6d929170f2f3bd505a559cfae90dd083fc6b4274"
+      },
+      {
+        "path": "reports/stage9/CONFERENCE_AND_SIDE_PROJECT_GATES.tsv",
+        "present": true,
+        "bytes": 1515,
+        "sha256": "7b72198ee40b1a0d3432db470367aa82d74e903ed5b130c3672d0de7cd606c3e"
+      },
+      {
+        "path": "reports/stage9/ERAP1_KO_annotation_coverage.tsv",
+        "present": true,
+        "bytes": 392,
+        "sha256": "55903a5d5d0b8e5193dcac530e60e6a30195ab55a044b97807e7f3cbb5c0db9a"
+      },
+      {
+        "path": "reports/stage9/ERAP1_KO_sequence_annotation_bridge.tsv",
+        "present": true,
+        "bytes": 265491,
+        "sha256": "b1ba290c9c1a2a9c41d4798a9801277973bffb6ed646ad873601cbff99cded51"
+      },
+      {
+        "path": "reports/stage9/ERAP1_KO_to_PXD060572_gene_link_candidates.tsv",
+        "present": true,
+        "bytes": 156931,
+        "sha256": "289c8d3049045ae0c3bc2006b6d4bc4a12f6918119dd43c1633778c90867d230"
+      },
+      {
+        "path": "reports/stage9/PXD060572_gene_protein_group_map.tsv",
+        "present": true,
+        "bytes": 330267,
+        "sha256": "cfd7df3b8c252d904f0c0868bbfb754ccf77cc83948e00f28a0d5aa3e26dd16c"
+      },
+      {
+        "path": "reports/stage9/PXD060572_protein_abundance_by_sample.tsv",
+        "present": true,
+        "bytes": 11366789,
+        "sha256": "c933ad1db6c38c95cd35e6edeff559e7ef8ff67876c746545b3ac4b2d46f831b"
+      },
+      {
+        "path": "reports/stage9/PXD060572_protein_group_condition_effects_EXPLORATORY.tsv",
+        "present": true,
+        "bytes": 8,
+        "sha256": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      {
+        "path": "reports/stage9/PXD060572_sample_map.tsv",
+        "present": true,
+        "bytes": 1738,
+        "sha256": "aa03558eb9618a008d41d4df56f7eaa6123b5a6f30ec290a450375b30857370b"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus50_peptide_condition_comparisons.tsv",
+        "present": true,
+        "bytes": 4376544,
+        "sha256": "985fb71a22721015432f60afaea95787d8c04648df64fe061943105d93c2a667"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus50_sample_design.tsv",
+        "present": true,
+        "bytes": 907,
+        "sha256": "babc119313a8c1e8bc8c7ed8300e0e887590a32e4e90240a2aa24ffa82a11a1b"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus50_sample_peptide_observations.tsv",
+        "present": true,
+        "bytes": 15931015,
+        "sha256": "06e952a19f98f99a8a1830bd47595bc5bccdbf67a45ec45c29c2986993dfe795"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus50_source_gene_landscape.tsv",
+        "present": true,
+        "bytes": 980279,
+        "sha256": "9458bb7c9dd6d73007e653edce73ae40f05b85d21bfb97920052fd03b0d6df1e"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus65_peptide_condition_comparisons.tsv",
+        "present": true,
+        "bytes": 2082481,
+        "sha256": "4855753310395c3e81d8bd49f04323840ae4972198c55aa73ca50203aaa88eaa"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus65_sample_design.tsv",
+        "present": true,
+        "bytes": 907,
+        "sha256": "8a0fecf81a3e9f7d451186bbd6691a29194378072f1317f75d2d1cc8b4cd6bf9"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus65_sample_peptide_observations.tsv",
+        "present": true,
+        "bytes": 7557178,
+        "sha256": "6a112a89985ce1dfe4c937b8cea0b0deb725066113c50f0af07af09ac11658fa"
+      },
+      {
+        "path": "reports/stage9/PXD066995_minus65_source_gene_landscape.tsv",
+        "present": true,
+        "bytes": 592980,
+        "sha256": "33e2ae0c91b728debb3303f7dc38f1970b0f3b05f100e832eccdee5eb8ffcda2"
+      },
+      {
+        "path": "reports/stage9/RESEARCHER_VALIDATION_BRIEF.md",
+        "present": true,
+        "bytes": 7115,
+        "sha256": "e3faa043f644d700086554f61bd44b5b27c8fbdf7ee70f935095d03d62ca1ae0"
+      },
+      {
+        "path": "reports/stage9/STAGE9_RUN_SUMMARY.json",
+        "present": true,
+        "bytes": 2458,
+        "sha256": "e8d7f58d47f900f1b4395079bcf95bf4c716442c651dec4404c4598671ab26fe"
+      },
+      {
+        "path": "reports/step4_stratification/STEP4_EFFECT_STRATIFICATION_README.md",
+        "present": true,
+        "bytes": 3112,
+        "sha256": "91271d5615d2e9720d0505553a7d51dcaa14d3b19f7ec173b8c9cd18463271be"
+      },
+      {
+        "path": "reports/step4_stratification/STEP4_INPUT_AUDIT.tsv",
+        "present": true,
+        "bytes": 5726,
+        "sha256": "3e1f9b12d76dc0f8d288f1385bb90edd6ef215917046e7e8340288b7d5b4b61d"
+      },
+      {
+        "path": "reports/step4_stratification/STEP4_RUN_SUMMARY.json",
+        "present": true,
+        "bytes": 1825,
+        "sha256": "c2104ce90bc3184b7dd9775c3213a0bb831a0fd962cc8a189446a3588df67078"
+      },
+      {
+        "path": "reports/step4_stratification/effect_group_summary.tsv",
+        "present": true,
+        "bytes": 1694,
+        "sha256": "bd240620886a4cd76cd6d0faf8fdde62ab95229c0e7c76f4eda0b1f7955376a2"
+      },
+      {
+        "path": "reports/step4_stratification/effect_module_summary.tsv",
+        "present": true,
+        "bytes": 995,
+        "sha256": "51ae285af90f98a4d8010ec63de0e45ad5ff7095d8b045ba953290c544705361"
+      },
+      {
+        "path": "reports/step4_stratification/effect_score_method.tsv",
+        "present": true,
+        "bytes": 769,
+        "sha256": "470bbbd224fa526137a7b880f7f8a3ddb16c9ff05def2a72a3ef926dac0a0030"
+      },
+      {
+        "path": "reports/step4_stratification/effect_score_ranked_candidates.tsv",
+        "present": true,
+        "bytes": 720796,
+        "sha256": "bced8bc5f2b0a2f01150ee7d2d4ad9f70fbe7d4ca6e91fc971b50b540e59d3ed"
+      },
+      {
+        "path": "reports/step4_stratification/effect_stratification_all.tsv",
+        "present": true,
+        "bytes": 18010273,
+        "sha256": "1c3ffafd801d67d1fbb47869a81a8939a06d396a6b4fa2a77ea664f484a3e146"
+      },
+      {
+        "path": "reports/step4_stratification/joint_NMD_ERAP1_shared_gene_effect_candidates.tsv",
+        "present": true,
+        "bytes": 307058,
+        "sha256": "9882d13c1e6e523e52674c6ba3bf5ec51fd0e02734aff08a08918c1dcbb00a12"
+      },
+      {
+        "path": "reports/step4_stratification/joint_NMD_ERAP1_shared_source_genes.tsv",
+        "present": true,
+        "bytes": 25974,
+        "sha256": "eb1461133cfe30695767f15cabac26c896460df74d1d8da69bf0df0da241f4cd"
+      },
+      {
+        "path": "requirements.txt",
+        "present": true,
+        "bytes": 61,
+        "sha256": "7d53a954b2fefe57662009e5e6820f3a86d5b11424a80afa1ee8db422c77d927"
+      },
+      {
+        "path": "runtime/ENVIRONMENT_SNAPSHOT_2026-12-29.txt",
+        "present": true,
+        "bytes": 489,
+        "sha256": "5976460bd1dbd4e48a61e8c77a109e39063422b604a8cfddef40eb91dcb5a66b"
+      },
+      {
+        "path": "runtime/README.md",
+        "present": true,
+        "bytes": 420,
+        "sha256": "d7769f232d8a91e17d2c94a1300a09a28e40abe141ae1e2be6631307eb11a869"
+      },
+      {
+        "path": "runtime/requirements-current-session-2026-12-29.txt",
+        "present": true,
+        "bytes": 542,
+        "sha256": "f5695ae9168203e5f721ecd3f13509d99613270a4dd7ac6550e4df54211f9e79"
+      }
+    ]
+  },
+  "working_tree": {
+    "untracked": [
+      "recovery/preserve_snapshot.py"
+    ],
+    "ignored": [
+      ".pytest_cache/",
+      ".venv/"
+    ]
+  },
+  "recovery_archives": [
+    {
+      "archive": "AACR-Stage2-search-selection-tools.zip",
+      "bytes": 16883,
+      "sha256": "1a2bba6f5f8aa2c461b9524ed22e512dd83f03b307adc0bdc9def8340ba401f6",
+      "entries": 12,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage2.1-curated-first-wave.zip",
+      "bytes": 9359,
+      "sha256": "1c936f559409b2e625329968fb8b6812a3a730d3c2488c064ee8ca2cef1955bb",
+      "entries": 10,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage3-curated-download-ingestion.zip",
+      "bytes": 12669,
+      "sha256": "0f40efde1d3252d1695249372ff07ce2efa95b7b26a6310ff9173f0da7d7b45d",
+      "entries": 15,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage4-adapter-schema-ingestion.zip",
+      "bytes": 12347,
+      "sha256": "ca7f1ddea3d76baa9ca3a95e34a423b6587df0b6460ab4c76735018fc45d4c79",
+      "entries": 13,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage4.1-PXD066995-Pivot-Parser.zip",
+      "bytes": 7233,
+      "sha256": "360dea1c4eae87fb4402acf497c22053baedbf5418522a36e4f937a38bd31efe",
+      "entries": 6,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage5-PXD066995-sample-resolved.zip",
+      "bytes": 39781,
+      "sha256": "9c7346089ac0edfe93bb6cb78157b4a83b2442e0edb9d9aea2e5f9f3dcdd3f47",
+      "entries": 26,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage6-34-accession-screen.zip",
+      "bytes": 11296,
+      "sha256": "01baaaa1a5e499c44842c9e4e531c8c2dc29970db073cb8c66d86ee555792711",
+      "entries": 10,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR-Stage7-Integration-Overlay-2026-12-29.zip",
+      "bytes": 2582486,
+      "sha256": "1d538d59dd01d3b3b958fb336662c733cc8b561a866e1aa138d672b11bd679cc",
+      "entries": 30,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "AACR_Differential_Screen_Inputs.zip",
+      "bytes": 33467466,
+      "sha256": "09e3e2ead233a216465644bfe4a00d6aeda2b3b47b67845d9a870d135f68ee32",
+      "entries": 59,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "ERAP1-AACR-cross-accession-workflow-2027-paired-QC-v2.zip",
+      "bytes": 12844860,
+      "sha256": "0e057b56db521338d6c42114d9e947fce3eeaee76e3ca42bf74145fdafcd5fb7",
+      "entries": 127,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "ERAP1-AACR-cross-accession-workflow-2027.zip",
+      "bytes": 12785071,
+      "sha256": "19668ce21a4491cfe83b53facb4bade137e22ac2a82672c26622ff504cea3b47",
+      "entries": 107,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    },
+    {
+      "archive": "ERAP1-workflow-erap-pathway-screen-tapbp-prespec.zip",
+      "bytes": 12726884,
+      "sha256": "54cd06ef456e1d22bd8987ef4ff0b19f9005e21fd0ece1b40fc43cc2e810c140",
+      "entries": 65,
+      "readable": true,
+      "first_bad_entry": null,
+      "error": null
+    }
+  ],
+  "preserve_targets": {
+    "docs/HANDOFF_2026-12-29.txt": {
+      "present": true,
+      "bytes": 10614,
+      "sha256": "bbf62c9281f386805bf652b09b5b2ed84d2628651963776463900d9ac2a09b16"
+    },
+    "docs/CHAT_LOG_REFERENCES.md": {
+      "present": true,
+      "bytes": 423,
+      "sha256": "401abd7367071175065f5ceab745314d43f2600bdb88216527d3483843305f63"
+    },
+    "reports/PRESPEC_TAPBP_2026-12-27.md": {
+      "present": true,
+      "bytes": 4239,
+      "sha256": "b263a4a06da53e0fe3b8702c2ff04ed319b08a3a1e7e7cf747e940f603d894eb"
+    },
+    "reports/integration/STATISTICAL_PLAN.md": {
+      "present": true,
+      "bytes": 4575,
+      "sha256": "60ffa0eb51c137f827bb6469554ba8ffff4df871aa0f21387638c4bf8072ce82"
+    },
+    "reports/integration/EXECUTION_PLAN.md": {
+      "present": true,
+      "bytes": 2368,
+      "sha256": "836120d361e17d2eebed79129d6fea7d0619f99e31e834265e2187a35889c27a"
+    },
+    "reports/integration/FULL_WORKFLOW_2027.md": {
+      "present": true,
+      "bytes": 9151,
+      "sha256": "ec49469f47ec77871b347c39a0cd21fef11a8b596f3b1eb07daf80fbca18b4b4"
+    },
+    "data/manifests/accession_manifest.tsv": {
+      "present": true,
+      "bytes": 23649,
+      "sha256": "99880a64081215711ded3e3f3093dc66b80aaa043544eddaae812af35211677e"
+    },
+    "reports/integration/stage6/stage6_accession_registry.tsv": {
+      "present": true,
+      "bytes": 29142,
+      "sha256": "180568c9f213ace5a1c2eb3e0a0ec915901f060b93c452395b6a35c89b1753c1"
+    },
+    "integration/config/accession_roles.yaml": {
+      "present": true,
+      "bytes": 527,
+      "sha256": "4b8e3c692318dff754740cbe3bf49919acccbe5874c7711b2702b4be986722ca"
+    },
+    "config/ACCESSION_DESIGN_MAP_STAGE3.md": {
+      "present": true,
+      "bytes": 1832,
+      "sha256": "cbb8d2eb4fe2852de0a37138d7eafd4172c156040af4c2b845b6240b57cca5d6"
+    }
+  },
+  "overwrite_audit": {
+    "entries_examined": 370,
+    "absent": 266,
+    "identical": 104,
+    "conflict": 0,
+    "detail_file": "recovery/OVERWRITE_AUDIT.tsv"
+  }
+}
