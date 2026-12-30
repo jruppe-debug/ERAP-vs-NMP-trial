@@ -1,0 +1,7 @@
+sample_id	condition	biological_unit	peptides_detected
+H1048_SMG1i_CV_-65_bio1	treated	H1048_bio1	4898
+H1048_SMG1i_CV_-65_bio2	treated	H1048_bio2	4882
+H1048_SMG1i_CV_-65_bio4	treated	H1048_bio4	4894
+H1048_ctrl_CV_-65_bio1	control	H1048_bio1	4915
+H1048_ctrl_CV_-65_bio2	control	H1048_bio2	4884
+H1048_ctrl_CV_-65_bio4	control	H1048_bio4	4900
