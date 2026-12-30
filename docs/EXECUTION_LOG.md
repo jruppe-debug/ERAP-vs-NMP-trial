@@ -344,3 +344,42 @@ package = false` stanza in `pyproject.toml`, plus the rewrite of
 (`requires-python` spans two minor versions, so numpy, scipy and contourpy each
 resolve twice; a package counts as drifted only if the installed version matches
 none of its forks). Written during C0 and left uncommitted.
+
+## C3 — in progress: what the input survey found
+
+Before writing the phase graph I extracted the real input paths of each stage
+script rather than assuming them. Three inputs that stages 9-12 read are absent
+from the working tree, and absent from all 12 recovery archives:
+
+- `data/processed/PXD066995/sample_resolved/PXD066995_{minus50,minus65}_sample_resolved.tsv`
+  and the matching `_sample_map.tsv` (read by `process_one_nmd_cv`,
+  `jobs/stage9_mechanistic_integration.py:741`).
+- `data/reference/detectable_source_protein_universe.tsv`
+  (`jobs/stage10_step6_mechanistic_integration_v2.py:816`) — the measured
+  source-protein universe the strict ORA depends on. `data/reference/` does not
+  exist.
+- `reports/stage10/pairing_overrides.tsv`
+  (`jobs/stage10_step6_mechanistic_integration_v2.py:366`).
+
+`git ls-files data/processed data/reference` returns nothing, so neither
+directory has ever been committed. The committed Stage 9-12 output tables were
+therefore produced from inputs that are not in this repository.
+
+This widens the reproducibility problem the handoff describes. The known gap was
+the lost Stage 8 generator; in fact Stage 9 onward cannot be re-run from the
+committed tree either. The scripts exist, their inputs do not. Stage 7 is the
+only part of the chain that has been shown to reproduce (C1).
+
+What is present and does satisfy a declared input:
+`data/downloads/PXD060572/Stratikos_30431_181224_report.pg_matrix.tsv` (2.8 MB),
+read at `jobs/stage9_mechanistic_integration.py:443`, plus `KEY_30431.xlsx`.
+
+The phase graph must therefore report stages 9-12 as BLOCKED on named missing
+inputs, not as COMPLETE because their output tables happen to sit in `reports/`.
+Output presence is not evidence of reproducibility. `reports/stage8/phase_status.tsv`
+makes exactly that mistake today with its `some_artifact_present` rows.
+
+The PXD066995 pivot parse (C2) produces
+`data/processed/PXD066995/directdia_pivots/`, which is a different artifact from
+the `sample_resolved/` tables Stage 9 wants. Whether the pivots can be resolved
+to samples is the open question the chat log ends on, and it is C5 adapter work.
