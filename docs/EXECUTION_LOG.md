@@ -521,3 +521,19 @@ writes to a `canonical/` subdirectory. A test now asserts the runner's paths
 are files the adapters actually produce, so the two cannot drift again.
 
 Full suite: 160 passed, 0 failed, 40.3 s.
+
+## PXD054417: an IFN-gamma arm, and the depth artifact in it
+
+The DIA-NN precursor report is now adapted. 18 acquisitions collapse to 3 paired
+units, because the three input amounts are a loading titration of one cell line
+and the replicate column in the SDRF carries a bare integer with no documented
+type. Three units is the ceiling this deposit can support; the exact-McNemar
+floor at n=3 is 0.25, so nothing in it can reach q<0.05.
+
+The differential finds 6899 gained against 353 lost peptides. That is not an
+IFN-gamma result. The treated arm is sampled 2.3x deeper than the control arm
+(6209 against 2651 peptides per sample), and a detection contrast counts
+peptides, so the deeper arm gains them for that reason alone. The ledger now
+computes this ratio for every differential axis and carries it as the axis
+limit. It fires on PXD054417 and stays silent on PXD066995, whose two arms are
+sampled to within 0.1% of each other.

@@ -41,6 +41,7 @@ AXES = (
     ("trimming", "ERAP1", "PXD060572", "source_protein", "sample_map"),
     ("NMD", "SMG1", "PXD066995", "peptide", "differential"),
     ("IFN_chromatin", "IFNG_K27M", "PXD061731", "peptide", "canonical"),
+    ("IFN_gamma", "IFNG", "PXD054417", "peptide", "differential"),
     ("hypoxia_autophagy", "HYPOXIA_x_BAFA1", "PXD055207", "peptide", "factorial"),
 )
 
@@ -116,8 +117,42 @@ def from_differential(accession):
         "paired_test_available": "yes; exact McNemar within culture",
         "n_peptides_or_proteins": peptides,
         "source": ", ".join(str(p.relative_to(REPO)).replace(chr(92), "/") for p in paths),
-        "limit": "",
+        "limit": depth_asymmetry(paths),
     }
+
+
+def depth_asymmetry(paths, threshold=1.5):
+    """Whether one arm was simply sampled deeper than the other.
+
+    A detection contrast counts peptides, so an arm with more peptides
+    detected per sample gains peptides for that reason alone. Where the
+    two arms are not sampled to comparable depth, the gained-versus-lost
+    split is a statement about depth before it is one about treatment,
+    and saying so is the difference between a finding and an artifact.
+    """
+    detected = {"control": [], "treated": []}
+    for path in paths:
+        depth = path.with_name(path.stem + "_sampling_depth.tsv")
+        if not depth.exists():
+            continue
+        for row in _rows(depth):
+            arm = row.get("condition", "")
+            if arm in detected:
+                detected[arm].append(int(row["peptides_detected"]))
+    if not detected["control"] or not detected["treated"]:
+        return ""
+    control = sum(detected["control"]) / len(detected["control"])
+    treated = sum(detected["treated"]) / len(detected["treated"])
+    if min(control, treated) <= 0:
+        return ""
+    ratio = max(control, treated) / min(control, treated)
+    if ratio < threshold:
+        return ""
+    deeper = "treated" if treated > control else "control"
+    return (
+        "the {} arm is sampled {:.1f}x deeper ({:.0f} vs {:.0f} peptides per "
+        "sample); the detection contrast reflects depth before treatment"
+    ).format(deeper, ratio, max(control, treated), min(control, treated))
 
 
 def from_canonical(accession):
