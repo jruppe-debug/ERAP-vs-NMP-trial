@@ -7,8 +7,12 @@ depleted, and counting it as such is how an enrichment appears out of the
 detection limit rather than out of biology.
 
 The curated modules in integration/config/pathways.gmt are small, two to
-nine genes. A two-gene set cannot reach q < 0.05 however it falls, so each
-row carries the smallest p its own size could have produced. A set that
+nine genes. Whether such a set can reach q < 0.05 at all depends on the
+selected fraction as well as its size: a two-gene module landing entirely
+inside a short selected list is callable, while the same module is not when
+half the universe changed, because then the mirror table is equally likely
+and both tails count. So each row carries the smallest p its own size and
+this family's selected fraction could jointly have produced, and a set that
 could not have been called is reported as such and not as a negative.
 """
 
@@ -166,7 +170,7 @@ def main():
         callable_sets = [r for r in fam if r["callable_at_alpha"] == "yes"]
         print("  " + family.ljust(12) + " modules tested: " + str(len(fam))
               + "   q<0.05: " + str(len(hits))
-              + "   sets large enough to be called: "
+              + "   sets that could have been called: "
               + str(len(callable_sets)) + "/" + str(len(fam)))
         for r in sorted(hits, key=lambda x: float(x["fisher_q_bh"])):
             print("    " + r["module"] + "  fold "

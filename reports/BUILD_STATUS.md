@@ -2,34 +2,20 @@
 
 Derived from the working tree and git history by `tools/status_ledger.py`. Every value here is measured, not asserted. Regenerate before trusting it; where this disagrees with `docs/EXECUTION_LOG.md`, this file is correct.
 
-Generated: 2026-12-30T02:52:52Z
+Generated: 2026-12-30T03:03:10Z
 
 ## Git
 
-- branch: `handoff-2026-12-29` at `1fc3406b` — Six scientific stages end to end; the power floor voids the null readings
+- branch: `handoff-2026-12-29` at `7c2edfc9` — Separate sample metadata from measurement tables in the registry; test the pathway floor
 - upstream `origin/handoff-2026-12-29`: pushed: yes
 - `main` at `434b67bd`, `origin/main` at `434b67bd`: unchanged, as required
-- working tree: 20 uncommitted entr(y/ies)
-  - `M data/manifests/CANONICAL_REGISTRY.tsv`
-  - ` M data/manifests/REGISTRY_AUDIT.tsv`
-  - ` M docs/EXECUTION_LOG.md`
-  - ` M integration/figures.py`
-  - ` M integration/registry/reconcile_registry.py`
-  - ` M integration/synthesis.py`
-  - ` M integration/tests/test_registry_reconciliation.py`
+- working tree: 6 uncommitted entr(y/ies)
+  - `M docs/EXECUTION_LOG.md`
+  - ` M integration/pathways.py`
   - ` M reports/figures/FIG1_design_capacity.pdf`
-  - ` M reports/figures/FIG1_design_capacity.png`
-  - ` M reports/synthesis/combination_hypotheses.tsv`
-  - ` M reports/synthesis/perturbation_axis_ledger.tsv`
-  - `?? integration/adapters/progenesis_adapter.py`
-  - `?? integration/factorial.py`
-  - `?? integration/pathways.py`
-  - `?? integration/tests/test_factorial.py`
-  - `?? integration/tests/test_pathways.py`
-  - `?? reports/factorial/`
-  - `?? reports/figures/FIG2_hypoxia_x_autophagy.pdf`
-  - `?? reports/figures/FIG2_hypoxia_x_autophagy.png`
-  - `?? reports/pathways/`
+  - ` M reports/figures/FIG2_hypoxia_x_autophagy.pdf`
+  - `?? integration/run_all.py`
+  - `?? integration/tests/test_run_all.py`
 
 ## Checkpoints
 
@@ -80,8 +66,8 @@ All 6 protected files present and unmodified against HEAD.
 ## Tests
 
 - state: FAILING
-- collected: 159, failing: 3
-- last run: 2026-12-30T02:49:53Z
+- collected: 163, failing: 3
+- last run: 2026-12-30T03:02:57Z
   - `integration/tests/test_pathways.py::test_a_two_gene_module_is_not_callable`
   - `integration/tests/test_registry_reconciliation.py::test_an_accession_can_be_available_and_undetermined`
   - `integration/tests/test_registry_reconciliation.py::test_an_accession_can_be_eligible_with_no_local_quantitative_table`

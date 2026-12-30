@@ -491,3 +491,33 @@ the module size and the selected fraction. `floor_p()` computed this correctly a
 along; my description of it was wrong. The real PXD055207 main-effect families are
 uncallable because most of the measured universe changed, not because the modules are
 small.
+
+## One entry point: integration/run_all.py
+
+`python -m integration.run_all` runs the six scientific stages in order from
+committed inputs. Eleven steps, 48 s end to end, all green:
+
+    1 ingest        PXD066995 DirectDIA, PXD060572 DIA-NN, PXD061731 PEAKS,
+                    PXD055207 Progenesis
+    2 differential  PXD066995 CV-50 and CV-65, kept separate
+    3 statistics    design capacity floor; PXD055207 2x2 factorial
+    4 pathways      curated module over-representation
+    5 synthesis     cross-axis evidence ledger
+    6 figures       FIG1, FIG2
+
+The first version of the runner reported the differential steps as BLOCKED.
+They were not blocked. argparse exits 2 on a missing argument, the runner
+read exit 2 as BLOCKED, and I had given the step no arguments at all. A
+runner defect was therefore printed as a data gap -- the exact collapse the
+contract forbids, in the direction that makes a bug look like a scientific
+limit. The runner now requires the word BLOCKED in the step's own output
+before it will call a step blocked, and `integration/tests/test_run_all.py`
+holds that distinction: a usage error must exit 2 *without* saying BLOCKED,
+a missing input must exit 2 *with* it.
+
+A second defect the same run exposed: the differential arguments pointed at
+`data/processed/PXD066995/PXD066995_*_canonical.tsv`, while the adapter
+writes to a `canonical/` subdirectory. A test now asserts the runner's paths
+are files the adapters actually produce, so the two cannot drift again.
+
+Full suite: 160 passed, 0 failed, 40.3 s.
