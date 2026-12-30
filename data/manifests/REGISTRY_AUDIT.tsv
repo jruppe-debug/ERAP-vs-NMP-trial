@@ -303,3 +303,6 @@ timestamp	accession	field	from	to	derivation
 2026-12-30T01:25:22Z	PXD085470	data_availability	inventory_only	quant_table_local	stage6 local_data_status combined with data/downloads/<accession> contents
 2026-12-30T01:25:22Z	PXD085470	execution_status	BLOCKED	PARTIAL	presence of this accession in Stage 7 differential output and in data/downloads
 2026-12-30T01:25:22Z	PXD085470	blocking_reason	No local data. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD085470	Quantitative table is local; no adapter has run on it.	see module docstring
+2026-12-30T02:45:24Z	PXD054097	data_availability	quant_table_local	metadata_local	stage6 local_data_status combined with data/downloads/<accession> contents
+2026-12-30T02:45:24Z	PXD054097	execution_status	PARTIAL	BLOCKED	presence of this accession in Stage 7 differential output and in data/downloads
+2026-12-30T02:45:24Z	PXD054097	blocking_reason	Quantitative table is local; no adapter has run on it.	Only sample metadata is local; the measurement tables are not. Unblock with: python integration/download/download_selected_pride_files.py --accession PXD054097	see module docstring

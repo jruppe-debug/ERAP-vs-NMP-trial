@@ -14,6 +14,8 @@ from pathlib import Path
 
 import pytest
 
+from integration.registry import reconcile_registry
+
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "integration" / "registry" / "reconcile_registry.py"
 MANIFEST = REPO / "data" / "manifests" / "accession_manifest.tsv"
@@ -101,9 +103,16 @@ def test_a_fully_available_accession_can_still_be_undetermined(registry):
     assert row["evidence_sufficiency"] == "undetermined"
 
 
-def test_an_accession_can_be_available_and_undetermined(registry):
+def test_a_blocked_accession_is_undetermined_not_insufficient(registry):
+    """PXD054097 holds its sample sheet and none of its measurements.
+
+    Its design is a documented pSILAC time course, so the study is not unable
+    to answer the question; the files are simply not here. Availability and
+    eligibility have to disagree for that to be sayable.
+    """
     row = next(r for r in registry if r["accession"] == "PXD054097")
-    assert row["data_availability"] == "quant_table_local"
+    assert row["data_availability"] == "metadata_local"
+    assert row["execution_status"] == "BLOCKED"
     assert row["evidence_sufficiency"] == "undetermined"
 
 
@@ -178,3 +187,44 @@ def test_dry_run_writes_nothing(tmp_path):
     assert proc.returncode == 0
     assert "nothing written" in proc.stdout
     assert REGISTRY.read_bytes() == before
+
+
+def test_a_sample_metadata_workbook_is_not_a_quantitative_table(tmp_path, monkeypatch):
+    """An accession holding only sample_info.xlsx is blocked, not merely un-adapted.
+
+    PXD054097's twenty peptide tables were downloaded on the predecessor machine
+    and are not in this clone. Counting the sample sheet as a measurement table
+    reported it as PARTIAL, which is how a missing download becomes a dataset
+    that nobody got round to analysing.
+    """
+    downloads = tmp_path / "downloads"
+    (downloads / "PXDTEST").mkdir(parents=True)
+    (downloads / "PXDTEST" / "sample_info.xlsx").write_bytes(b"x")
+    monkeypatch.setattr(reconcile_registry, "DOWNLOADS", downloads)
+    monkeypatch.setattr(reconcile_registry, "CACHE", tmp_path / "cache")
+
+    row = {
+        "local_data_status": "downloaded_tabular_candidate",
+        "sample_metadata_candidates": r"data\downloads\PXDTEST\sample_info.xlsx",
+    }
+    availability = reconcile_registry.availability_of("PXDTEST", row)
+    assert availability == "metadata_local"
+
+    status, blocking = reconcile_registry.execution_of("PXDTEST", availability, False)
+    assert status == "BLOCKED"
+    assert "download_selected_pride_files.py --accession PXDTEST" in blocking
+
+
+def test_a_real_measurement_table_is_still_a_quantitative_table(tmp_path, monkeypatch):
+    downloads = tmp_path / "downloads"
+    (downloads / "PXDTEST").mkdir(parents=True)
+    (downloads / "PXDTEST" / "sample_info.xlsx").write_bytes(b"x")
+    (downloads / "PXDTEST" / "report.pr_matrix.tsv").write_text("a", encoding="utf-8")
+    monkeypatch.setattr(reconcile_registry, "DOWNLOADS", downloads)
+    monkeypatch.setattr(reconcile_registry, "CACHE", tmp_path / "cache")
+
+    row = {
+        "local_data_status": "downloaded_quant_candidate",
+        "sample_metadata_candidates": r"data\downloads\PXDTEST\sample_info.xlsx",
+    }
+    assert reconcile_registry.availability_of("PXDTEST", row) == "quant_table_local"

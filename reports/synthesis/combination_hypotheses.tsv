@@ -1,4 +1,7 @@
 hypothesis	axis_a	axis_b	accession_a	accession_b	limiting_axis	limiting_n	statistically_supportable	reason
-IFN_chromatin x NMD	IFN_chromatin	NMD	PXD061731	PXD066995	IFN_chromatin	0	no	the IFN_chromatin axis carries n=0; a paired exact test needs n>=6 to reach p<0.05
-IFN_chromatin x trimming	IFN_chromatin	trimming	PXD061731	PXD060572	IFN_chromatin	0	no	the IFN_chromatin axis carries n=0; a paired exact test needs n>=6 to reach p<0.05
-NMD x trimming	NMD	trimming	PXD066995	PXD060572	NMD	3	no	the NMD axis carries n=3; a paired exact test needs n>=6 to reach p<0.05
+IFN_chromatin x NMD	IFN_chromatin	NMD	PXD061731	PXD066995	IFN_chromatin	0	no	the IFN_chromatin axis (n=0) cannot reach p<0.05; its smallest attainable p is 1, and a paired exact test needs n>=6
+IFN_chromatin x hypoxia_autophagy	IFN_chromatin	hypoxia_autophagy	PXD061731	PXD055207	IFN_chromatin	0	no	the IFN_chromatin axis (n=0) cannot reach p<0.05; its smallest attainable p is 1, and a paired exact test needs n>=6
+IFN_chromatin x trimming	IFN_chromatin	trimming	PXD061731	PXD060572	IFN_chromatin	0	no	the IFN_chromatin axis (n=0) cannot reach p<0.05; its smallest attainable p is 1, and a paired exact test needs n>=6
+NMD x hypoxia_autophagy	NMD	hypoxia_autophagy	PXD066995	PXD055207	NMD	3	no	the NMD axis (n=3) cannot reach p<0.05; its smallest attainable p is 0.25, and a paired exact test needs n>=6
+NMD x trimming	NMD	trimming	PXD066995	PXD060572	NMD	3	no	the NMD axis (n=3) cannot reach p<0.05; its smallest attainable p is 0.25, and a paired exact test needs n>=6
+hypoxia_autophagy x trimming	hypoxia_autophagy	trimming	PXD055207	PXD060572	trimming	4	no	the trimming axis (n=4) cannot reach p<0.05; its smallest attainable p is 0.125, and a paired exact test needs n>=6

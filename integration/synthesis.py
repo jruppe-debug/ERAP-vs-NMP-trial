@@ -41,6 +41,7 @@ AXES = (
     ("trimming", "ERAP1", "PXD060572", "source_protein", "sample_map"),
     ("NMD", "SMG1", "PXD066995", "peptide", "differential"),
     ("IFN_chromatin", "IFNG_K27M", "PXD061731", "peptide", "canonical"),
+    ("hypoxia_autophagy", "HYPOXIA_x_BAFA1", "PXD055207", "peptide", "factorial"),
 )
 
 LEDGER_FIELDS = (
@@ -140,11 +141,46 @@ def from_canonical(accession):
     }
 
 
+def from_factorial(accession):
+    """A 2x2 on a continuous measurement, which the exact-test floor does not bind.
+
+    Every other axis here is a two-arm comparison scored by an exact test on
+    discordant pairs, so its smallest attainable p is 2 / 2**n. A factorial
+    fitted on log2 abundance is bounded by its residual degrees of freedom
+    instead, so this axis reports what it actually attained rather than a
+    floor it does not have.
+    """
+    paths = sorted(REPORTS.glob("factorial/{}*.tsv".format(accession)))
+    if not paths:
+        return None
+    rows = _rows(paths[0])
+    if not rows:
+        return None
+    units = 0
+    for row in rows:
+        units = max(units, sum(int(row["n_" + c.replace("+", "_")])
+                               for c in ("NORM+VEH", "NORM+BAF",
+                                         "HYPO+VEH", "HYPO+BAF")))
+    hits = sum(1 for r in rows if float(r["q_interaction"]) < ALPHA)
+    smallest = min(float(r["p_interaction"]) for r in rows)
+    return {
+        "n_biological_units": units,
+        "unit_definition": "specimen, one per 2x2 cell position; re-injections averaged first",
+        "paired_test_available": "no; crossed factorial, not a paired design",
+        "min_attainable_p": "{:.6g}".format(smallest),
+        "reaches_alpha": "yes" if hits else "no",
+        "n_peptides_or_proteins": len(rows),
+        "source": str(paths[0].relative_to(REPO)).replace(chr(92), "/"),
+        "limit": "replicate type undocumented in the deposit; exploratory",
+    }
+
+
 READERS = {
     "stage7": from_stage7,
     "sample_map": from_sample_map,
     "differential": from_differential,
     "canonical": from_canonical,
+    "factorial": from_factorial,
 }
 
 
@@ -184,8 +220,13 @@ def pairings(ledger):
             a, b = by_axis[left], by_axis[right]
             weaker = a if int(a["n_biological_units"]) <= int(b["n_biological_units"]) else b
             n = int(weaker["n_biological_units"])
-            supportable = n >= units_needed(ALPHA) and "yes" in a["paired_test_available"] \
-                and "yes" in b["paired_test_available"]
+            # Adequacy is whether an axis's own design can reach alpha, not
+            # whether it is paired. A paired exact test needs n >= 6; a
+            # factorial on a continuous measurement is bounded by its
+            # residual degrees of freedom instead, so it is asked the same
+            # question in its own terms.
+            supportable = all(row["reaches_alpha"].startswith("yes")
+                              for row in (a, b))
             out.append({
                 "hypothesis": "{} x {}".format(left, right),
                 "axis_a": left,
@@ -196,9 +237,11 @@ def pairings(ledger):
                 "limiting_n": n,
                 "statistically_supportable": "yes" if supportable else "no",
                 "reason": "" if supportable else
-                          "the {} axis carries n={}; a paired exact test needs "
-                          "n>={} to reach p<{}".format(weaker["axis"], n,
-                                                       units_needed(ALPHA), ALPHA),
+                          "the {} axis (n={}) cannot reach p<{}; its smallest "
+                          "attainable p is {}, and a paired exact test needs "
+                          "n>={}".format(weaker["axis"], n, ALPHA,
+                                         weaker["min_attainable_p"],
+                                         units_needed(ALPHA)),
             })
     return out
 

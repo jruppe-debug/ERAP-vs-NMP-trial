@@ -2,25 +2,34 @@
 
 Derived from the working tree and git history by `tools/status_ledger.py`. Every value here is measured, not asserted. Regenerate before trusting it; where this disagrees with `docs/EXECUTION_LOG.md`, this file is correct.
 
-Generated: 2026-12-30T02:04:18Z
+Generated: 2026-12-30T02:52:52Z
 
 ## Git
 
-- branch: `handoff-2026-12-29` at `102d9138` — Canonical schema, Spectronaut adapter, differential presentation
+- branch: `handoff-2026-12-29` at `1fc3406b` — Six scientific stages end to end; the power floor voids the null readings
 - upstream `origin/handoff-2026-12-29`: pushed: yes
 - `main` at `434b67bd`, `origin/main` at `434b67bd`: unchanged, as required
-- working tree: 11 uncommitted entr(y/ies)
-  - `M docs/EXECUTION_LOG.md`
-  - ` M integration/schema.py`
-  - `?? integration/adapters/diann_matrix_adapter.py`
-  - `?? integration/adapters/peaks_adapter.py`
-  - `?? integration/figures.py`
-  - `?? integration/power.py`
-  - `?? integration/synthesis.py`
-  - `?? integration/tests/test_power_floor.py`
-  - `?? reports/differential/POWER_FLOOR.tsv`
-  - `?? reports/figures/`
-  - `?? reports/synthesis/`
+- working tree: 20 uncommitted entr(y/ies)
+  - `M data/manifests/CANONICAL_REGISTRY.tsv`
+  - ` M data/manifests/REGISTRY_AUDIT.tsv`
+  - ` M docs/EXECUTION_LOG.md`
+  - ` M integration/figures.py`
+  - ` M integration/registry/reconcile_registry.py`
+  - ` M integration/synthesis.py`
+  - ` M integration/tests/test_registry_reconciliation.py`
+  - ` M reports/figures/FIG1_design_capacity.pdf`
+  - ` M reports/figures/FIG1_design_capacity.png`
+  - ` M reports/synthesis/combination_hypotheses.tsv`
+  - ` M reports/synthesis/perturbation_axis_ledger.tsv`
+  - `?? integration/adapters/progenesis_adapter.py`
+  - `?? integration/factorial.py`
+  - `?? integration/pathways.py`
+  - `?? integration/tests/test_factorial.py`
+  - `?? integration/tests/test_pathways.py`
+  - `?? reports/factorial/`
+  - `?? reports/figures/FIG2_hypoxia_x_autophagy.pdf`
+  - `?? reports/figures/FIG2_hypoxia_x_autophagy.png`
+  - `?? reports/pathways/`
 
 ## Checkpoints
 
@@ -71,8 +80,10 @@ All 6 protected files present and unmodified against HEAD.
 ## Tests
 
 - state: FAILING
-- collected: 143, failing: 1
-- last run: 2026-12-30T02:03:55Z
+- collected: 159, failing: 3
+- last run: 2026-12-30T02:49:53Z
+  - `integration/tests/test_pathways.py::test_a_two_gene_module_is_not_callable`
+  - `integration/tests/test_registry_reconciliation.py::test_an_accession_can_be_available_and_undetermined`
   - `integration/tests/test_registry_reconciliation.py::test_an_accession_can_be_eligible_with_no_local_quantitative_table`
 
 ## Report directories
@@ -80,14 +91,16 @@ All 6 protected files present and unmodified against HEAD.
 | Directory | Files | Bytes |
 | --- | ---: | ---: |
 | `reports/differential` | 5 | 777,609 |
-| `reports/figures` | 2 | 169,235 |
+| `reports/factorial` | 1 | 946,062 |
+| `reports/figures` | 4 | 502,147 |
 | `reports/integration` | 13 | 2,139,909 |
 | `reports/paired_screen` | 1 | 23,649 |
+| `reports/pathways` | 1 | 4,444 |
 | `reports/stage10_v2` | 22 | 18,541,297 |
 | `reports/stage12_presentation_checkpoint` | 20 | 11,845,489 |
 | `reports/stage7` | 22 | 6,846,405 |
 | `reports/stage8` | 12 | 913,696 |
 | `reports/stage9` | 18 | 43,654,995 |
 | `reports/step4_stratification` | 10 | 19,078,222 |
-| `reports/synthesis` | 2 | 2,193 |
+| `reports/synthesis` | 2 | 3,204 |
 

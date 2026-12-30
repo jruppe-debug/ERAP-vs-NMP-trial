@@ -2,7 +2,7 @@ checkpoint	checkpoint_status	commit	artifact	present	bytes	modified_utc
 C-1	COMPLETE	97f8093	recovery/preserve_snapshot.py	yes	10561	2026-12-30T01:29:29Z
 C-1	COMPLETE	97f8093	recovery/PRESERVATION_SNAPSHOT_2026-12-29.json	yes	76736	2026-12-30T01:29:39Z
 C-1	COMPLETE	97f8093	recovery/OVERWRITE_AUDIT.tsv	yes	61073	2026-12-30T01:29:39Z
-C-1	COMPLETE	97f8093	docs/EXECUTION_LOG.md	yes	23471	2026-12-30T02:04:17Z
+C-1	COMPLETE	97f8093	docs/EXECUTION_LOG.md	yes	25944	2026-12-30T02:52:52Z
 C0	COMPLETE	4f317ab	runtime/BASELINE_2026-12-29.json	yes	12101	2026-12-30T01:01:52Z
 C0	COMPLETE	4f317ab	pyproject.toml	yes	2728	2026-12-30T01:23:06Z
 C0	COMPLETE	4f317ab	uv.lock	yes	169760	2026-12-30T01:23:36Z
@@ -13,10 +13,10 @@ C1	COMPLETE	a08c6ba	recovery/UNRECOVERED.md	yes	2716	2026-12-30T01:31:54Z
 C1	COMPLETE	a08c6ba	integration/stage7/run_stage7_integration.py	yes	16352	2026-12-30T01:09:04Z
 C1	COMPLETE	a08c6ba	reports/stage7/ERAP1_all_accession_differential_elution.tsv	yes	329637	2026-12-30T01:09:04Z
 C1	COMPLETE	a08c6ba	reports/stage7/ERAP1_peptide_source_proteome_link.tsv	yes	260570	2026-12-30T01:09:04Z
-C2	PARTIAL	d820f43	integration/registry/reconcile_registry.py	yes	17731	2026-12-30T01:25:18Z
-C2	PARTIAL	d820f43	data/manifests/CANONICAL_REGISTRY.tsv	yes	20694	2026-12-30T02:03:30Z
+C2	PARTIAL	d820f43	integration/registry/reconcile_registry.py	yes	18935	2026-12-30T02:45:20Z
+C2	PARTIAL	d820f43	data/manifests/CANONICAL_REGISTRY.tsv	yes	20796	2026-12-30T02:49:45Z
 C2	PARTIAL	d820f43	data/manifests/fetch_log.tsv	no	0	
-C2	PARTIAL	d820f43	integration/tests/test_registry_reconciliation.py	yes	6806	2026-12-30T01:26:55Z
+C2	PARTIAL	d820f43	integration/tests/test_registry_reconciliation.py	yes	9198	2026-12-30T02:48:11Z
 C3	PARTIAL	c0b97f7	integration/pipeline.py	no	0	
 C3	PARTIAL	c0b97f7	reports/PHASE_STATUS.tsv	no	0	
 C3	PARTIAL	c0b97f7	integration/tests/test_pipeline_gates.py	no	0	

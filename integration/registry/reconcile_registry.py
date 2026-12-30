@@ -236,11 +236,31 @@ def assay_class_of(title: str, keywords: str) -> tuple[str, str]:
     return "unknown", "no_match"
 
 
-def availability_of(accession: str, stage6_status: str) -> str:
+def availability_of(accession: str, stage6_row: dict) -> str:
+    """What is on this machine, measurement tables told apart from metadata.
+
+    A sample-information workbook is tabular and holds no measurements. Stage 6
+    already separated the two when it walked the predecessor machine, in its
+    sample_metadata_candidates column, so a local file named there is counted as
+    metadata rather than as a quantitative table. Without that split PXD054097
+    reported quant_table_local on the strength of sample_info.xlsx alone, and an
+    accession blocked on a twenty-file download read as merely un-adapted.
+    """
+    stage6_status = stage6_row.get("local_data_status", "")
     files = local_files(accession)
     if not files:
         return "inventory_only" if stage6_status else "none_local"
-    tabular = [p for p in files if p.suffix.lower() in {".tsv", ".csv", ".txt", ".xls", ".xlsx"}]
+    metadata_names = {
+        entry.replace(chr(92), "/").rsplit("/", 1)[-1].strip().lower()
+        for entry in str(stage6_row.get("sample_metadata_candidates", "")).split(";")
+        if entry.strip()
+    }
+    tabular = [
+        f
+        for f in files
+        if f.suffix.lower() in {".tsv", ".csv", ".txt", ".xls", ".xlsx"}
+        and f.name.lower() not in metadata_names
+    ]
     return "quant_table_local" if tabular else "metadata_local"
 
 
@@ -273,6 +293,13 @@ def execution_of(accession: str, availability: str, in_stage7: bool) -> tuple[st
         return "COMPLETE", ""
     if availability == "quant_table_local":
         return "PARTIAL", "Quantitative table is local; no adapter has run on it."
+    if availability == "metadata_local":
+        return (
+            "BLOCKED",
+            "Only sample metadata is local; the measurement tables are not. Unblock "
+            "with: python integration/download/download_selected_pride_files.py "
+            f"--accession {accession}",
+        )
     return (
         "BLOCKED",
         "No local data. Unblock with: python integration/download/"
@@ -300,7 +327,7 @@ def build() -> pd.DataFrame:
         man = m_by_id.get(accession, {})
         six = s_by_id.get(accession, {})
         group = groups.get(accession, "UNASSIGNED")
-        availability = availability_of(accession, six.get("local_data_status", ""))
+        availability = availability_of(accession, six)
         status, blocking = execution_of(accession, availability, accession in in_stage7)
         sufficiency, basis = ELIGIBILITY.get(
             accession, ("undetermined", "Study design not yet read for this phase.")

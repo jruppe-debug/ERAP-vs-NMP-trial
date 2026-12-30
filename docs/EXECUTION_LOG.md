@@ -449,3 +449,45 @@ Tests: 142 passed, 0 failed.
   The stages here run as named modules; no graph layer was built over them.
 - Stages 9-12 remain unreproducible for the reason recorded above: their
   inputs are absent from the tree and from all 12 archives.
+
+## Registry correction: a sample sheet is not a measurement table
+
+`availability_of()` classified any `.tsv/.csv/.txt/.xls/.xlsx` under an accession's
+download directory as a quantitative table. PXD054097 holds exactly one local file,
+`sample_info.xlsx`, so the committed `CANONICAL_REGISTRY.tsv` read
+`data_availability = quant_table_local`, `execution_status = PARTIAL`,
+`blocking_reason = "Quantitative table is local; no adapter has run on it."`
+That reason was false: no quantitative table is local.
+
+The repository's own Stage 6 walk already separated the two. For PXD054097,
+`quant_or_identification_candidates` is empty and `sample_metadata_candidates` names
+`sample_info.xlsx`, while `raw_or_sequence_files` lists 20
+`*.csv.gz.pep.annotated.csv.gz` peptide tables and 8 FASTA files that were downloaded
+on the predecessor machine. `find data/downloads/PXD054097 -type f | wc -l` returns 1:
+those 20 tables are not in this clone.
+
+`availability_of()` now takes the whole Stage 6 row and excludes files that row names
+as sample metadata, and `execution_of()` gained a `metadata_local` branch. PXD054097
+moves `quant_table_local -> metadata_local` and `PARTIAL -> BLOCKED`, with the unblock
+command in its reason. Three audit rows were appended; no other accession changed.
+
+Its `evidence_sufficiency` stays `undetermined`, which is the point of keeping the two
+fields apart: the pSILAC design is documented and is not known to be unable to answer
+the question. The files are simply not here.
+
+Tests: `test_pathways.py` (6, new), two new cases in `test_registry_reconciliation.py`,
+and one stale assertion there rewritten, since it asserted the behaviour just corrected.
+
+Full suite: **156 passed, 0 failed, 36.2 s.**
+
+### A correction to my own reading of the enrichment floor
+
+Writing the pathway tests overturned a claim I had made. "A two-gene set cannot reach
+q < 0.05 however it falls" is not true of the set size alone. With 4 of 20 genes
+selected, a two-gene module landing fully inside gives a two-sided Fisher p of 6/190 =
+0.032, which is callable. With 10 of 20 selected the same module gives 90/190 = 0.474,
+because at that fraction the mirror table counts too. The floor is a joint property of
+the module size and the selected fraction. `floor_p()` computed this correctly all
+along; my description of it was wrong. The real PXD055207 main-effect families are
+uncallable because most of the measured universe changed, not because the modules are
+small.
